@@ -1,4 +1,4 @@
-"""Explicit versioned model/policy binding, separate from the frozen v0.2 demo."""
+"""Verify and load the model, tokenizer, knowledge base and decision policy."""
 import hashlib
 import json
 from pathlib import Path

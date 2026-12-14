@@ -2,7 +2,7 @@
 
 ## 环境和模型
 
-本机验证：Python 3.13.5、PyTorch 2.9.1、Transformers 4.57.3，CPU。
+开发环境：Python 3.13.5、PyTorch 2.9.1、Transformers 4.57.3，CPU。隔离环境另用 Python 3.12.14、PyTorch 2.6.0 验证；GitHub Actions 使用 Python 3.11 和 PyTorch 2.6.0 CPU。
 适配训练日志：NVIDIA GeForce RTX 3090、Python 3.11.13、PyTorch 2.6.0+cu118、CUDA 11.8、Transformers 4.57.3。完整版本见 `outputs/single_adapt_received_20261213/runs/single_adapt_seed42/pip_freeze.txt`。
 
 |模型目录|用途|权重 SHA-256|
@@ -34,8 +34,8 @@
 python -m unittest discover -s tests -q
 python -m faq.dataset
 python tools/verify_results.py
-python tools/evaluate_v03_development.py --data-dir data/v033_development --retrieval-protocol configs/single_adapt_protocol.json --output-dir outputs/recheck_400
-python tools/evaluate_v03_development.py --data-dir data/single_supplement_20261211_development --retrieval-protocol configs/single_adapt_protocol.json --output-dir outputs/recheck_40
+python tools/evaluate_development.py --data-dir data/v033_development --retrieval-protocol configs/single_adapt_protocol.json --output-dir outputs/recheck_400
+python tools/evaluate_development.py --data-dir data/single_supplement_20261211_development --retrieval-protocol configs/single_adapt_protocol.json --output-dir outputs/recheck_40
 ```
 
 评估输出目录需为新目录，避免覆盖已有证据。400 条中目标为单答案的 205 条命中 182 条；补充集 24 条命中16条。其余有澄清、礼貌语或能力边界，不能用一个总准确率混算。`clarification_route_proxy` 只评价澄清路径，不是完整人机对话成功率。
@@ -56,10 +56,14 @@ python -m training.adapt_single --device cuda --output runs/new_single_adapt
 
 原始训练参数在 `configs/train.json`；适配参数在 `configs/adapt_single.json`。两者均共享 BGE 编码器，CLS 池化、L2 归一化，每条 query 采用 1 正样本 + 3 显式负样本交叉熵，不使用批内负样本。不要在已经用过的最终测试集上调参或挑 checkpoint。
 
-`data_tools/` 保留输入构建和负样本抽样实现供阅读；冻结数据已提供，普通复现不应重新覆盖它们。`tools/calibrate_single_adaptation.py` 会重新生成校准结果和协议，只能在隔离实验副本使用，不属于日常启动步骤。
+`data_tools/mine_negatives.py` 保留原始负样本抽样方法，输入为正式训练集及 `outputs/bge_train.json`；冻结候选已提供，普通复现无需重新生成。语料草稿生成与人工审查工具已移出仓库。训练所需划分检查位于 `training/data_validation.py`。`tools/calibrate_single_adaptation.py` 会重新生成校准结果和协议，只能在隔离实验副本使用，不属于日常启动步骤。
 
 ## 可复现范围
 
 仓库提供全部数据与训练代码、当前及初始化模型、原始 BGE，以及已保存预测和关键运行日志，可复现当前应用、结果统计、开发回归及训练流程。原始 hard_seed42 和 seed43/44 的权重及全部原始日志未从服务器接收；其历史结果只能依据所存预测或明确标注的转录核对，不能宣称已发布全部六次原始 checkpoint。要重新得到这些方案，需要运行对应 GPU 训练，另行记录新实验结果。
 
 一键 CPU 检查：`python tools/reproduce.py --development`。它验证模型与数据、执行单元测试、重算保存结果并重跑 400+40 条开发集；不会训练，也不会用新模型重新评测最终测试集。GitHub Actions 的 CPU reproduction 工作流在模型 Release 发布时或手动触发时执行同样检查。
+
+## 结果文件约定
+
+原始测试保留四组逐条预测与汇总；适配训练保留配置、环境、逐 epoch 损失和指标、微调前与最佳 checkpoint 预测。每个中间 epoch 的完整预测已移出，训练曲线仍可由 history.jsonl 生成。当前开发回归仅保留 `outputs/development_400/` 与 `outputs/development_40/` 一套参考结果。历史日志中的路径、时间和源代码哈希描述当时运行，不因整理而改写；训练校验函数后来移入独立模块，历史代码哈希不表示当前源码完全相同。

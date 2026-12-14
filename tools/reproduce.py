@@ -23,10 +23,10 @@ def main():
     run('-m', 'unittest', 'discover', '-s', 'tests', '-q')
     run('tools/verify_results.py')
     if args.development:
-        for name, data, expected in [('400', 'data/v033_development', 'outputs/v037_release_400/summary.json'),
-                                     ('40', 'data/single_supplement_20261211_development', 'outputs/v037_release_40/summary.json')]:
+        for name, data, expected in [('400', 'data/v033_development', 'outputs/development_400/summary.json'),
+                                     ('40', 'data/single_supplement_20261211_development', 'outputs/development_40/summary.json')]:
             dest = args.output_dir.resolve() / name
-            run('tools/evaluate_v03_development.py', '--data-dir', data,
+            run('tools/evaluate_development.py', '--data-dir', data,
                 '--retrieval-protocol', 'configs/single_adapt_protocol.json', '--output-dir', str(dest))
             actual = json.loads((dest / 'summary.json').read_text())['all']
             baseline = json.loads((ROOT / expected).read_text())['all']

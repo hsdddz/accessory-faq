@@ -36,7 +36,7 @@ python tools/reproduce.py --development --output-dir outputs/reproduced
 python tools/check_multi_reviewed.py --output outputs/current_http_check.json
 ```
 
-安装 Node.js 后还能运行两项页面脚本检查：`node tools/check_customer_guide_dom.js` 和 `node tools/check_customer_reply_order.js`。GitHub Actions 中的 **CPU reproduction** 工作流可在模型 Release 发布后手动运行。
+安装 Node.js 后还能运行两项页面脚本检查：`node tools/check_customer_guide_dom.js` 和 `node tools/check_customer_reply_order.js`。GitHub Actions 中的 **CPU reproduction** 工作流从仓库检出源码，在新建 Linux 环境安装依赖并从公开 Release 下载模型，再执行同样检查。
 
 模型下载由 `configs/model_assets.json` 固定 Release 标签、压缩包和每个文件的 SHA-256，不下载浮动的 latest 权重。离线部署可先下载 Release 的三个 tar.gz，然后执行 `python tools/model_assets.py install --from-dir /path/to/assets`。已存在但校验失败的模型不会被静默覆盖。
 
@@ -46,7 +46,7 @@ python tools/check_multi_reviewed.py --output outputs/current_http_check.json
 |---|---|
 |`faq/`、`web/`|检索、规则、会话状态、HTTP 服务和网页|
 |`training/`、`configs/`|对照训练、后续适配和冻结配置|
-|`data/`|知识库、冻结划分、开发数据和审查记录|
+|`data/`|知识库、冻结划分、开发用例与必要元数据|
 |`models/`|下载后恢复的三份权重，存于 Release，不进入 Git 历史|
 |`tests/`、`tools/`|测试、评估、模型恢复与复现入口|
 |`outputs/`|已保存预测、关键日志和指标证据|
@@ -63,7 +63,7 @@ python tools/check_multi_reviewed.py --output outputs/current_http_check.json
 
 普通负样本方案由验证集选定；原始阈值策略在全部 104 条测试中直接回答 41 条，其中 35 条正确。后续单问题适配在 35 条开发验证问题上从 31 条提高到 33 条，不能当作新的独立测试成绩。导引点击直接查知识库，不计入神经检索准确率。
 
-可复现内容包括当前应用、保存预测的统计、开发回归及训练流程。三份实际提供的权重为原始 BGE、普通负样本 seed42 和当前适配模型。原始其他种子的完整 checkpoint 与训练日志未全部接收，未伪装为已经发布；需要重训时按实验说明执行。跨平台重训不保证权重逐字节相同。
+可复现内容包括当前应用、保存预测的统计、开发回归及从已发布正式数据开始的训练流程。语料编写、人工审查工作表与历次开发快照不属于复现依赖。三份实际提供的权重为原始 BGE、普通负样本 seed42 和当前适配模型。原始其他种子的完整 checkpoint 与训练日志未全部接收，未伪装为已经发布；需要重训时按实验说明执行。跨平台重训不保证权重逐字节相同。
 
 数据为 AI 辅助编写的合成数据，部分经人工审查；没有真实订单与客户信息，不连接真实支付或售后接口。数据来源、评价口径和 AI 辅助范围分别见 [数据说明](docs/DATASET.md)、[实验说明](docs/EXPERIMENTS.md)、[来源说明](docs/ATTRIBUTION.md)。BGE 的 MIT 许可保留于 `third_party/BGE_LICENSE` 及模型附件。
 

@@ -6,7 +6,7 @@ from faq.customer import Customer
 from faq.dataset import read_jsonl
 from faq.neural import Encoder
 from faq.policy import decide
-from tools.evaluate_v03_development import inspect_result,diagnose
+from tools.evaluate_development import inspect_result,diagnose
 import torch
 
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()

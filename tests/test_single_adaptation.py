@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from faq.core import ROOT
-from data_tools.prepare_single_adaptation import check_disjoint, EXCLUDED_PAIRS
+from training.data_validation import check_disjoint, EXCLUDED_PAIRS
 from training.adapt_single import load_inputs, should_select, sha
 
 

@@ -2,7 +2,6 @@
 Gold assistant turns/slots/FAQ targets never enter the runtime. No parameter tuning.
 """
 import argparse
-import importlib.util
 import copy
 import hashlib
 import json
@@ -14,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from faq.customer import Customer
-from faq.demo import Demo
+from faq.retrieval import VerifiedRetriever
 
 SLOT_NAMES = {'product': 'product_type', 'paid': 'payment_status', 'shipped': 'shipping_status',
               'charged': 'charged', 'title': 'invoice_title', 'resolution': 'desired_resolution',
@@ -109,46 +108,38 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--data-dir',default='data/v033_development')
     parser.add_argument('--output-dir',required=True)
-    parser.add_argument('--runtime-source')
-    parser.add_argument('--retrieval-protocol')
+    parser.add_argument('--retrieval-protocol', default='configs/single_adapt_protocol.json')
     args=parser.parse_args()
-    runtime_path=Path(args.runtime_source).resolve() if args.runtime_source else ROOT/'faq/customer.py'
-    engine_class=Customer
-    if args.runtime_source:
-        spec=importlib.util.spec_from_file_location('faq._baseline_customer',runtime_path)
-        module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
-        engine_class=module.Customer
+    runtime_path=ROOT/'faq/customer.py'
     data = ROOT / args.data_dir / 'samples.jsonl'
     rows = [json.loads(x) for x in data.read_text().splitlines()]
     manifest = json.loads((data.parent / 'manifest.json').read_text())
-    assert sha(data) == manifest['derived_sha256']
-    for source, digest in manifest['source_sha256'].items():
-        assert sha(ROOT / 'data' / source / 'samples.jsonl') == digest
-    binding=json.loads((ROOT/args.retrieval_protocol).read_text()) if args.retrieval_protocol else None
-    model = ROOT / (binding['model_path'] if binding else 'models/faq-random-seed42')
+    if sha(data) != manifest['derived_sha256'] or len(rows) != manifest['sample_count']:
+        raise ValueError('Released development data changed')
+    # Historical source hashes document provenance; the released samples are
+    # complete evaluation inputs, independent of archived review snapshots.
+    binding=json.loads((ROOT/args.retrieval_protocol).read_text())
+    model = ROOT / binding['model_path']
     out = ROOT / args.output_dir
     if (out/'summary.json').exists():raise SystemExit('Use a new output directory; preserve prior results')
     out.mkdir(parents=True,exist_ok=True)
     protocol = {
         'purpose': 'development diagnosis, not independent test or model selection',
         'retrieval_protocol':args.retrieval_protocol,
-        'retrieval_protocol_sha256':sha(ROOT/args.retrieval_protocol) if binding else None,
+        'retrieval_protocol_sha256':sha(ROOT/args.retrieval_protocol),
         'data_sha256': sha(data), 'source_sha256': manifest['source_sha256'],
         'model_sha256': sha(model / 'model.safetensors'),
         'runtime_sha256': sha(runtime_path), 'runtime_path':str(runtime_path),
         'multi_sha256':sha(ROOT/'faq/multi.py') if (ROOT/'faq/multi.py').exists() else None,
-        'retriever_implementation_sha256':sha(ROOT/'faq/retrieval.py') if binding else None,
-        'rules_sha256':sha(ROOT/'faq/customer_rules.py') if not args.runtime_source else None, 'script_sha256': sha(Path(__file__)),
+        'retriever_implementation_sha256':sha(ROOT/'faq/retrieval.py'),
+        'rules_sha256':sha(ROOT/'faq/customer_rules.py'), 'script_sha256': sha(Path(__file__)),
         'context_protocol': 'Replay all prior user turns with actual runtime responses; never inject gold assistant text, slots or target IDs. Reset each sample. Correlated rows are not independent.',
         'grading': 'FAQ ID exact set match; clarification route proxy only; social/boundary wording requires review. No overall accuracy.',
         'split': 'development_unsplit', 'device': 'cpu', 'training': False,
     }
     (out / 'protocol.json').write_text(json.dumps(protocol, ensure_ascii=False, indent=2) + '\n')
-    if binding:
-        from faq.retrieval import VerifiedRetriever
-        base=CachedBase(VerifiedRetriever(ROOT/args.retrieval_protocol))
-    else:base = CachedBase(Demo('live', model))
-    engine = engine_class(base)
+    base=CachedBase(VerifiedRetriever(ROOT/args.retrieval_protocol))
+    engine = Customer(base)
     results = []
     for n, row in enumerate(rows, 1):
         engine.sessions.clear()

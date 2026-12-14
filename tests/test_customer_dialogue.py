@@ -90,12 +90,10 @@ class CustomerRevisionTests(unittest.TestCase):
     def test_recipient_phone_not_name(self):
         r=self.app.ask('姓名没错，是收件人手机号写错了，怎么改？')
         self.assertEqual(r['answer']['faq_id'],'order_010')
-    def test_source_knowledge_unchanged(self):
-        import json
-        from faq.core import ROOT
-        old=json.loads((ROOT/'data/v03_draft/knowledge_base.json').read_text())
-        self.assertIn('本项目',next(r for r in old if r['faq_id']=='payment_001')['answer'])
-        self.assertNotIn('本项目',self.app.by_id['payment_001']['answer'])
+    def test_customer_answers_use_natural_service_wording(self):
+        for row in self.app.kb:
+            self.assertNotIn('本项目', row['answer'])
+            self.assertNotIn('虚拟店铺演示规则', row['answer'])
 
 
 if __name__=='__main__':unittest.main()

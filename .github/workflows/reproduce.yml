@@ -1,5 +1,18 @@
 name: CPU reproduction
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'faq/**'
+      - 'training/**'
+      - 'data_tools/**'
+      - 'tests/**'
+      - 'tools/**'
+      - 'data/**'
+      - 'configs/**'
+      - 'web/**'
+      - 'requirements*.txt'
+      - '.github/workflows/**'
   workflow_dispatch:
   release:
     types: [published]
@@ -23,3 +36,25 @@ jobs:
         run: python tools/model_assets.py install
       - name: Verify data, unit tests, recorded results and development regressions
         run: python tools/reproduce.py --development
+      - name: Verify training input on CPU without optimization
+        run: python -m training.adapt_single --preflight --device cpu --output runs/preflight
+      - name: Verify webpage scripts and HTTP conversations
+        run: |
+          node tools/check_customer_guide_dom.js
+          node tools/check_customer_reply_order.js
+          python -m faq.customer --port 8766 > /tmp/faq-server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          python - <<'PY'
+          import time, urllib.request
+          for attempt in range(60):
+              try:
+                  with urllib.request.urlopen('http://127.0.0.1:8766/api/status', timeout=1):
+                      break
+              except OSError:
+                  time.sleep(0.5)
+          else:
+              raise SystemExit('Server did not become ready')
+          PY
+          python tools/check_multi_reviewed.py --output runs/http_check.json
+          python tools/check_customer_transport.py

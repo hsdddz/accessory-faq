@@ -1,7 +1,12 @@
 import copy
 import unittest
 
-from faq.core import TfidfRetriever, load_data, normalize, rank_metrics, validate
+from faq.core import TfidfRetriever, normalize, rank_metrics, validate
+from faq.dataset import load_split
+
+
+def load_data():
+    return load_split('train')
 
 
 class CoreTests(unittest.TestCase):
@@ -43,13 +48,14 @@ class CoreTests(unittest.TestCase):
         kb, queries = load_data()
         pair = copy.deepcopy(queries[:2])
         for row, split in zip(pair, ["train", "test"]):
-            row.update(split=split, review_status="reviewed")
+            row.update(split=split, review_status="reviewed", source_group='shared_source')
         self.assertTrue(any("crosses formal splits" in e for e in validate(kb, pair)))
 
     def test_unreviewed_query_cannot_be_test(self):
         kb, queries = load_data()
         row = copy.deepcopy(queries[:1])
         row[0]["split"] = "test"
+        row[0]["review_status"] = "pending"
         self.assertTrue(any("requires review" in e for e in validate(kb, row)))
 
     def test_duplicate_question_rejected(self):

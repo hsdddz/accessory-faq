@@ -10,7 +10,7 @@ class Element{
  const elements={},all=()=>Object.values(elements).flatMap(walk);
  function walk(e){return [e,...e.children.flatMap(walk)]}
  const document={getElementById:id=>elements[id]??=new Element(id),createElement:t=>new Element(t),querySelectorAll:selector=>all().filter(n=>n.tag==='button')};
- const kb=JSON.parse(fs.readFileSync('data/v031/knowledge_base.json','utf8'));const groups=Object.entries(Object.groupBy(kb,r=>r.category)).map(([category,questions])=>({category,questions}));const calls=[];
+ const kb=JSON.parse(fs.readFileSync('data/single_adaptation_v1/knowledge_base.json','utf8'));const groups=Object.entries(Object.groupBy(kb,r=>r.category)).map(([category,questions])=>({category,questions}));const calls=[];
  const fixture={session:'s1',action:'clarify',message:'请选择抬头',answer:null,answers:[],candidates:[{faq_id:'personal',question:'个人抬头'},{faq_id:'company',question:'企业抬头'}],top_ids:[]};
  const fetch=async(path,options)=>{let data;if(path==='/api/status')data={mode:'customer'};else if(path==='/api/guide')data=groups;else{const request=JSON.parse(options.body);calls.push(request);data=request.text==='帮助'?{session:'s1',action:'message',message:'问题导引',guide:groups}:request.guide_id?{session:'s1',action:'answer',answer:kb.find(r=>r.faq_id===request.guide_id)}:request.choice?{session:'s1',action:'answer',answer:kb.find(r=>r.faq_id=== (request.choice==='personal'?'invoice_010':'invoice_002'))}:fixture}return {ok:true,json:async()=>data}};
  const context=vm.createContext({document,fetch,requestAnimationFrame:f=>f()});vm.runInContext(fs.readFileSync('web/customer.html','utf8').split('<script>')[1].split('</script>')[0],context);await new Promise(resolve=>setImmediate(resolve));

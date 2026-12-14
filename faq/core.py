@@ -18,12 +18,6 @@ def tokens(text):
     return [text[i:i+n] for n in (2, 3, 4) for i in range(len(text)-n+1)]
 
 
-def load_data():
-    kb = json.loads((ROOT / "data/knowledge_base.json").read_text(encoding="utf-8"))
-    queries = [json.loads(line) for line in (ROOT / "data/queries_draft.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
-    return kb, queries
-
-
 def validate(kb, queries):
     errors = []
     ids, questions = set(), set()

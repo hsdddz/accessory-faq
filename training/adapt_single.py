@@ -47,7 +47,7 @@ def load_inputs(data_dir, model_path, cfg):
     retention = read_jsonl(data_dir / 'val_retention.jsonl')
     validate_pairs(pairs, train, kb, cfg['negative_count'])
     # Fail closed even if a caller has regenerated a manifest with leaked rows.
-    from data_tools.prepare_single_adaptation import check_disjoint
+    from training.data_validation import check_disjoint
     check_disjoint(train, val + retention)
     if len(train) != 299 or len(val) != 35 or len(retention) != 104:
         raise ValueError('Unexpected data counts for the frozen pilot')

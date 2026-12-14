@@ -8,7 +8,6 @@ import time
 from collections import OrderedDict
 from http.server import ThreadingHTTPServer
 from .core import ROOT
-from .demo import Demo
 from .server import handler_for
 from .retrieval import VerifiedRetriever
 from .multi import MultiDialogue
@@ -271,9 +270,8 @@ class Customer:
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8766)
-    p.add_argument('--frozen-model',action='store_true',help='Use the original v0.2 weights and thresholds')
     a=p.parse_args()
-    server=ThreadingHTTPServer(('127.0.0.1',a.port),handler_for(Customer(Demo('live',ROOT/'models/faq-random-seed42') if a.frozen_model else None)))
+    server=ThreadingHTTPServer(('127.0.0.1',a.port),handler_for(Customer()))
     print(f'Customer v0.3.7: http://127.0.0.1:{a.port}',flush=True)
     try:server.serve_forever()
     except KeyboardInterrupt:pass
