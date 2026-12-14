@@ -1,0 +1,18 @@
+{
+  "epochs": 5,
+  "batch_size": 16,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "max_length": 128,
+  "temperature": 0.05,
+  "negative_count": 3,
+  "warmup_ratio": 0.1,
+  "max_grad_norm": 1.0,
+  "precision": "fp32",
+  "selection_metric": "mrr",
+  "query_prefix": "",
+  "pooling": "CLS",
+  "normalization": "L2",
+  "loss": "per-query candidate cross entropy; no in-batch negatives",
+  "recommended_seeds": [42, 43, 44]
+}

@@ -1,0 +1,17 @@
+{
+  "purpose": "development diagnosis, not independent test or model selection",
+  "data_sha256": "2f76106cb0afd35b3f2196c615d57077b23aff2389d0eee677275bf69a500f41",
+  "source_sha256": {
+    "single_supplement_20261211_reviewed": "5d4919df0db12766691beb4f76f90fff98823878c125b49943787b8a17b82458"
+  },
+  "model_sha256": "182533144cc9acbaa6e58d8a62f62dd5d00b46ad916d6c5d7294bbe1a89ee638",
+  "runtime_sha256": "9b635ad75955d93cccf7ce1088f3cbb783f678c0b8ee5ae10db769ce8572835b",
+  "runtime_path": "/Users/a.../Documents/ChatGPT/深度学习实践/faq-project/faq/customer.py",
+  "rules_sha256": "fb066e2904fcb42703274317a2ba52e10d704e26f6fba477ce4aac62e33b3009",
+  "script_sha256": "32761d5ad47b56d46ad05d1ed6e4f97f347f181ae15e53b83528cf9f64c61589",
+  "context_protocol": "Replay all prior user turns with actual runtime responses; never inject gold assistant text, slots or target IDs. Reset each sample. Correlated rows are not independent.",
+  "grading": "FAQ ID exact set match; clarification route proxy only; social/boundary wording requires review. No overall accuracy.",
+  "split": "development_unsplit",
+  "device": "cpu",
+  "training": false
+}

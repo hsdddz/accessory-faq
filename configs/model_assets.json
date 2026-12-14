@@ -1,0 +1,50 @@
+{
+  "repository": "hsdddz/accessory-faq",
+  "release": "models-v1",
+  "models": {
+    "bge-small-zh-v1.5": {
+      "asset": "bge-small-zh-v1.5.tar.gz",
+      "bytes": 55163248,
+      "sha256": "e3c6da6275251f07a9fc287282144c7258c4a6905f928415274b65365e7e0b15",
+      "files": {
+        "models/bge-small-zh-v1.5/LICENSE": "587a673933425dbc36ec61268d3b954051b2d3ef3c9b322ede357976055ffdd5",
+        "models/bge-small-zh-v1.5/README.md": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+        "models/bge-small-zh-v1.5/config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+        "models/bge-small-zh-v1.5/model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+        "models/bge-small-zh-v1.5/provenance.json": "b083f6d2c8380ac65ad418075bf7f918dd5ec9af68b560121e2413c5ed297cbc",
+        "models/bge-small-zh-v1.5/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "models/bge-small-zh-v1.5/tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+        "models/bge-small-zh-v1.5/tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+        "models/bge-small-zh-v1.5/vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+      }
+    },
+    "faq-random-seed42": {
+      "asset": "faq-random-seed42.tar.gz",
+      "bytes": 74803559,
+      "sha256": "e7e4d3502deeebe3141fa614efa575ed5bad9dbc7e1a4046def161b8552b91f2",
+      "files": {
+        "models/faq-random-seed42/LICENSE": "587a673933425dbc36ec61268d3b954051b2d3ef3c9b322ede357976055ffdd5",
+        "models/faq-random-seed42/config.json": "def0e46de71328d89acbbbc4e55c8274982518153f1e69ef0e3710a3fab421d7",
+        "models/faq-random-seed42/model.safetensors": "182533144cc9acbaa6e58d8a62f62dd5d00b46ad916d6c5d7294bbe1a89ee638",
+        "models/faq-random-seed42/special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+        "models/faq-random-seed42/tokenizer.json": "b0d34f6f7b3287af74acab7a7023dea7140d249981c7dd20f4f0d5f89bc265b8",
+        "models/faq-random-seed42/tokenizer_config.json": "470cff6e0353b08e2a6e9b4f61729ecdc47ccb3ced335fa5520e9ce334572d59",
+        "models/faq-random-seed42/vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+      }
+    },
+    "faq-single-adapt-seed42": {
+      "asset": "faq-single-adapt-seed42.tar.gz",
+      "bytes": 74919631,
+      "sha256": "e0571c24c103ed420e361a5582a5eb8c3f4c6773719307ca8314359fdb88d644",
+      "files": {
+        "models/faq-single-adapt-seed42/LICENSE": "587a673933425dbc36ec61268d3b954051b2d3ef3c9b322ede357976055ffdd5",
+        "models/faq-single-adapt-seed42/config.json": "def0e46de71328d89acbbbc4e55c8274982518153f1e69ef0e3710a3fab421d7",
+        "models/faq-single-adapt-seed42/model.safetensors": "50d7e832e6e86f80c20367660947e23ac8b62b14809c1f8265be549038c48d28",
+        "models/faq-single-adapt-seed42/special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+        "models/faq-single-adapt-seed42/tokenizer.json": "b0d34f6f7b3287af74acab7a7023dea7140d249981c7dd20f4f0d5f89bc265b8",
+        "models/faq-single-adapt-seed42/tokenizer_config.json": "5c773da956b129eb42ad24e7a00ddab347c0accfec8f3a1d9213abcc6351bc9e",
+        "models/faq-single-adapt-seed42/vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+      }
+    }
+  }
+}

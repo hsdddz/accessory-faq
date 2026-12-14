@@ -1,0 +1,294 @@
+{
+  "test_evaluated": true,
+  "protocol_sha256": "70abdf049291d64e352badcd579b03a98b5c56366be2ea9a33b56b1d6af84105",
+  "protocol": {
+    "model_path": "runs/random_seed42/best_model",
+    "model_sha256": "182533144cc9acbaa6e58d8a62f62dd5d00b46ad916d6c5d7294bbe1a89ee638",
+    "data_freeze": {
+      "version": "0.2-synthetic-pilot",
+      "sha256": {
+        "knowledge_base.json": "9605a272a97d0fadd850fbeda54860e6f01cc2633a553ff126bc0dbbc302e962",
+        "manifest.json": "27cb04e4a2bd35e309f0a7ca8187e7360efa92884c5ec0d3571b46dbfd4f8994",
+        "train.jsonl": "c5ca7fa6aa1fd16fc36dc2cf4528254bc6e5631d3480c8c4b8c001b847bb44ce",
+        "val.jsonl": "8782d3885c346bf83359479d3d47989b512bcc8517b1538d7e874bd03bcfd740",
+        "test.jsonl": "5e5d5b030e600cf6739edee51bcc8854ae44336b49e0ecc3c8b9b45c635b51f3"
+      },
+      "test_evaluation_authorized": false
+    },
+    "policy": {
+      "threshold": 0.53,
+      "margin": 0.07,
+      "metrics": {
+        "n": 104,
+        "counts": {
+          "clarify": 34,
+          "known_reject": 10,
+          "known_clarify_hit": 24,
+          "answer": 47,
+          "correct_answer": 43,
+          "unknown_answer": 2,
+          "ambiguous_answer": 2,
+          "reject": 23,
+          "unknown_reject": 12,
+          "ambiguous_clarify": 5,
+          "ambiguous_candidate_complete": 4
+        },
+        "direct_coverage": 0.4519230769230769,
+        "answered_accuracy": 0.9148936170212766,
+        "known_direct_correct_rate": 0.5375,
+        "unknown_false_answer_rate": 0.125,
+        "unknown_reject_rate": 0.75,
+        "known_reject_rate": 0.125,
+        "ambiguous_candidate_complete_rate": 0.5,
+        "clarification_note": "Candidate coverage only, not measured human interaction success"
+      }
+    },
+    "selection": "Family chosen by 3-seed mean validation MRR; fixed seed42 representative, not best seed",
+    "calibration_constraints": {
+      "minimum_direct_answers": 8,
+      "minimum_answered_accuracy": 0.9,
+      "maximum_unknown_false_answer_rate": 0.125
+    },
+    "test_evaluated": false,
+    "evaluation_models": [
+      "tfidf",
+      "base",
+      "random_seed42",
+      "hard_seed42"
+    ],
+    "synthetic_only": true
+  },
+  "synthetic_only": true,
+  "results": {
+    "tfidf": {
+      "answerable_n": 80,
+      "metrics": {
+        "top1": 0.3125,
+        "mrr": 0.445808694726278,
+        "hit@3": 0.4875,
+        "recall@3": 0.4875,
+        "hit@5": 0.5625,
+        "recall@5": 0.5625
+      },
+      "category_top1": {
+        "发货": {
+          "n": 10,
+          "accuracy": 0.3
+        },
+        "配送": {
+          "n": 10,
+          "accuracy": 0.1
+        },
+        "订单": {
+          "n": 10,
+          "accuracy": 0.3
+        },
+        "退换货": {
+          "n": 10,
+          "accuracy": 0.4
+        },
+        "退款": {
+          "n": 10,
+          "accuracy": 0.4
+        },
+        "发票": {
+          "n": 10,
+          "accuracy": 0.3
+        },
+        "支付": {
+          "n": 10,
+          "accuracy": 0.2
+        },
+        "保修": {
+          "n": 10,
+          "accuracy": 0.5
+        }
+      },
+      "note": "Retrieval metrics exclude unanswerable and ambiguous questions; no decision policy evaluated"
+    },
+    "base": {
+      "answerable_n": 80,
+      "metrics": {
+        "top1": 0.6625,
+        "mrr": 0.7882440476190479,
+        "hit@3": 0.8875,
+        "recall@3": 0.8875,
+        "hit@5": 0.9875,
+        "recall@5": 0.9875
+      },
+      "category_top1": {
+        "发货": {
+          "n": 10,
+          "accuracy": 0.3
+        },
+        "配送": {
+          "n": 10,
+          "accuracy": 0.6
+        },
+        "订单": {
+          "n": 10,
+          "accuracy": 0.6
+        },
+        "退换货": {
+          "n": 10,
+          "accuracy": 0.6
+        },
+        "退款": {
+          "n": 10,
+          "accuracy": 0.8
+        },
+        "发票": {
+          "n": 10,
+          "accuracy": 0.9
+        },
+        "支付": {
+          "n": 10,
+          "accuracy": 0.7
+        },
+        "保修": {
+          "n": 10,
+          "accuracy": 0.8
+        }
+      },
+      "note": "Retrieval metrics exclude unanswerable and ambiguous questions; no decision policy evaluated"
+    },
+    "random_seed42": {
+      "answerable_n": 80,
+      "metrics": {
+        "top1": 0.675,
+        "mrr": 0.8028472222222224,
+        "hit@3": 0.8875,
+        "recall@3": 0.8875,
+        "hit@5": 0.9875,
+        "recall@5": 0.9875
+      },
+      "category_top1": {
+        "发货": {
+          "n": 10,
+          "accuracy": 0.4
+        },
+        "配送": {
+          "n": 10,
+          "accuracy": 0.6
+        },
+        "订单": {
+          "n": 10,
+          "accuracy": 0.6
+        },
+        "退换货": {
+          "n": 10,
+          "accuracy": 0.5
+        },
+        "退款": {
+          "n": 10,
+          "accuracy": 0.7
+        },
+        "发票": {
+          "n": 10,
+          "accuracy": 0.9
+        },
+        "支付": {
+          "n": 10,
+          "accuracy": 0.8
+        },
+        "保修": {
+          "n": 10,
+          "accuracy": 0.9
+        }
+      },
+      "note": "Retrieval metrics exclude unanswerable and ambiguous questions; no decision policy evaluated"
+    },
+    "hard_seed42": {
+      "answerable_n": 80,
+      "metrics": {
+        "top1": 0.7375,
+        "mrr": 0.8405505952380953,
+        "hit@3": 0.95,
+        "recall@3": 0.95,
+        "hit@5": 0.95,
+        "recall@5": 0.95
+      },
+      "category_top1": {
+        "发货": {
+          "n": 10,
+          "accuracy": 0.5
+        },
+        "配送": {
+          "n": 10,
+          "accuracy": 0.6
+        },
+        "订单": {
+          "n": 10,
+          "accuracy": 0.7
+        },
+        "退换货": {
+          "n": 10,
+          "accuracy": 0.7
+        },
+        "退款": {
+          "n": 10,
+          "accuracy": 0.9
+        },
+        "发票": {
+          "n": 10,
+          "accuracy": 0.8
+        },
+        "支付": {
+          "n": 10,
+          "accuracy": 0.8
+        },
+        "保修": {
+          "n": 10,
+          "accuracy": 0.9
+        }
+      },
+      "note": "Retrieval metrics exclude unanswerable and ambiguous questions; no decision policy evaluated"
+    }
+  },
+  "selected_policy": {
+    "n": 104,
+    "counts": {
+      "clarify": 29,
+      "known_reject": 19,
+      "known_clarify_hit": 19,
+      "reject": 34,
+      "answer": 41,
+      "correct_answer": 35,
+      "unknown_answer": 1,
+      "ambiguous_answer": 4,
+      "unknown_reject": 14,
+      "ambiguous_clarify": 3,
+      "ambiguous_candidate_complete": 3
+    },
+    "direct_coverage": 0.3942307692307692,
+    "answered_accuracy": 0.8536585365853658,
+    "known_direct_correct_rate": 0.4375,
+    "unknown_false_answer_rate": 0.0625,
+    "unknown_reject_rate": 0.875,
+    "known_reject_rate": 0.2375,
+    "ambiguous_candidate_complete_rate": 0.375,
+    "clarification_note": "Candidate coverage only, not measured human interaction success"
+  },
+  "always_answer": {
+    "n": 104,
+    "counts": {
+      "answer": 104,
+      "correct_answer": 54,
+      "unknown_answer": 16,
+      "ambiguous_answer": 8,
+      "known_reject": 0,
+      "known_clarify_hit": 0,
+      "unknown_reject": 0,
+      "ambiguous_clarify": 0,
+      "ambiguous_candidate_complete": 0
+    },
+    "direct_coverage": 1.0,
+    "answered_accuracy": 0.5192307692307693,
+    "known_direct_correct_rate": 0.675,
+    "unknown_false_answer_rate": 1.0,
+    "unknown_reject_rate": 0.0,
+    "known_reject_rate": 0.0,
+    "ambiguous_candidate_complete_rate": 0.0,
+    "clarification_note": "Candidate coverage only, not measured human interaction success"
+  }
+}

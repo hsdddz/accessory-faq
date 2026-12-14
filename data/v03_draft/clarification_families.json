@@ -1,0 +1,81 @@
+{
+  "shipping_time": {
+    "candidate_faq_ids": [
+      "shipping_001",
+      "shipping_002"
+    ],
+    "first_missing_slots": [
+      "product_type"
+    ],
+    "prompt": "请问购买的是普通现货还是预售商品？",
+    "note": "Intent-level starting point; actual missing slots depend on context and user request, not unconditional mandatory fields."
+  },
+  "address_change": {
+    "candidate_faq_ids": [
+      "order_001",
+      "order_002"
+    ],
+    "first_missing_slots": [
+      "shipping_status"
+    ],
+    "prompt": "请问订单已经发货了吗？",
+    "note": "Intent-level starting point; actual missing slots depend on context and user request, not unconditional mandatory fields."
+  },
+  "payment_failure": {
+    "candidate_faq_ids": [
+      "payment_002",
+      "payment_003"
+    ],
+    "first_missing_slots": [
+      "charged"
+    ],
+    "prompt": "请先核对支付记录，账户是否已经扣款？未确认前请不要重复付款。",
+    "note": "Intent-level starting point; actual missing slots depend on context and user request, not unconditional mandatory fields."
+  },
+  "invoice_title": {
+    "candidate_faq_ids": [
+      "invoice_010",
+      "invoice_002"
+    ],
+    "first_missing_slots": [
+      "invoice_title"
+    ],
+    "prompt": "请问需要开个人抬头还是企业抬头的发票？",
+    "note": "Intent-level starting point; actual missing slots depend on context and user request, not unconditional mandatory fields."
+  },
+  "after_sales": {
+    "candidate_faq_ids": [
+      "returns_001",
+      "returns_002",
+      "warranty_002"
+    ],
+    "first_missing_slots": [
+      "desired_resolution"
+    ],
+    "prompt": "请问你希望退货、换货还是咨询维修？",
+    "note": "Intent-level starting point; actual missing slots depend on context and user request, not unconditional mandatory fields."
+  },
+  "refund_time": {
+    "candidate_faq_ids": [
+      "refund_001",
+      "refund_002"
+    ],
+    "first_missing_slots": [
+      "refund_stage"
+    ],
+    "prompt": "请问页面显示退款已经发起，还是仍在退货处理阶段？",
+    "note": "Intent-level starting point; actual missing slots depend on context and user request, not unconditional mandatory fields."
+  },
+  "cancel_order": {
+    "candidate_faq_ids": [
+      "order_003",
+      "order_004"
+    ],
+    "first_missing_slots": [
+      "payment_status",
+      "shipping_status"
+    ],
+    "prompt": "请问订单是否已付款、是否已发货？",
+    "note": "Intent-level starting point; actual missing slots depend on context and user request, not unconditional mandatory fields."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "count": 30,
+  "existing": 20,
+  "new": 10,
+  "human_reviewed": 30,
+  "source_sha256": "efb6c103b93afe0274d42bd3b165d667b76afab1d04120cd8fc0e61d67d677f0",
+  "cases_sha256": "f4789ae40695abe662098fb8deedd0244b887c14d15634d48668eff542f6e909",
+  "status": "human_reviewed",
+  "note": "Expected FAQ IDs may apply across follow-up turns; they are not all required as immediate answers. Not used for retriever training or threshold calibration."
+}

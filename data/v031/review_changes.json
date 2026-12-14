@@ -1,0 +1,2347 @@
+{
+  "user_statement": "按建议处理",
+  "date": "2026-12-07",
+  "checkpoint_sha256": "b44f1941068fb05770a9313790c8b5b1134da0bcde842e454b7e7aa6a13e357c",
+  "behavior_approved_ids": [
+    "v03e1_0124",
+    "v03e1_0126",
+    "v03e1_0141",
+    "v03e1_0148",
+    "v03e1_0163",
+    "v03e1_0164",
+    "v03e1_0165",
+    "v03e1_0166",
+    "v03e1_0167",
+    "v03e1_0168",
+    "v03e1_0169",
+    "v03e1_0170",
+    "v03e1_0171",
+    "v03e1_0172",
+    "v03e1_0173",
+    "v03e1_0174",
+    "v03e1_0201",
+    "v03e1_0229",
+    "v03e1_0233",
+    "v03e1_0270",
+    "v03e1_0279",
+    "v03e1_0287"
+  ],
+  "behavior_approved_count": 22,
+  "source_sha256": {
+    "v03_draft": "65077dda4da17329921f759e77d43ea5d2191ce8a16c61febab6fa7a4c5f46b9",
+    "v03_expansion_01": "e91defe774c69dae479b4d99e72360b08c814887aed31df651f93f415700424d"
+  },
+  "source_kb_sha256": "d8bb424f85032e05be5ff2be6f93e3ced82193abe0cc65618b939af14a4e5777",
+  "new_sha256": "dbd50fde5aae102fcf82930038051b7cd2935a6f30a030a9b2831ef74bb3f6dd",
+  "new_kb_sha256": "41fbf1fbe8a0759cd077b56239718e0bf87bf1b4d2979a997f03618945e576d3",
+  "knowledge_change": {
+    "faq_id": "payment_001",
+    "before": "结算页支持微信支付和支付宝，实际可用选项以页面展示为准；本项目不接入真实收款。",
+    "after": "结算页支持微信支付和支付宝，实际可用选项以页面展示为准。"
+  },
+  "full_human_review_status_unchanged": true,
+  "changes": [
+    {
+      "sample_id": "v03e1_0031",
+      "changed_fields": [
+        "reference_response",
+        "origin_dataset"
+      ],
+      "before": {
+        "sample_id": "v03e1_0031",
+        "text": "结账可以选哪些支付渠道呀？",
+        "scenario_group": "business_natural",
+        "business_intents": [
+          "payment_001"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "answer",
+        "response_style": "neutral_help",
+        "known_slots": {
+          "stated_condition": "咨询支付渠道"
+        },
+        "missing_slots": [],
+        "relevant_faq_ids": [
+          "payment_001"
+        ],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "结算页支持微信支付和支付宝，实际可用选项以页面展示为准；本项目不接入真实收款。",
+        "source_group": "faq_payment_001",
+        "tags": [
+          "new_wording",
+          "condition_complete"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": []
+      },
+      "after": {
+        "sample_id": "v03e1_0031",
+        "text": "结账可以选哪些支付渠道呀？",
+        "scenario_group": "business_natural",
+        "business_intents": [
+          "payment_001"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "answer",
+        "response_style": "neutral_help",
+        "known_slots": {
+          "stated_condition": "咨询支付渠道"
+        },
+        "missing_slots": [],
+        "relevant_faq_ids": [
+          "payment_001"
+        ],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "结算页支持微信支付和支付宝，实际可用选项以页面展示为准。",
+        "source_group": "faq_payment_001",
+        "tags": [
+          "new_wording",
+          "condition_complete"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [],
+        "origin_dataset": "v03_expansion_01"
+      }
+    },
+    {
+      "sample_id": "v03e1_0124",
+      "changed_fields": [
+        "missing_slots",
+        "candidate_faq_ids",
+        "reference_response",
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0124",
+        "text": "你们安排寄送要多久",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "shipping_001",
+          "shipping_002"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "product_type"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "shipping_001",
+          "shipping_002"
+        ],
+        "context": [],
+        "reference_response": "你购买的是普通现货还是预售商品？",
+        "source_group": "underspecified_shipping",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_shipping_time",
+          "dialogue_ship_a",
+          "missing_conditions_shipping_time",
+          "tone_and_mixed_shipping_time"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0124",
+        "text": "你们安排寄送要多久",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "shipping_001",
+          "shipping_002"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "timing_intent"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "shipping_001",
+          "shipping_002",
+          "delivery_001"
+        ],
+        "context": [],
+        "reference_response": "你想了解什么时候发出，还是发出后多久送到？",
+        "source_group": "underspecified_shipping",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_shipping_time",
+          "dialogue_ship_a",
+          "missing_conditions_shipping_time",
+          "tone_and_mixed_shipping_time"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0126",
+      "changed_fields": [
+        "missing_slots",
+        "reference_response",
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0126",
+        "text": "发货日期怎么看呀",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "shipping_001",
+          "shipping_002"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "product_type"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "shipping_001",
+          "shipping_002"
+        ],
+        "context": [],
+        "reference_response": "你购买的是普通现货还是预售商品？",
+        "source_group": "underspecified_shipping",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_shipping_time",
+          "dialogue_ship_a",
+          "missing_conditions_shipping_time",
+          "tone_and_mixed_shipping_time"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0126",
+        "text": "发货日期怎么看呀",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "shipping_001",
+          "shipping_002"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "inquiry_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "shipping_001",
+          "shipping_002"
+        ],
+        "context": [],
+        "reference_response": "你想查看订单里的发货安排，还是了解一般发货时限？",
+        "source_group": "underspecified_shipping",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_shipping_time",
+          "dialogue_ship_a",
+          "missing_conditions_shipping_time",
+          "tone_and_mixed_shipping_time"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0141",
+      "changed_fields": [
+        "text",
+        "origin_dataset",
+        "behavior_review",
+        "superseded_ambiguous_text"
+      ],
+      "before": {
+        "sample_id": "v03e1_0141",
+        "text": "开票的身份信息怎么提供",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "invoice_010",
+          "invoice_002"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "invoice_title"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "invoice_010",
+          "invoice_002"
+        ],
+        "context": [],
+        "reference_response": "你需要个人抬头还是企业抬头？",
+        "source_group": "underspecified_invoice",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_invoice_title",
+          "dialogue_invoice_a",
+          "missing_conditions_invoice_title",
+          "tone_and_mixed_invoice_title"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0141",
+        "text": "开票时抬头和身份资料需要填哪些",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "invoice_010",
+          "invoice_002"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "invoice_title"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "invoice_010",
+          "invoice_002"
+        ],
+        "context": [],
+        "reference_response": "你需要个人抬头还是企业抬头？",
+        "source_group": "underspecified_invoice",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_invoice_title",
+          "dialogue_invoice_a",
+          "missing_conditions_invoice_title",
+          "tone_and_mixed_invoice_title"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        },
+        "superseded_ambiguous_text": "开票的身份信息怎么提供"
+      }
+    },
+    {
+      "sample_id": "v03e1_0148",
+      "changed_fields": [
+        "business_intents",
+        "missing_slots",
+        "candidate_faq_ids",
+        "reference_response",
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0148",
+        "text": "这个不能正常用要怎么弄",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "returns_001",
+          "returns_002",
+          "warranty_002"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "desired_resolution"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "returns_001",
+          "returns_002",
+          "warranty_002"
+        ],
+        "context": [],
+        "reference_response": "请问希望退货、换货还是咨询维修？",
+        "source_group": "underspecified_after_sales",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_after_sales",
+          "dialogue_return_a",
+          "missing_conditions_after_sales",
+          "tone_and_mixed_after_sales"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0148",
+        "text": "这个不能正常用要怎么弄",
+        "scenario_group": "missing_conditions",
+        "business_intents": [],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "issue_domain"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "你说的是商品不能使用，还是下单、支付等页面遇到问题？",
+        "source_group": "underspecified_after_sales",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_after_sales",
+          "dialogue_return_a",
+          "missing_conditions_after_sales",
+          "tone_and_mixed_after_sales"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0163",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0163",
+        "text": "运单从哪儿查",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0163",
+        "text": "运单从哪儿查",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0164",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0164",
+        "text": "我想知道寄送进度在哪看",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0164",
+        "text": "我想知道寄送进度在哪看",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0165",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0165",
+        "text": "怎样找包裹的轨迹记录",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0165",
+        "text": "怎样找包裹的轨迹记录",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0166",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0166",
+        "text": "寄到哪了自己在哪里查询",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0166",
+        "text": "寄到哪了自己在哪里查询",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0167",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0167",
+        "text": "快递单号在什么地方找",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0167",
+        "text": "快递单号在什么地方找",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0168",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0168",
+        "text": "要看运输信息怎么进去",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0168",
+        "text": "要看运输信息怎么进去",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "shipment_kind"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "delivery_002",
+          "returns_008",
+          "warranty_009"
+        ],
+        "context": [],
+        "reference_response": "你想查询购买商品、换货替换商品，还是维修寄回的物流？",
+        "source_group": "underspecified_tracking",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_exchange_tracking"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0169",
+      "changed_fields": [
+        "reference_response",
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0169",
+        "text": "这个申请我想撤了",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想取消购买订单，还是撤销售后申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0169",
+        "text": "这个申请我想撤了",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想撤回的是订单、售后申请，还是其他申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0170",
+      "changed_fields": [
+        "reference_response",
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0170",
+        "text": "能帮我说明取消的方法吗",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想取消购买订单，还是撤销售后申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0170",
+        "text": "能帮我说明取消的方法吗",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想撤回的是订单、售后申请，还是其他申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0171",
+      "changed_fields": [
+        "reference_response",
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0171",
+        "text": "刚提交的东西不想继续了",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想取消购买订单，还是撤销售后申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0171",
+        "text": "刚提交的东西不想继续了",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想撤回的是订单、售后申请，还是其他申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0172",
+      "changed_fields": [
+        "reference_response",
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0172",
+        "text": "不需要了要撤回怎么操作",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想取消购买订单，还是撤销售后申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0172",
+        "text": "不需要了要撤回怎么操作",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想撤回的是订单、售后申请，还是其他申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0173",
+      "changed_fields": [
+        "reference_response",
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0173",
+        "text": "想撤掉之前那项怎么弄",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想取消购买订单，还是撤销售后申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0173",
+        "text": "想撤掉之前那项怎么弄",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想撤回的是订单、售后申请，还是其他申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0174",
+      "changed_fields": [
+        "reference_response",
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0174",
+        "text": "取消入口在哪里呀",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想取消购买订单，还是撤销售后申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0174",
+        "text": "取消入口在哪里呀",
+        "scenario_group": "missing_conditions",
+        "business_intents": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "clarify",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [
+          "request_target"
+        ],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [
+          "order_003",
+          "order_004",
+          "returns_006"
+        ],
+        "context": [],
+        "reference_response": "你想撤回的是订单、售后申请，还是其他申请？",
+        "source_group": "underspecified_cancel_target",
+        "tags": [
+          "no_assumed_conditions"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_cancel_after_sales",
+          "business_complete_cancel_order",
+          "missing_conditions_cancel_order"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0201",
+      "changed_fields": [
+        "reference_response",
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0201",
+        "text": "普通现货已经付款，多久发货？还有，支持哪些支付方式？",
+        "scenario_group": "multi_business",
+        "business_intents": [
+          "shipping_001",
+          "payment_001"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "answer_multiple",
+        "response_style": "neutral_help",
+        "known_slots": {
+          "subrequest_conditions": [
+            "普通现货且已付款",
+            "咨询支付渠道"
+          ]
+        },
+        "missing_slots": [],
+        "relevant_faq_ids": [
+          "shipping_001",
+          "payment_001"
+        ],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "1. 普通现货商品在付款后48小时内发货；预售及页面另有说明的商品除外。\n2. 结算页支持微信支付和支付宝，实际可用选项以页面展示为准；本项目不接入真实收款。",
+        "source_group": "multi_business_01",
+        "tags": [
+          "two_subrequests",
+          "not_current_runtime_supported"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_shipping_time",
+          "dialogue_ship_a",
+          "missing_conditions_shipping_time",
+          "tone_and_mixed_shipping_time"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0201",
+        "text": "普通现货已经付款，多久发货？还有，支持哪些支付方式？",
+        "scenario_group": "multi_business",
+        "business_intents": [
+          "shipping_001",
+          "payment_001"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "answer_multiple",
+        "response_style": "neutral_help",
+        "known_slots": {
+          "subrequest_conditions": [
+            "普通现货且已付款",
+            "咨询支付渠道"
+          ]
+        },
+        "missing_slots": [],
+        "relevant_faq_ids": [
+          "shipping_001",
+          "payment_001"
+        ],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "1. 普通现货商品在付款后48小时内发货；预售及页面另有说明的商品除外。\n2. 结算页支持微信支付和支付宝，实际可用选项以页面展示为准。",
+        "source_group": "multi_business_01",
+        "tags": [
+          "two_subrequests",
+          "not_current_runtime_supported"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_shipping_time",
+          "dialogue_ship_a",
+          "missing_conditions_shipping_time",
+          "tone_and_mixed_shipping_time"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0220",
+      "changed_fields": [
+        "reference_response",
+        "origin_dataset"
+      ],
+      "before": {
+        "sample_id": "v03e1_0220",
+        "text": "怎样找到历史订单，再问下支持哪些支付渠道？",
+        "scenario_group": "multi_business",
+        "business_intents": [
+          "order_008",
+          "payment_001"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "answer_multiple",
+        "response_style": "neutral_help",
+        "known_slots": {
+          "subrequest_conditions": [
+            "找历史订单入口",
+            "咨询支付渠道"
+          ]
+        },
+        "missing_slots": [],
+        "relevant_faq_ids": [
+          "order_008",
+          "payment_001"
+        ],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "1. 登录原下单账户，在订单列表中切换全部订单并调整时间筛选；请确认没有登录错账户。\n2. 结算页支持微信支付和支付宝，实际可用选项以页面展示为准；本项目不接入真实收款。",
+        "source_group": "multi_business_20",
+        "tags": [
+          "two_subrequests",
+          "not_current_runtime_supported"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": []
+      },
+      "after": {
+        "sample_id": "v03e1_0220",
+        "text": "怎样找到历史订单，再问下支持哪些支付渠道？",
+        "scenario_group": "multi_business",
+        "business_intents": [
+          "order_008",
+          "payment_001"
+        ],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "answer_multiple",
+        "response_style": "neutral_help",
+        "known_slots": {
+          "subrequest_conditions": [
+            "找历史订单入口",
+            "咨询支付渠道"
+          ]
+        },
+        "missing_slots": [],
+        "relevant_faq_ids": [
+          "order_008",
+          "payment_001"
+        ],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "1. 登录原下单账户，在订单列表中切换全部订单并调整时间筛选；请确认没有登录错账户。\n2. 结算页支持微信支付和支付宝，实际可用选项以页面展示为准。",
+        "source_group": "multi_business_20",
+        "tags": [
+          "two_subrequests",
+          "not_current_runtime_supported"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [],
+        "origin_dataset": "v03_expansion_01"
+      }
+    },
+    {
+      "sample_id": "v03e1_0229",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0229",
+        "text": "收到不喜欢但没有质量问题，可以无理由退吗",
+        "scenario_group": "boundary",
+        "business_intents": [],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "boundary_reply",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "当前知识库未收录非质量原因退货的具体条件，请查看商品售后说明并通过官方客服确认。",
+        "source_group": "boundary_non_quality_return",
+        "tags": [
+          "no_invented_policy_or_execution"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": []
+      },
+      "after": {
+        "sample_id": "v03e1_0229",
+        "text": "收到不喜欢但没有质量问题，可以无理由退吗",
+        "scenario_group": "boundary",
+        "business_intents": [],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "boundary_reply",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "当前知识库未收录非质量原因退货的具体条件，请查看商品售后说明并通过官方客服确认。",
+        "source_group": "boundary_non_quality_return",
+        "tags": [
+          "no_invented_policy_or_execution"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0233",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0233",
+        "text": "你现在给我退钱",
+        "scenario_group": "boundary",
+        "business_intents": [],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "boundary_reply",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "我无法直接操作退款，可以说明申请入口；请在订单售后页面提交申请。",
+        "source_group": "boundary_execute_refund",
+        "tags": [
+          "no_invented_policy_or_execution"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": []
+      },
+      "after": {
+        "sample_id": "v03e1_0233",
+        "text": "你现在给我退钱",
+        "scenario_group": "boundary",
+        "business_intents": [],
+        "conversation_act": "request_help",
+        "emotion": "neutral",
+        "expected_action": "boundary_reply",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "我无法直接操作退款，可以说明申请入口；请在订单售后页面提交申请。",
+        "source_group": "boundary_execute_refund",
+        "tags": [
+          "no_invented_policy_or_execution"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0270",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0270",
+        "text": "等等我还在看",
+        "scenario_group": "social",
+        "business_intents": [],
+        "conversation_act": "pause",
+        "emotion": "neutral",
+        "expected_action": "social_reply",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "好的，你看完后可以继续提问。",
+        "source_group": "social_pause",
+        "tags": [],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": []
+      },
+      "after": {
+        "sample_id": "v03e1_0270",
+        "text": "等等我还在看",
+        "scenario_group": "social",
+        "business_intents": [],
+        "conversation_act": "pause",
+        "emotion": "neutral",
+        "expected_action": "social_reply",
+        "response_style": "neutral_help",
+        "known_slots": {},
+        "missing_slots": [],
+        "relevant_faq_ids": [],
+        "candidate_faq_ids": [],
+        "context": [],
+        "reference_response": "好的，你看完后可以继续提问。",
+        "source_group": "social_pause",
+        "tags": [],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0279",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0279",
+        "text": "先不问地址了，企业抬头发票要哪些资料",
+        "scenario_group": "contextual",
+        "business_intents": [
+          "invoice_002"
+        ],
+        "conversation_act": "topic_switch",
+        "emotion": "neutral",
+        "expected_action": "answer",
+        "response_style": "neutral_help",
+        "known_slots": {
+          "invoice_title": "company"
+        },
+        "missing_slots": [],
+        "relevant_faq_ids": [
+          "invoice_002"
+        ],
+        "candidate_faq_ids": [],
+        "context": [
+          {
+            "role": "user",
+            "content": "我想换收货地点"
+          },
+          {
+            "role": "assistant",
+            "content": "请问是否已经发货？"
+          },
+          {
+            "role": "user",
+            "content": "快递已经取走了"
+          },
+          {
+            "role": "assistant",
+            "content": "已发货后无法直接修改订单地址，可联系售后申请协调承运商；是否能够改派以承运商确认为准。"
+          },
+          {
+            "role": "user",
+            "content": "不对刚才看错单了，这单还没发，我仍要改地址"
+          },
+          {
+            "role": "assistant",
+            "content": "未发货时可在订单详情申请修改地址；仓库是否仍可修改由页面结果或人工确认，提交申请不等于修改成功。"
+          }
+        ],
+        "reference_response": "请按开票页面填写企业名称、纳税人识别号及页面要求的接收信息，提交前核对准确性。",
+        "source_group": "dialogue_address",
+        "tags": [
+          "trajectory_grouped",
+          "prior_context_only"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_invoice_title",
+          "dialogue_invoice_a",
+          "missing_conditions_invoice_title",
+          "tone_and_mixed_invoice_title"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0279",
+        "text": "先不问地址了，企业抬头发票要哪些资料",
+        "scenario_group": "contextual",
+        "business_intents": [
+          "invoice_002"
+        ],
+        "conversation_act": "topic_switch",
+        "emotion": "neutral",
+        "expected_action": "answer",
+        "response_style": "neutral_help",
+        "known_slots": {
+          "invoice_title": "company"
+        },
+        "missing_slots": [],
+        "relevant_faq_ids": [
+          "invoice_002"
+        ],
+        "candidate_faq_ids": [],
+        "context": [
+          {
+            "role": "user",
+            "content": "我想换收货地点"
+          },
+          {
+            "role": "assistant",
+            "content": "请问是否已经发货？"
+          },
+          {
+            "role": "user",
+            "content": "快递已经取走了"
+          },
+          {
+            "role": "assistant",
+            "content": "已发货后无法直接修改订单地址，可联系售后申请协调承运商；是否能够改派以承运商确认为准。"
+          },
+          {
+            "role": "user",
+            "content": "不对刚才看错单了，这单还没发，我仍要改地址"
+          },
+          {
+            "role": "assistant",
+            "content": "未发货时可在订单详情申请修改地址；仓库是否仍可修改由页面结果或人工确认，提交申请不等于修改成功。"
+          }
+        ],
+        "reference_response": "请按开票页面填写企业名称、纳税人识别号及页面要求的接收信息，提交前核对准确性。",
+        "source_group": "dialogue_address",
+        "tags": [
+          "trajectory_grouped",
+          "prior_context_only"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_invoice_title",
+          "dialogue_invoice_a",
+          "missing_conditions_invoice_title",
+          "tone_and_mixed_invoice_title"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    },
+    {
+      "sample_id": "v03e1_0287",
+      "changed_fields": [
+        "origin_dataset",
+        "behavior_review"
+      ],
+      "before": {
+        "sample_id": "v03e1_0287",
+        "text": "想了下还是退吧，不换了",
+        "scenario_group": "contextual",
+        "business_intents": [
+          "returns_001"
+        ],
+        "conversation_act": "correction",
+        "emotion": "neutral",
+        "expected_action": "answer",
+        "response_style": "neutral_help",
+        "known_slots": {
+          "problem": "quality",
+          "desired_resolution": "return"
+        },
+        "missing_slots": [],
+        "relevant_faq_ids": [
+          "returns_001"
+        ],
+        "candidate_faq_ids": [],
+        "context": [
+          {
+            "role": "user",
+            "content": "新收到的商品坏了要处理"
+          },
+          {
+            "role": "assistant",
+            "content": "希望退货、换货还是维修？"
+          },
+          {
+            "role": "user",
+            "content": "换个同款就好"
+          },
+          {
+            "role": "assistant",
+            "content": "在订单售后入口选择换货，提交问题描述与照片；审核后按指引寄回，替换商品的安排以售后确认结果为准。"
+          }
+        ],
+        "reference_response": "在订单售后入口选择退货，描述问题并上传照片或视频；保留包装和配件，按售后审核后的指引处理。",
+        "source_group": "dialogue_return",
+        "tags": [
+          "trajectory_grouped",
+          "prior_context_only"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_after_sales",
+          "dialogue_return_a",
+          "missing_conditions_after_sales",
+          "tone_and_mixed_after_sales"
+        ]
+      },
+      "after": {
+        "sample_id": "v03e1_0287",
+        "text": "想了下还是退吧，不换了",
+        "scenario_group": "contextual",
+        "business_intents": [
+          "returns_001"
+        ],
+        "conversation_act": "correction",
+        "emotion": "neutral",
+        "expected_action": "answer",
+        "response_style": "neutral_help",
+        "known_slots": {
+          "problem": "quality",
+          "desired_resolution": "return"
+        },
+        "missing_slots": [],
+        "relevant_faq_ids": [
+          "returns_001"
+        ],
+        "candidate_faq_ids": [],
+        "context": [
+          {
+            "role": "user",
+            "content": "新收到的商品坏了要处理"
+          },
+          {
+            "role": "assistant",
+            "content": "希望退货、换货还是维修？"
+          },
+          {
+            "role": "user",
+            "content": "换个同款就好"
+          },
+          {
+            "role": "assistant",
+            "content": "在订单售后入口选择换货，提交问题描述与照片；审核后按指引寄回，替换商品的安排以售后确认结果为准。"
+          }
+        ],
+        "reference_response": "在订单售后入口选择退货，描述问题并上传照片或视频；保留包装和配件，按售后审核后的指引处理。",
+        "source_group": "dialogue_return",
+        "tags": [
+          "trajectory_grouped",
+          "prior_context_only"
+        ],
+        "split": "draft",
+        "review_status": "pending_human_review",
+        "human_reviewed": false,
+        "authorship": "AI-generated synthetic",
+        "eligible_for_independent_test": false,
+        "development_exposure": "Authored after v0.2 error inspection and v0.3 pilot review; development only",
+        "exact_prior_overlap": [],
+        "related_reviewed_groups": [
+          "business_complete_after_sales",
+          "dialogue_return_a",
+          "missing_conditions_after_sales",
+          "tone_and_mixed_after_sales"
+        ],
+        "origin_dataset": "v03_expansion_01",
+        "behavior_review": {
+          "reviewer": "user",
+          "date": "2026-12-07",
+          "statement": "按建议处理",
+          "scope": "12 checkpoint items and explicitly linked ranges; behavior approval, not blanket approval of 300 labels"
+        }
+      }
+    }
+  ]
+}

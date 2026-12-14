@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "epochs": 3,
+  "batch_size": 16,
+  "learning_rate": 0.00001,
+  "weight_decay": 0.01,
+  "max_length": 128,
+  "temperature": 0.05,
+  "negative_count": 3,
+  "warmup_ratio": 0.1,
+  "max_grad_norm": 1.0,
+  "precision": "fp32",
+  "selection": "strictly improve new development MRR while old validation Top-1 is no lower than epoch 0; ties keep earliest",
+  "pooling": "CLS",
+  "normalization": "L2",
+  "query_prefix": "",
+  "expected_initial_weights_sha256": "182533144cc9acbaa6e58d8a62f62dd5d00b46ad916d6c5d7294bbe1a89ee638"
+}

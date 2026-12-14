@@ -1,0 +1,4 @@
+# Python 3.11 recommended. CPU inference, tests and evaluation.
+# On Linux CPU-only: install torch from its CPU index before this file.
+torch==2.6.0
+-r requirements-model.txt

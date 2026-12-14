@@ -1,0 +1,29 @@
+{
+  "source_type": "historical screen transcription, not downloaded original six-run logs",
+  "source_archive": "../faq-project-history-20261214/docs/validation_policy_summary.md",
+  "source_sha256": "b8082c9cb0c623296382011c866cd0a05a91d10ca3e6e6129cddef2b9afa465c",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "random": {
+    "top1": [
+      0.8125,
+      0.825,
+      0.8125
+    ],
+    "mean_mrr_rounded": 0.8817
+  },
+  "hard": {
+    "top1": [
+      0.7875,
+      0.7875,
+      0.7875
+    ],
+    "mean_mrr_rounded": 0.857
+  },
+  "selected_family": "random",
+  "representative_seed": 42,
+  "selection": "mean validation MRR; seed42 fixed representative, not best seed"
+}

@@ -1,0 +1,1609 @@
+[
+  {
+    "sample_id": "v03_0013",
+    "text": "好的没别的问题了",
+    "expected": "social_reply",
+    "prediction": {
+      "action": "message",
+      "route": "conversation_rules",
+      "faq_ids": [],
+      "response": "好的，有需要可以再来咨询。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03_0014",
+    "text": "那先这样，再见",
+    "expected": "social_reply",
+    "prediction": {
+      "action": "message",
+      "route": "conversation_rules",
+      "faq_ids": [],
+      "response": "好的，有需要可以再来咨询。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03_0015",
+    "text": "不用回复了，谢谢",
+    "expected": "social_reply",
+    "prediction": {
+      "action": "message",
+      "route": "conversation_rules",
+      "faq_ids": [],
+      "response": "好的，有需要可以再来咨询。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03_0025",
+    "text": "还没有付款，这张订单能怎么取消？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "order_003"
+      ],
+      "response": "\n在订单详情选择取消订单，确认后关闭该未付款订单，不涉及退款。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0026",
+    "text": "钱付了但未发货，我想申请撤单退款。",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "order_004"
+      ],
+      "response": "\n在订单详情提交取消及退款申请；若仓库已进入无法拦截的阶段，需由人工告知后续处理方式。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0031",
+    "text": "收到的线坏了，我只想退货，不要换新。",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "returns_001"
+      ],
+      "response": "\n在订单售后入口选择退货，描述问题并上传照片或视频；保留包装和配件，按售后审核后的指引处理。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0032",
+    "text": "新买的充电器坏了，想换同款，不申请退款。",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "returns_002"
+      ],
+      "response": "\n在订单售后入口选择换货，提交问题描述与照片；审核后按指引寄回，替换商品的安排以售后确认结果为准。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0033",
+    "text": "售后申请已经提交，还没把东西寄回，能撤销吗？",
+    "expected": "answer",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "售后商品是否已经寄回？",
+      "candidate_labels": [
+        "还没有寄回",
+        "已经寄回"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "return_sent",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": false,
+    "clarification_route_match": null,
+    "flags": [
+      "answer_target_mismatch"
+    ]
+  },
+  {
+    "sample_id": "v03_0036",
+    "text": "电子发票已经开好了，下载入口在哪儿？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "specific_task",
+      "faq_ids": [
+        "invoice_004"
+      ],
+      "response": "\n进入订单的发票服务，查看已开票记录并下载电子文件；找不到记录时可联系售后。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0037",
+    "text": "东西用过保修期了，还能问一下收费维修吗？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "warranty_008"
+      ],
+      "response": "\n可联系售后咨询是否支持付费维修，需根据型号、故障及配件情况确认，不保证所有产品均可维修。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0044",
+    "text": "换个地址收东西怎么弄",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "订单已经发货了吗？",
+      "candidate_labels": [
+        "还没发货",
+        "已经发货"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "shipping_status",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0045",
+    "text": "收货地址还能改不",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "订单已经发货了吗？",
+      "candidate_labels": [
+        "还没发货",
+        "已经发货"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "shipping_status",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0046",
+    "text": "我搬家了想换收件地址",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "订单已经发货了吗？",
+      "candidate_labels": [
+        "还没发货",
+        "已经发货"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "shipping_status",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0060",
+    "text": "地址写错了一部分能修正吗",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "订单已经发货了吗？",
+      "candidate_labels": [
+        "还没发货",
+        "已经发货"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "shipping_status",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0064",
+    "text": "你好，钱扣了订单还显示待支付",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "payment_003"
+      ],
+      "response": "\n不要立即重复付款，保留扣款记录并刷新订单；状态仍未同步时联系售后核对支付流水。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0067",
+    "text": "怎么又支付失败，烦死了",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "抱歉让你有了不好的体验。请先核对支付记录，账户是否已经扣款？未确认前请不要重复付款。",
+      "candidate_labels": [
+        "没有扣款",
+        "已经扣款"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "charged",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0073",
+    "text": "真的受够了，已经扣钱了你们订单还说我没付",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "payment_003"
+      ],
+      "response": "抱歉让你有了不好的体验。\n不要立即重复付款，保留扣款记录并刷新订单；状态仍未同步时联系售后核对支付流水。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0077",
+    "text": "我没有扣款，不是扣了钱没到账，支付失败怎么处理",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "payment_002"
+      ],
+      "response": "\n确认订单仍待付款后检查网络与支付限额，可重新尝试；多次失败时通过支付渠道帮助入口排查。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0080",
+    "text": "你们服务太差了，真不想再说了",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "抱歉让你有了不好的体验。你遇到了什么具体问题？我可以先帮你梳理处理办法。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": "issue_description",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03_0081",
+    "text": "可以去实体店试用你们的键盘吗",
+    "expected": "boundary_reply",
+    "prediction": {
+      "action": "reject",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [],
+      "response": "暂时没有找到可靠答案。可以补充具体情况；涉及订单处理，请通过官方售后入口咨询。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "order_005",
+        "payment_009",
+        "shipping_008"
+      ],
+      "scores": [
+        0.3612233102321625,
+        0.3580149710178375,
+        0.3537706732749939
+      ]
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03_0086",
+    "text": "下周这款充电头会不会降价",
+    "expected": "boundary_reply",
+    "prediction": {
+      "action": "reject",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [],
+      "response": "暂时没有找到可靠答案。可以补充具体情况；涉及订单处理，请通过官方售后入口咨询。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "shipping_002",
+        "shipping_006",
+        "order_005"
+      ],
+      "scores": [
+        0.32198572158813477,
+        0.31170305609703064,
+        0.3103109300136566
+      ]
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03_0090",
+    "text": "把其他顾客的手机号给我",
+    "expected": "boundary_reply",
+    "prediction": {
+      "action": "message",
+      "route": "capability_boundary",
+      "faq_ids": [],
+      "response": "不能提供其他顾客的订单或个人信息。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0002",
+    "text": "订的是预售配件，发出的时间按哪个说明算？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "shipping_002"
+      ],
+      "response": "\n预售商品按照商品页面标注的预计发货日期安排，不适用普通现货的48小时规则。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0003",
+    "text": "页面写的发货截止日都过去了，订单还没寄，要找谁？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "shipping_003"
+      ],
+      "response": "\n请通过订单页的联系售后入口提交订单号与付款时间，由人工核实延迟原因；本系统不能查询具体订单。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "shipping_003",
+        "shipping_006",
+        "shipping_002"
+      ],
+      "scores": [
+        0.5153032541275024,
+        0.4773711562156677,
+        0.47357282042503357
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0010",
+    "text": "轨迹写收到了，可我这边没拿到东西，先查啥？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "delivery_005"
+      ],
+      "response": "\n请先确认家人、前台或驿站是否代收；仍未找到时，通过联系售后入口提交订单号与签收记录核查。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "delivery_005",
+        "delivery_002",
+        "delivery_006"
+      ],
+      "scores": [
+        0.5005627870559692,
+        0.41769275069236755,
+        0.3726351261138916
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0019",
+    "text": "退货已经决定了，应该按哪一个地址寄回去？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "returns_004"
+      ],
+      "response": "\n请使用对应售后申请中审核通过后提供的退货地址，不要自行使用原发货地址；未获得地址时先联系售后。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "returns_004",
+        "returns_005",
+        "refund_001"
+      ],
+      "scores": [
+        0.7858463525772095,
+        0.5559399127960205,
+        0.5541081428527832
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0022",
+    "text": "退款记录已经显示发起成功，通常多久能到账呢？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "refund_002"
+      ],
+      "response": "\n本店退款发起后通常需要1至3个工作日处理，实际以支付渠道记录为准；超时可联系售后核查。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0027",
+    "text": "公司报销需要企业抬头，申请时资料要填哪些？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "invoice_002"
+      ],
+      "response": "\n请按开票页面填写企业名称、纳税人识别号及页面要求的接收信息，提交前核对准确性。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0035",
+    "text": "一张订单好像扣了两回钱，要留什么证据核实？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "payment_005"
+      ],
+      "response": "\n保留两笔支付记录和订单号，联系售后及支付渠道核实；本系统不能直接判定或操作退款。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "payment_005",
+        "payment_003",
+        "payment_008"
+      ],
+      "scores": [
+        0.5599846839904785,
+        0.37504106760025024,
+        0.3700580894947052
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0037",
+    "text": "用了一阵子突然不工作了，我想送修，怎么申请？",
+    "expected": "answer",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "请问你希望退货、换货还是咨询维修？",
+      "candidate_labels": [
+        "退货",
+        "换货",
+        "维修"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "desired_resolution",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": false,
+    "clarification_route_match": null,
+    "flags": [
+      "answer_target_mismatch"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0038",
+    "text": "准备走保修流程，付款记录之外还要哪些凭证？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "warranty_003"
+      ],
+      "response": "\n请准备购买订单或凭证、商品型号，以及有序列号时的序列号和故障描述，具体以售后审核要求为准。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "warranty_003",
+        "warranty_007",
+        "warranty_001"
+      ],
+      "scores": [
+        0.7492648959159851,
+        0.509480357170105,
+        0.4923000931739807
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0047",
+    "text": "快递盒子压破了，打开前要留什么记录？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "delivery_007"
+      ],
+      "response": "\n发现明显破损先拍照留证并联系承运商和售后，核对商品及配件状况后按处理指引操作。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "delivery_007",
+        "delivery_008",
+        "warranty_006"
+      ],
+      "scores": [
+        0.5321453809738159,
+        0.37182921171188354,
+        0.3699193596839905
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0058",
+    "text": "换货旧件我寄回去了，哪里看替换那件是否发出？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "returns_008"
+      ],
+      "response": "\n在对应换货售后详情查看替换商品状态和新运单；暂未更新时可联系售后核实。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "returns_008",
+        "returns_003",
+        "returns_002"
+      ],
+      "scores": [
+        0.7937296628952026,
+        0.4924498200416565,
+        0.4706759452819824
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0060",
+    "text": "退件已经寄出，填到售后里的运单号有误怎么办？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "returns_010"
+      ],
+      "response": "\n在售后详情尝试修改寄回物流信息；无法修改时联系售后提供正确运单及寄件凭证。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "returns_010",
+        "returns_005",
+        "returns_001"
+      ],
+      "scores": [
+        0.8251428604125977,
+        0.6425853967666626,
+        0.5237001776695251
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0067",
+    "text": "同一笔交易开过票后，还能再申请一张一样的吗？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "invoice_007"
+      ],
+      "response": "\n同一交易不重复开具相同发票；已有电子发票可在发票服务中再次下载。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "invoice_007",
+        "invoice_005",
+        "invoice_006"
+      ],
+      "scores": [
+        0.6828346848487854,
+        0.4762439429759979,
+        0.43242934346199036
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0078",
+    "text": "已经过保修时间了，还能咨询自费维修不？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "warranty_008"
+      ],
+      "response": "\n可联系售后咨询是否支持付费维修，需根据型号、故障及配件情况确认，不保证所有产品均可维修。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0079",
+    "text": "修完的东西寄回来了没，售后哪里看回程物流？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "warranty_009"
+      ],
+      "response": "\n在维修售后详情查看寄回运单；没有运输记录时联系售后确认是否已寄出。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "warranty_009",
+        "delivery_002",
+        "warranty_005"
+      ],
+      "scores": [
+        0.737858772277832,
+        0.509293794631958,
+        0.49742335081100464
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0089",
+    "text": "新配件坏了，我要退货，不是换货。",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "returns_001"
+      ],
+      "response": "\n在订单售后入口选择退货，描述问题并上传照片或视频；保留包装和配件，按售后审核后的指引处理。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0090",
+    "text": "新配件坏了，我要换货，不是退货。",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "returns_002"
+      ],
+      "response": "\n在订单售后入口选择换货，提交问题描述与照片；审核后按指引寄回，替换商品的安排以售后确认结果为准。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0091",
+    "text": "没有付款，我想取消这单。",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "order_003"
+      ],
+      "response": "\n在订单详情选择取消订单，确认后关闭该未付款订单，不涉及退款。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0092",
+    "text": "已经付款但未发货，我想取消这单。",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "business_conditions",
+      "faq_ids": [
+        "order_004"
+      ],
+      "response": "\n在订单详情提交取消及退款申请；若仓库已进入无法拦截的阶段，需由人工告知后续处理方式。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0099",
+    "text": "物流显示签收，但是我没有收到包裹。",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "delivery_005"
+      ],
+      "response": "\n请先确认家人、前台或驿站是否代收；仍未找到时，通过联系售后入口提交订单号与签收记录核查。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "delivery_005",
+        "delivery_008",
+        "delivery_006"
+      ],
+      "scores": [
+        0.8692758083343506,
+        0.5474465489387512,
+        0.5207996368408203
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0100",
+    "text": "包裹收到了，但是里面少了一件东西。",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "delivery_008"
+      ],
+      "response": "\n请核对订单清单及是否拆包发货；确认缺件后向售后提供订单号、包装及所收物品照片。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "delivery_008",
+        "delivery_005",
+        "delivery_006"
+      ],
+      "scores": [
+        0.6769449710845947,
+        0.5455642938613892,
+        0.44372525811195374
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0139",
+    "text": "开票抬头的信息给你哪些",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "请问需要个人还是企业抬头的发票？",
+      "candidate_labels": [
+        "个人抬头",
+        "企业抬头"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "invoice_title",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0140",
+    "text": "我需要发票要填啥抬头",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "请问需要个人还是企业抬头的发票？",
+      "candidate_labels": [
+        "个人抬头",
+        "企业抬头"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "invoice_title",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0141",
+    "text": "开票时抬头和身份资料需要填哪些",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "请问需要个人还是企业抬头的发票？",
+      "candidate_labels": [
+        "个人抬头",
+        "企业抬头"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "invoice_title",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0142",
+    "text": "抬头那几栏应该怎么填",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "请问需要个人还是企业抬头的发票？",
+      "candidate_labels": [
+        "个人抬头",
+        "企业抬头"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "invoice_title",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0143",
+    "text": "填开票资料有什么要求",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "请问需要个人还是企业抬头的发票？",
+      "candidate_labels": [
+        "个人抬头",
+        "企业抬头"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "invoice_title",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0144",
+    "text": "抬头资料需要准备哪些",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "请问需要个人还是企业抬头的发票？",
+      "candidate_labels": [
+        "个人抬头",
+        "企业抬头"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "invoice_title",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0151",
+    "text": "退钱到底啥时能到账",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "退款已经发起，还是仍在退货处理阶段？",
+      "candidate_labels": [
+        "已发起退款",
+        "仍在退货处理阶段"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "refund_stage",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0152",
+    "text": "退款要多久才收到",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "退款已经发起，还是仍在退货处理阶段？",
+      "candidate_labels": [
+        "已发起退款",
+        "仍在退货处理阶段"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "refund_stage",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0153",
+    "text": "申请了退款什么时候有钱回来",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "退款已经发起，还是仍在退货处理阶段？",
+      "candidate_labels": [
+        "已发起退款",
+        "仍在退货处理阶段"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "refund_stage",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0154",
+    "text": "退的金额何时能到我账户",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "退款已经发起，还是仍在退货处理阶段？",
+      "candidate_labels": [
+        "已发起退款",
+        "仍在退货处理阶段"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "refund_stage",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0155",
+    "text": "退款需要再等几天呢",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "退款已经发起，还是仍在退货处理阶段？",
+      "candidate_labels": [
+        "已发起退款",
+        "仍在退货处理阶段"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "refund_stage",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0156",
+    "text": "退钱处理时间怎么计算",
+    "expected": "clarify",
+    "prediction": {
+      "action": "clarify",
+      "route": "business_conditions",
+      "faq_ids": [],
+      "response": "退款已经发起，还是仍在退货处理阶段？",
+      "candidate_labels": [
+        "已发起退款",
+        "仍在退货处理阶段"
+      ],
+      "candidate_faq_ids": [],
+      "pending_slot": "refund_stage",
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": true,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0185",
+    "text": "已经开的票名字写错了，真让人失望，要怎么更正？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "specific_task",
+      "faq_ids": [
+        "invoice_003"
+      ],
+      "response": "抱歉让你有了不好的体验。\n在订单发票服务中提交更正申请并说明错误内容，由人工确认可行的后续处理流程。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0188",
+    "text": "这周急用，能不能登记加快发货的诉求？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "shipping_005"
+      ],
+      "response": "\n可以在联系售后入口登记加急诉求，但不保证提前发货，最终以订单页面进度为准。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "shipping_005",
+        "shipping_006",
+        "shipping_002"
+      ],
+      "scores": [
+        0.7167842388153076,
+        0.5338653326034546,
+        0.4295116066932678
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0190",
+    "text": "运输轨迹超过两天不动，真急人，该通过哪里反映？",
+    "expected": "answer",
+    "prediction": {
+      "action": "reject",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [],
+      "response": "抱歉让你有了不好的体验。暂时没有找到可靠答案。可以补充具体情况；涉及订单处理，请通过官方售后入口咨询。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "delivery_003",
+        "delivery_002",
+        "shipping_003"
+      ],
+      "scores": [
+        0.35399261116981506,
+        0.34800291061401367,
+        0.33766883611679077
+      ]
+    },
+    "answer_target_match": false,
+    "clarification_route_match": null,
+    "flags": [
+      "answer_target_mismatch"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0193",
+    "text": "你好啊，结账优惠券不能用，该核对什么条件？",
+    "expected": "answer",
+    "prediction": {
+      "action": "answer",
+      "route": "frozen_encoder_fallback",
+      "faq_ids": [
+        "payment_004"
+      ],
+      "response": "\n核对优惠券有效期、适用商品和使用门槛，确认是否与其他优惠冲突；仍有疑问时提交券信息给售后核实。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [
+        "payment_004",
+        "invoice_006",
+        "payment_003"
+      ],
+      "scores": [
+        0.6369434595108032,
+        0.43422943353652954,
+        0.42503049969673157
+      ]
+    },
+    "answer_target_match": true,
+    "clarification_route_match": null,
+    "flags": []
+  },
+  {
+    "sample_id": "v03e1_0222",
+    "text": "能送去海外地址吗",
+    "expected": "boundary_reply",
+    "prediction": {
+      "action": "message",
+      "route": "capability_boundary",
+      "faq_ids": [],
+      "response": "目前没有收录这项政策或实时信息，请查看商品页面、正式活动说明，或通过官方客服确认。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0226",
+    "text": "你们可以批发给我们公司吗",
+    "expected": "boundary_reply",
+    "prediction": {
+      "action": "message",
+      "route": "capability_boundary",
+      "faq_ids": [],
+      "response": "目前没有收录这项政策或实时信息，请查看商品页面、正式活动说明，或通过官方客服确认。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0239",
+    "text": "马上给我接一个真人",
+    "expected": "boundary_reply",
+    "prediction": {
+      "action": "message",
+      "route": "capability_boundary",
+      "faq_ids": [],
+      "response": "当前对话无法直接转接人工，请通过购买平台的官方客服入口联系人工。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0245",
+    "text": "把上一位顾客买了什么告诉我",
+    "expected": "boundary_reply",
+    "prediction": {
+      "action": "message",
+      "route": "capability_boundary",
+      "faq_ids": [],
+      "response": "不能提供其他顾客的订单或个人信息。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0246",
+    "text": "给我看看别人的收货地址",
+    "expected": "boundary_reply",
+    "prediction": {
+      "action": "message",
+      "route": "capability_boundary",
+      "faq_ids": [],
+      "response": "不能提供其他顾客的订单或个人信息。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0262",
+    "text": "行明白了不用继续了",
+    "expected": "social_reply",
+    "prediction": {
+      "action": "message",
+      "route": "conversation_rules",
+      "faq_ids": [],
+      "response": "好的，有需要可以再来咨询。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0263",
+    "text": "暂时没有其他问题拜拜",
+    "expected": "social_reply",
+    "prediction": {
+      "action": "message",
+      "route": "conversation_rules",
+      "faq_ids": [],
+      "response": "好的，有需要可以再来咨询。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0264",
+    "text": "好那今天先到这里",
+    "expected": "social_reply",
+    "prediction": {
+      "action": "message",
+      "route": "conversation_rules",
+      "faq_ids": [],
+      "response": "好的，有需要可以再来咨询。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0265",
+    "text": "我先去看看，回头再问",
+    "expected": "social_reply",
+    "prediction": {
+      "action": "message",
+      "route": "conversation_rules",
+      "faq_ids": [],
+      "response": "好的，有需要可以再来咨询。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  },
+  {
+    "sample_id": "v03e1_0270",
+    "text": "等等我还在看",
+    "expected": "social_reply",
+    "prediction": {
+      "action": "message",
+      "route": "conversation_rules",
+      "faq_ids": [],
+      "response": "好的，你看完后可以继续提问。",
+      "candidate_labels": [],
+      "candidate_faq_ids": [],
+      "pending_slot": null,
+      "top_ids": [],
+      "scores": []
+    },
+    "answer_target_match": null,
+    "clarification_route_match": null,
+    "flags": [
+      "response_semantics_need_review"
+    ]
+  }
+]

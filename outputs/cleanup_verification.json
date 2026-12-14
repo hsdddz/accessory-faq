@@ -1,0 +1,17 @@
+{
+  "400": true,
+  "40": true,
+  "training_sources_match_gpu_run": {
+    "training/adapt_single.py": true,
+    "training/train.py": true,
+    "faq/neural.py": true,
+    "faq/evaluate.py": true,
+    "configs/adapt_single.json": true
+  },
+  "frozen_data": "0.2-synthetic-pilot",
+  "unit_tests_passed": 101,
+  "http": 30,
+  "dom_checks_passed": 2,
+  "browser_visual_qa": false,
+  "transport_idle_connection_check": true
+}

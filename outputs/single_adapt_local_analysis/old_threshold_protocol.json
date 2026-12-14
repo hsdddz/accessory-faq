@@ -1,0 +1,71 @@
+{
+  "name": "single_adapt_seed42_epoch2",
+  "model_path": "models/faq-single-adapt-seed42",
+  "knowledge_base": "data/single_adaptation_v1/knowledge_base.json",
+  "sha256": {
+    "models/faq-single-adapt-seed42/model.safetensors": "50d7e832e6e86f80c20367660947e23ac8b62b14809c1f8265be549038c48d28",
+    "models/faq-single-adapt-seed42/tokenizer_config.json": "5c773da956b129eb42ad24e7a00ddab347c0accfec8f3a1d9213abcc6351bc9e",
+    "models/faq-single-adapt-seed42/special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "models/faq-single-adapt-seed42/config.json": "def0e46de71328d89acbbbc4e55c8274982518153f1e69ef0e3710a3fab421d7",
+    "models/faq-single-adapt-seed42/tokenizer.json": "b0d34f6f7b3287af74acab7a7023dea7140d249981c7dd20f4f0d5f89bc265b8",
+    "models/faq-single-adapt-seed42/vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+    "data/single_adaptation_v1/knowledge_base.json": "42baccee31d50e1dd0f5da5f1a536361762f2e04388e032b0783f68005911e3e"
+  },
+  "policy": {
+    "threshold": 0.53,
+    "margin": 0.07
+  },
+  "calibration_plan": {
+    "data": "data/single_adaptation_v1/val_policy.jsonl",
+    "sha256": "6d36b4e5dbb35fd577132b8f4c0035503a987231d9091175a999c79ad67c4703",
+    "objective": "maximize correct direct answers with zero incorrect or unwarranted direct FAQ answers; ties prefer clarification proxy then closest original thresholds",
+    "thresholds": [
+      0.4,
+      0.42,
+      0.44,
+      0.46,
+      0.48,
+      0.5,
+      0.52,
+      0.53,
+      0.54,
+      0.56,
+      0.58,
+      0.6,
+      0.62,
+      0.64,
+      0.66,
+      0.68,
+      0.7,
+      0.72,
+      0.74,
+      0.76,
+      0.78,
+      0.8
+    ],
+    "margins": [
+      0.0,
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06,
+      0.07,
+      0.08,
+      0.09,
+      0.1,
+      0.11,
+      0.12,
+      0.13,
+      0.14,
+      0.15,
+      0.16
+    ],
+    "independent_test": false,
+    "supplement_used": false,
+    "final_test_used": false
+  },
+  "independent_test": false,
+  "status": "diagnostic_old_thresholds_not_calibrated"
+}

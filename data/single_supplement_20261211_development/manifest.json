@@ -1,0 +1,12 @@
+{
+  "sample_count": 40,
+  "source_sha256": {
+    "single_supplement_20261211_reviewed": "5d4919df0db12766691beb4f76f90fff98823878c125b49943787b8a17b82458"
+  },
+  "derived_sha256": "2f76106cb0afd35b3f2196c615d57077b23aff2389d0eee677275bf69a500f41",
+  "source_review_counts": {
+    "human_reviewed": 40
+  },
+  "independent_test": false,
+  "adapter_note": "Neutral emotion for diagnostic adapter only; source rows have no emotion labels. Group IDs do not imply independent origin."
+}

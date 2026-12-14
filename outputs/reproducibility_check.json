@@ -1,0 +1,20 @@
+{
+  "scope": "Clean source extraction plus offline installation of the exact release model archives; existing local Python environment reused",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.9.1",
+    "transformers": "4.57.3",
+    "device": "cpu"
+  },
+  "unit_tests_passed": 104,
+  "frozen_data_verified": true,
+  "three_model_archives_verified": true,
+  "saved_original_test_metrics_verified": true,
+  "saved_adaptation_metrics_verified": true,
+  "development_400_matches": true,
+  "development_40_matches": true,
+  "gpu_training_executed": false,
+  "fresh_environment_ci": "pending publication",
+  "github_repository_created": false,
+  "model_manifest_sha256": "dddf17fd402eb376360018c7562ee89b9147796a069c33b280331b9088362358"
+}

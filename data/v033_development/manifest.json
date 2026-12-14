@@ -1,0 +1,1844 @@
+{
+  "schema_version": "v03-development-view-1",
+  "sample_count": 400,
+  "source_sha256": {
+    "v033_reviewed": "63cf0a44080a16a6d5557eacff341c04c0fac9d9f4c463fc5003ad7786f2eaa9"
+  },
+  "derived_sha256": "630a3419029e853b2fa1db769f0d419e3243e78aea0eeb0ecd1aa93e6e629891",
+  "source_review_counts": {
+    "human_reviewed": 350,
+    "pending_human_review": 50
+  },
+  "actions": {
+    "social_reply": 44,
+    "answer": 205,
+    "clarify": 91,
+    "boundary_reply": 40,
+    "answer_multiple": 20
+  },
+  "group_count": 240,
+  "largest_group": 10,
+  "groups": {
+    "group_v03_0001": [
+      "v03_0001",
+      "v03_0002",
+      "v03_0003",
+      "v03_0004",
+      "v03e1_0251",
+      "v03e1_0253"
+    ],
+    "group_v03_0005": [
+      "v03_0005",
+      "v03_0006",
+      "v03_0007",
+      "v03e1_0252",
+      "v03e1_0254",
+      "v03e1_0255",
+      "v03e1_0256"
+    ],
+    "group_v03_0008": [
+      "v03_0008",
+      "v03_0009",
+      "v03_0010",
+      "v03_0011",
+      "v03_0012",
+      "v03e1_0257",
+      "v03e1_0258",
+      "v03e1_0259",
+      "v03e1_0260",
+      "v03e1_0261"
+    ],
+    "group_v03_0013": [
+      "v03_0013",
+      "v03_0014",
+      "v03_0015",
+      "v03e1_0262",
+      "v03e1_0263",
+      "v03e1_0264",
+      "v03e1_0265"
+    ],
+    "group_v03_0016": [
+      "v03_0016",
+      "v03_0017",
+      "v03e1_0266"
+    ],
+    "group_v03_0018": [
+      "v03_0018",
+      "v03_0019",
+      "v03e1_0268",
+      "v03e1_0269"
+    ],
+    "group_v03_0020": [
+      "v03_0020"
+    ],
+    "group_v03_0021": [
+      "v03_0021",
+      "v03_0022"
+    ],
+    "group_v03_0023": [
+      "v03_0023",
+      "v03_0024"
+    ],
+    "group_v03_0025": [
+      "v03_0025",
+      "v03_0026"
+    ],
+    "group_v03_0027": [
+      "v03_0027",
+      "v03_0028"
+    ],
+    "group_v03_0029": [
+      "v03_0029",
+      "v03_0030"
+    ],
+    "group_v03_0031": [
+      "v03_0031",
+      "v03_0032"
+    ],
+    "group_v03_0033": [
+      "v03_0033"
+    ],
+    "group_v03_0034": [
+      "v03_0034",
+      "v03_0035"
+    ],
+    "group_v03_0036": [
+      "v03_0036"
+    ],
+    "group_v03_0037": [
+      "v03_0037"
+    ],
+    "group_v03_0038": [
+      "v03_0038"
+    ],
+    "group_v03_0039": [
+      "v03_0039"
+    ],
+    "group_v03_0040": [
+      "v03_0040"
+    ],
+    "group_v03_0041": [
+      "v03_0041",
+      "v03_0042",
+      "v03_0043",
+      "v03_0059"
+    ],
+    "group_v03_0044": [
+      "v03_0044",
+      "v03_0045",
+      "v03_0046",
+      "v03_0060"
+    ],
+    "group_v03_0047": [
+      "v03_0047",
+      "v03_0048",
+      "v03_0049"
+    ],
+    "group_v03_0050": [
+      "v03_0050",
+      "v03_0051",
+      "v03_0052"
+    ],
+    "group_v03_0053": [
+      "v03_0053",
+      "v03_0054"
+    ],
+    "group_v03_0055": [
+      "v03_0055",
+      "v03_0056"
+    ],
+    "group_v03_0057": [
+      "v03_0057",
+      "v03_0058"
+    ],
+    "group_v03_0061": [
+      "v03_0061",
+      "v03_0066",
+      "v03_0071"
+    ],
+    "group_v03_0062": [
+      "v03_0062",
+      "v03_0065",
+      "v03_0070",
+      "v03_0078"
+    ],
+    "group_v03_0063": [
+      "v03_0063",
+      "v03_0072"
+    ],
+    "group_v03_0064": [
+      "v03_0064",
+      "v03_0067",
+      "v03_0073",
+      "v03_0077"
+    ],
+    "group_v03_0068": [
+      "v03_0068"
+    ],
+    "group_v03_0069": [
+      "v03_0069",
+      "v03_0076"
+    ],
+    "group_v03_0074": [
+      "v03_0074"
+    ],
+    "group_v03_0075": [
+      "v03_0075"
+    ],
+    "group_v03_0079": [
+      "v03_0079"
+    ],
+    "group_v03_0080": [
+      "v03_0080"
+    ],
+    "group_v03_0081": [
+      "v03_0081",
+      "v03_0086"
+    ],
+    "group_v03_0082": [
+      "v03_0082"
+    ],
+    "group_v03_0083": [
+      "v03_0083",
+      "v03_0084",
+      "v03_0085"
+    ],
+    "group_v03_0087": [
+      "v03_0087"
+    ],
+    "group_v03_0088": [
+      "v03_0088",
+      "v03_0089"
+    ],
+    "group_v03_0090": [
+      "v03_0090"
+    ],
+    "group_v03_0091": [
+      "v03_0091",
+      "v03_0092"
+    ],
+    "group_v03_0093": [
+      "v03_0093",
+      "v03_0094"
+    ],
+    "group_v03_0095": [
+      "v03_0095",
+      "v03_0096"
+    ],
+    "group_v03_0097": [
+      "v03_0097",
+      "v03_0098"
+    ],
+    "group_v03_0099": [
+      "v03_0099",
+      "v03_0100"
+    ],
+    "group_v03e1_0001": [
+      "v03e1_0001"
+    ],
+    "group_v03e1_0002": [
+      "v03e1_0002"
+    ],
+    "group_v03e1_0003": [
+      "v03e1_0003"
+    ],
+    "group_v03e1_0004": [
+      "v03e1_0004"
+    ],
+    "group_v03e1_0005": [
+      "v03e1_0005"
+    ],
+    "group_v03e1_0006": [
+      "v03e1_0006"
+    ],
+    "group_v03e1_0007": [
+      "v03e1_0007"
+    ],
+    "group_v03e1_0008": [
+      "v03e1_0008"
+    ],
+    "group_v03e1_0009": [
+      "v03e1_0009"
+    ],
+    "group_v03e1_0010": [
+      "v03e1_0010"
+    ],
+    "group_v03e1_0011": [
+      "v03e1_0011"
+    ],
+    "group_v03e1_0012": [
+      "v03e1_0012"
+    ],
+    "group_v03e1_0013": [
+      "v03e1_0013"
+    ],
+    "group_v03e1_0014": [
+      "v03e1_0014"
+    ],
+    "group_v03e1_0015": [
+      "v03e1_0015"
+    ],
+    "group_v03e1_0016": [
+      "v03e1_0016"
+    ],
+    "group_v03e1_0017": [
+      "v03e1_0017"
+    ],
+    "group_v03e1_0018": [
+      "v03e1_0018"
+    ],
+    "group_v03e1_0019": [
+      "v03e1_0019"
+    ],
+    "group_v03e1_0020": [
+      "v03e1_0020"
+    ],
+    "group_v03e1_0021": [
+      "v03e1_0021"
+    ],
+    "group_v03e1_0022": [
+      "v03e1_0022"
+    ],
+    "group_v03e1_0023": [
+      "v03e1_0023"
+    ],
+    "group_v03e1_0024": [
+      "v03e1_0024"
+    ],
+    "group_v03e1_0025": [
+      "v03e1_0025"
+    ],
+    "group_v03e1_0026": [
+      "v03e1_0026"
+    ],
+    "group_v03e1_0027": [
+      "v03e1_0027"
+    ],
+    "group_v03e1_0028": [
+      "v03e1_0028"
+    ],
+    "group_v03e1_0029": [
+      "v03e1_0029"
+    ],
+    "group_v03e1_0030": [
+      "v03e1_0030"
+    ],
+    "group_v03e1_0031": [
+      "v03e1_0031"
+    ],
+    "group_v03e1_0032": [
+      "v03e1_0032"
+    ],
+    "group_v03e1_0033": [
+      "v03e1_0033"
+    ],
+    "group_v03e1_0034": [
+      "v03e1_0034"
+    ],
+    "group_v03e1_0035": [
+      "v03e1_0035"
+    ],
+    "group_v03e1_0036": [
+      "v03e1_0036"
+    ],
+    "group_v03e1_0037": [
+      "v03e1_0037"
+    ],
+    "group_v03e1_0038": [
+      "v03e1_0038"
+    ],
+    "group_v03e1_0039": [
+      "v03e1_0039"
+    ],
+    "group_v03e1_0040": [
+      "v03e1_0040"
+    ],
+    "group_v03e1_0041": [
+      "v03e1_0041"
+    ],
+    "group_v03e1_0042": [
+      "v03e1_0042"
+    ],
+    "group_v03e1_0043": [
+      "v03e1_0043"
+    ],
+    "group_v03e1_0044": [
+      "v03e1_0044"
+    ],
+    "group_v03e1_0045": [
+      "v03e1_0045"
+    ],
+    "group_v03e1_0046": [
+      "v03e1_0046"
+    ],
+    "group_v03e1_0047": [
+      "v03e1_0047"
+    ],
+    "group_v03e1_0048": [
+      "v03e1_0048"
+    ],
+    "group_v03e1_0049": [
+      "v03e1_0049"
+    ],
+    "group_v03e1_0050": [
+      "v03e1_0050"
+    ],
+    "group_v03e1_0051": [
+      "v03e1_0051"
+    ],
+    "group_v03e1_0052": [
+      "v03e1_0052"
+    ],
+    "group_v03e1_0053": [
+      "v03e1_0053"
+    ],
+    "group_v03e1_0054": [
+      "v03e1_0054"
+    ],
+    "group_v03e1_0055": [
+      "v03e1_0055"
+    ],
+    "group_v03e1_0056": [
+      "v03e1_0056"
+    ],
+    "group_v03e1_0057": [
+      "v03e1_0057"
+    ],
+    "group_v03e1_0058": [
+      "v03e1_0058"
+    ],
+    "group_v03e1_0059": [
+      "v03e1_0059"
+    ],
+    "group_v03e1_0060": [
+      "v03e1_0060"
+    ],
+    "group_v03e1_0061": [
+      "v03e1_0061"
+    ],
+    "group_v03e1_0062": [
+      "v03e1_0062"
+    ],
+    "group_v03e1_0063": [
+      "v03e1_0063"
+    ],
+    "group_v03e1_0064": [
+      "v03e1_0064"
+    ],
+    "group_v03e1_0065": [
+      "v03e1_0065"
+    ],
+    "group_v03e1_0066": [
+      "v03e1_0066"
+    ],
+    "group_v03e1_0067": [
+      "v03e1_0067"
+    ],
+    "group_v03e1_0068": [
+      "v03e1_0068"
+    ],
+    "group_v03e1_0069": [
+      "v03e1_0069"
+    ],
+    "group_v03e1_0070": [
+      "v03e1_0070"
+    ],
+    "group_v03e1_0071": [
+      "v03e1_0071"
+    ],
+    "group_v03e1_0072": [
+      "v03e1_0072"
+    ],
+    "group_v03e1_0073": [
+      "v03e1_0073"
+    ],
+    "group_v03e1_0074": [
+      "v03e1_0074"
+    ],
+    "group_v03e1_0075": [
+      "v03e1_0075"
+    ],
+    "group_v03e1_0076": [
+      "v03e1_0076"
+    ],
+    "group_v03e1_0077": [
+      "v03e1_0077"
+    ],
+    "group_v03e1_0078": [
+      "v03e1_0078"
+    ],
+    "group_v03e1_0079": [
+      "v03e1_0079"
+    ],
+    "group_v03e1_0080": [
+      "v03e1_0080"
+    ],
+    "group_v03e1_0081": [
+      "v03e1_0081",
+      "v03e1_0082"
+    ],
+    "group_v03e1_0083": [
+      "v03e1_0083",
+      "v03e1_0084"
+    ],
+    "group_v03e1_0085": [
+      "v03e1_0085",
+      "v03e1_0086"
+    ],
+    "group_v03e1_0087": [
+      "v03e1_0087",
+      "v03e1_0088"
+    ],
+    "group_v03e1_0089": [
+      "v03e1_0089",
+      "v03e1_0090"
+    ],
+    "group_v03e1_0091": [
+      "v03e1_0091",
+      "v03e1_0092"
+    ],
+    "group_v03e1_0093": [
+      "v03e1_0093",
+      "v03e1_0094"
+    ],
+    "group_v03e1_0095": [
+      "v03e1_0095",
+      "v03e1_0096"
+    ],
+    "group_v03e1_0097": [
+      "v03e1_0097",
+      "v03e1_0098"
+    ],
+    "group_v03e1_0099": [
+      "v03e1_0099",
+      "v03e1_0100"
+    ],
+    "group_v03e1_0101": [
+      "v03e1_0101",
+      "v03e1_0102"
+    ],
+    "group_v03e1_0103": [
+      "v03e1_0103",
+      "v03e1_0104"
+    ],
+    "group_v03e1_0105": [
+      "v03e1_0105",
+      "v03e1_0106"
+    ],
+    "group_v03e1_0107": [
+      "v03e1_0107",
+      "v03e1_0108"
+    ],
+    "group_v03e1_0109": [
+      "v03e1_0109",
+      "v03e1_0110"
+    ],
+    "group_v03e1_0111": [
+      "v03e1_0111",
+      "v03e1_0112"
+    ],
+    "group_v03e1_0113": [
+      "v03e1_0113",
+      "v03e1_0114"
+    ],
+    "group_v03e1_0115": [
+      "v03e1_0115",
+      "v03e1_0116"
+    ],
+    "group_v03e1_0117": [
+      "v03e1_0117",
+      "v03e1_0118"
+    ],
+    "group_v03e1_0119": [
+      "v03e1_0119",
+      "v03e1_0120"
+    ],
+    "group_v03e1_0121": [
+      "v03e1_0121",
+      "v03e1_0122",
+      "v03e1_0123",
+      "v03e1_0124",
+      "v03e1_0125",
+      "v03e1_0126"
+    ],
+    "group_v03e1_0127": [
+      "v03e1_0127",
+      "v03e1_0128",
+      "v03e1_0129",
+      "v03e1_0130",
+      "v03e1_0131",
+      "v03e1_0132"
+    ],
+    "group_v03e1_0133": [
+      "v03e1_0133",
+      "v03e1_0134",
+      "v03e1_0135",
+      "v03e1_0136",
+      "v03e1_0137",
+      "v03e1_0138"
+    ],
+    "group_v03e1_0139": [
+      "v03e1_0139",
+      "v03e1_0140",
+      "v03e1_0141",
+      "v03e1_0142",
+      "v03e1_0143",
+      "v03e1_0144"
+    ],
+    "group_v03e1_0145": [
+      "v03e1_0145",
+      "v03e1_0146",
+      "v03e1_0147",
+      "v03e1_0148",
+      "v03e1_0149",
+      "v03e1_0150"
+    ],
+    "group_v03e1_0151": [
+      "v03e1_0151",
+      "v03e1_0152",
+      "v03e1_0153",
+      "v03e1_0154",
+      "v03e1_0155",
+      "v03e1_0156"
+    ],
+    "group_v03e1_0157": [
+      "v03e1_0157",
+      "v03e1_0158",
+      "v03e1_0159",
+      "v03e1_0160",
+      "v03e1_0161",
+      "v03e1_0162"
+    ],
+    "group_v03e1_0163": [
+      "v03e1_0163",
+      "v03e1_0164",
+      "v03e1_0165",
+      "v03e1_0166",
+      "v03e1_0167",
+      "v03e1_0168"
+    ],
+    "group_v03e1_0169": [
+      "v03e1_0169",
+      "v03e1_0170",
+      "v03e1_0171",
+      "v03e1_0172",
+      "v03e1_0173",
+      "v03e1_0174"
+    ],
+    "group_v03e1_0175": [
+      "v03e1_0175",
+      "v03e1_0176",
+      "v03e1_0177",
+      "v03e1_0178",
+      "v03e1_0179",
+      "v03e1_0180"
+    ],
+    "group_v03e1_0181": [
+      "v03e1_0181"
+    ],
+    "group_v03e1_0182": [
+      "v03e1_0182"
+    ],
+    "group_v03e1_0183": [
+      "v03e1_0183"
+    ],
+    "group_v03e1_0184": [
+      "v03e1_0184"
+    ],
+    "group_v03e1_0185": [
+      "v03e1_0185"
+    ],
+    "group_v03e1_0186": [
+      "v03e1_0186"
+    ],
+    "group_v03e1_0187": [
+      "v03e1_0187"
+    ],
+    "group_v03e1_0188": [
+      "v03e1_0188"
+    ],
+    "group_v03e1_0189": [
+      "v03e1_0189"
+    ],
+    "group_v03e1_0190": [
+      "v03e1_0190"
+    ],
+    "group_v03e1_0191": [
+      "v03e1_0191"
+    ],
+    "group_v03e1_0192": [
+      "v03e1_0192"
+    ],
+    "group_v03e1_0193": [
+      "v03e1_0193"
+    ],
+    "group_v03e1_0194": [
+      "v03e1_0194"
+    ],
+    "group_v03e1_0195": [
+      "v03e1_0195"
+    ],
+    "group_v03e1_0196": [
+      "v03e1_0196"
+    ],
+    "group_v03e1_0197": [
+      "v03e1_0197"
+    ],
+    "group_v03e1_0198": [
+      "v03e1_0198"
+    ],
+    "group_v03e1_0199": [
+      "v03e1_0199"
+    ],
+    "group_v03e1_0200": [
+      "v03e1_0200"
+    ],
+    "group_v03e1_0201": [
+      "v03e1_0201"
+    ],
+    "group_v03e1_0202": [
+      "v03e1_0202"
+    ],
+    "group_v03e1_0203": [
+      "v03e1_0203"
+    ],
+    "group_v03e1_0204": [
+      "v03e1_0204"
+    ],
+    "group_v03e1_0205": [
+      "v03e1_0205"
+    ],
+    "group_v03e1_0206": [
+      "v03e1_0206"
+    ],
+    "group_v03e1_0207": [
+      "v03e1_0207"
+    ],
+    "group_v03e1_0208": [
+      "v03e1_0208"
+    ],
+    "group_v03e1_0209": [
+      "v03e1_0209"
+    ],
+    "group_v03e1_0210": [
+      "v03e1_0210"
+    ],
+    "group_v03e1_0211": [
+      "v03e1_0211"
+    ],
+    "group_v03e1_0212": [
+      "v03e1_0212"
+    ],
+    "group_v03e1_0213": [
+      "v03e1_0213"
+    ],
+    "group_v03e1_0214": [
+      "v03e1_0214"
+    ],
+    "group_v03e1_0215": [
+      "v03e1_0215"
+    ],
+    "group_v03e1_0216": [
+      "v03e1_0216"
+    ],
+    "group_v03e1_0217": [
+      "v03e1_0217"
+    ],
+    "group_v03e1_0218": [
+      "v03e1_0218"
+    ],
+    "group_v03e1_0219": [
+      "v03e1_0219"
+    ],
+    "group_v03e1_0220": [
+      "v03e1_0220"
+    ],
+    "group_v03e1_0221": [
+      "v03e1_0221"
+    ],
+    "group_v03e1_0222": [
+      "v03e1_0222"
+    ],
+    "group_v03e1_0223": [
+      "v03e1_0223"
+    ],
+    "group_v03e1_0224": [
+      "v03e1_0224"
+    ],
+    "group_v03e1_0225": [
+      "v03e1_0225"
+    ],
+    "group_v03e1_0226": [
+      "v03e1_0226"
+    ],
+    "group_v03e1_0227": [
+      "v03e1_0227"
+    ],
+    "group_v03e1_0228": [
+      "v03e1_0228"
+    ],
+    "group_v03e1_0229": [
+      "v03e1_0229"
+    ],
+    "group_v03e1_0230": [
+      "v03e1_0230"
+    ],
+    "group_v03e1_0231": [
+      "v03e1_0231"
+    ],
+    "group_v03e1_0232": [
+      "v03e1_0232"
+    ],
+    "group_v03e1_0233": [
+      "v03e1_0233"
+    ],
+    "group_v03e1_0234": [
+      "v03e1_0234"
+    ],
+    "group_v03e1_0235": [
+      "v03e1_0235"
+    ],
+    "group_v03e1_0236": [
+      "v03e1_0236"
+    ],
+    "group_v03e1_0237": [
+      "v03e1_0237"
+    ],
+    "group_v03e1_0238": [
+      "v03e1_0238"
+    ],
+    "group_v03e1_0239": [
+      "v03e1_0239"
+    ],
+    "group_v03e1_0240": [
+      "v03e1_0240"
+    ],
+    "group_v03e1_0241": [
+      "v03e1_0241"
+    ],
+    "group_v03e1_0242": [
+      "v03e1_0242"
+    ],
+    "group_v03e1_0243": [
+      "v03e1_0243"
+    ],
+    "group_v03e1_0244": [
+      "v03e1_0244"
+    ],
+    "group_v03e1_0245": [
+      "v03e1_0245"
+    ],
+    "group_v03e1_0246": [
+      "v03e1_0246"
+    ],
+    "group_v03e1_0247": [
+      "v03e1_0247"
+    ],
+    "group_v03e1_0248": [
+      "v03e1_0248"
+    ],
+    "group_v03e1_0249": [
+      "v03e1_0249"
+    ],
+    "group_v03e1_0250": [
+      "v03e1_0250"
+    ],
+    "group_v03e1_0267": [
+      "v03e1_0267"
+    ],
+    "group_v03e1_0270": [
+      "v03e1_0270"
+    ],
+    "group_v03e1_0271": [
+      "v03e1_0271",
+      "v03e1_0272",
+      "v03e1_0273"
+    ],
+    "group_v03e1_0274": [
+      "v03e1_0274",
+      "v03e1_0275",
+      "v03e1_0276"
+    ],
+    "group_v03e1_0277": [
+      "v03e1_0277",
+      "v03e1_0278",
+      "v03e1_0279"
+    ],
+    "group_v03e1_0280": [
+      "v03e1_0280",
+      "v03e1_0281",
+      "v03e1_0282"
+    ],
+    "group_v03e1_0283": [
+      "v03e1_0283",
+      "v03e1_0284",
+      "v03e1_0285"
+    ],
+    "group_v03e1_0286": [
+      "v03e1_0286",
+      "v03e1_0287",
+      "v03e1_0288"
+    ],
+    "group_v03e1_0289": [
+      "v03e1_0289",
+      "v03e1_0290",
+      "v03e1_0291"
+    ],
+    "group_v03e1_0292": [
+      "v03e1_0292",
+      "v03e1_0293",
+      "v03e1_0294"
+    ],
+    "group_v03e1_0295": [
+      "v03e1_0295",
+      "v03e1_0296",
+      "v03e1_0297"
+    ],
+    "group_v03e1_0298": [
+      "v03e1_0298",
+      "v03e1_0299",
+      "v03e1_0300"
+    ]
+  },
+  "group_links": [
+    {
+      "a": "v03_0001",
+      "b": "v03_0002",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0001",
+      "b": "v03_0003",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0001",
+      "b": "v03_0004",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0005",
+      "b": "v03_0006",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0005",
+      "b": "v03_0007",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0008",
+      "b": "v03_0009",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0008",
+      "b": "v03_0010",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0008",
+      "b": "v03_0011",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0008",
+      "b": "v03_0012",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0013",
+      "b": "v03_0014",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0013",
+      "b": "v03_0015",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0016",
+      "b": "v03_0017",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0018",
+      "b": "v03_0019",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0021",
+      "b": "v03_0022",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0023",
+      "b": "v03_0024",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0025",
+      "b": "v03_0026",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0027",
+      "b": "v03_0028",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0029",
+      "b": "v03_0030",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0031",
+      "b": "v03_0032",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0034",
+      "b": "v03_0035",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0041",
+      "b": "v03_0042",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0041",
+      "b": "v03_0043",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0044",
+      "b": "v03_0045",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0044",
+      "b": "v03_0046",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0047",
+      "b": "v03_0048",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0047",
+      "b": "v03_0049",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0050",
+      "b": "v03_0051",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0050",
+      "b": "v03_0052",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0053",
+      "b": "v03_0054",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0055",
+      "b": "v03_0056",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0057",
+      "b": "v03_0058",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0041",
+      "b": "v03_0059",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0044",
+      "b": "v03_0060",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0062",
+      "b": "v03_0065",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0061",
+      "b": "v03_0066",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0064",
+      "b": "v03_0067",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0062",
+      "b": "v03_0070",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0061",
+      "b": "v03_0071",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0063",
+      "b": "v03_0072",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0064",
+      "b": "v03_0073",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0069",
+      "b": "v03_0076",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0064",
+      "b": "v03_0077",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0062",
+      "b": "v03_0078",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0083",
+      "b": "v03_0084",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0083",
+      "b": "v03_0085",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0081",
+      "b": "v03_0086",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0088",
+      "b": "v03_0089",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0091",
+      "b": "v03_0092",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0091",
+      "b": "v03_0092",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03_0093",
+      "b": "v03_0094",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0093",
+      "b": "v03_0094",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03_0095",
+      "b": "v03_0096",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0095",
+      "b": "v03_0096",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03_0097",
+      "b": "v03_0098",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0097",
+      "b": "v03_0098",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03_0099",
+      "b": "v03_0100",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0099",
+      "b": "v03_0100",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0081",
+      "b": "v03e1_0082",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0083",
+      "b": "v03e1_0084",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0085",
+      "b": "v03e1_0086",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0087",
+      "b": "v03e1_0088",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0089",
+      "b": "v03e1_0090",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0091",
+      "b": "v03e1_0092",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0093",
+      "b": "v03e1_0094",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0095",
+      "b": "v03e1_0096",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0097",
+      "b": "v03e1_0098",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0099",
+      "b": "v03e1_0100",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0101",
+      "b": "v03e1_0102",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0103",
+      "b": "v03e1_0104",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0105",
+      "b": "v03e1_0106",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0107",
+      "b": "v03e1_0108",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0109",
+      "b": "v03e1_0110",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0111",
+      "b": "v03e1_0112",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0113",
+      "b": "v03e1_0114",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0115",
+      "b": "v03e1_0116",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0117",
+      "b": "v03e1_0118",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0119",
+      "b": "v03e1_0120",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0121",
+      "b": "v03e1_0122",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0121",
+      "b": "v03e1_0123",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0121",
+      "b": "v03e1_0124",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0121",
+      "b": "v03e1_0125",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0121",
+      "b": "v03e1_0126",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0127",
+      "b": "v03e1_0128",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0127",
+      "b": "v03e1_0129",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0127",
+      "b": "v03e1_0130",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0127",
+      "b": "v03e1_0131",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0127",
+      "b": "v03e1_0132",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0133",
+      "b": "v03e1_0134",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0133",
+      "b": "v03e1_0135",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0133",
+      "b": "v03e1_0136",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0133",
+      "b": "v03e1_0137",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0133",
+      "b": "v03e1_0138",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0139",
+      "b": "v03e1_0140",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0139",
+      "b": "v03e1_0141",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0139",
+      "b": "v03e1_0142",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0139",
+      "b": "v03e1_0143",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0139",
+      "b": "v03e1_0144",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0145",
+      "b": "v03e1_0146",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0145",
+      "b": "v03e1_0147",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0145",
+      "b": "v03e1_0148",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0145",
+      "b": "v03e1_0149",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0145",
+      "b": "v03e1_0150",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0151",
+      "b": "v03e1_0152",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0151",
+      "b": "v03e1_0153",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0151",
+      "b": "v03e1_0154",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0151",
+      "b": "v03e1_0155",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0151",
+      "b": "v03e1_0156",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0157",
+      "b": "v03e1_0158",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0157",
+      "b": "v03e1_0159",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0157",
+      "b": "v03e1_0160",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0157",
+      "b": "v03e1_0161",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0157",
+      "b": "v03e1_0162",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0163",
+      "b": "v03e1_0164",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0163",
+      "b": "v03e1_0165",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0163",
+      "b": "v03e1_0166",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0163",
+      "b": "v03e1_0167",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0163",
+      "b": "v03e1_0168",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0169",
+      "b": "v03e1_0170",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0169",
+      "b": "v03e1_0171",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0169",
+      "b": "v03e1_0172",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0169",
+      "b": "v03e1_0173",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0169",
+      "b": "v03e1_0174",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0175",
+      "b": "v03e1_0176",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0175",
+      "b": "v03e1_0177",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0175",
+      "b": "v03e1_0178",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0175",
+      "b": "v03e1_0179",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0175",
+      "b": "v03e1_0180",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0001",
+      "b": "v03e1_0251",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0005",
+      "b": "v03e1_0252",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0001",
+      "b": "v03e1_0253",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0005",
+      "b": "v03e1_0254",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0005",
+      "b": "v03e1_0255",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0005",
+      "b": "v03e1_0256",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0008",
+      "b": "v03e1_0257",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0008",
+      "b": "v03e1_0258",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0008",
+      "b": "v03e1_0259",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0008",
+      "b": "v03e1_0260",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0008",
+      "b": "v03e1_0261",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0013",
+      "b": "v03e1_0262",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0013",
+      "b": "v03e1_0263",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0013",
+      "b": "v03e1_0264",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0013",
+      "b": "v03e1_0265",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0016",
+      "b": "v03e1_0266",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0018",
+      "b": "v03e1_0268",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03_0018",
+      "b": "v03e1_0269",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0271",
+      "b": "v03e1_0272",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0271",
+      "b": "v03e1_0272",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0271",
+      "b": "v03e1_0273",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0271",
+      "b": "v03e1_0273",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0274",
+      "b": "v03e1_0275",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0274",
+      "b": "v03e1_0275",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0274",
+      "b": "v03e1_0276",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0274",
+      "b": "v03e1_0276",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0277",
+      "b": "v03e1_0278",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0277",
+      "b": "v03e1_0278",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0277",
+      "b": "v03e1_0279",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0277",
+      "b": "v03e1_0279",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0280",
+      "b": "v03e1_0281",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0280",
+      "b": "v03e1_0281",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0280",
+      "b": "v03e1_0282",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0280",
+      "b": "v03e1_0282",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0283",
+      "b": "v03e1_0284",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0283",
+      "b": "v03e1_0284",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0283",
+      "b": "v03e1_0285",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0283",
+      "b": "v03e1_0285",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0286",
+      "b": "v03e1_0287",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0286",
+      "b": "v03e1_0287",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0286",
+      "b": "v03e1_0288",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0286",
+      "b": "v03e1_0288",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0289",
+      "b": "v03e1_0290",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0289",
+      "b": "v03e1_0290",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0289",
+      "b": "v03e1_0291",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0289",
+      "b": "v03e1_0291",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0292",
+      "b": "v03e1_0293",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0292",
+      "b": "v03e1_0293",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0292",
+      "b": "v03e1_0294",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0292",
+      "b": "v03e1_0294",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0295",
+      "b": "v03e1_0296",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0295",
+      "b": "v03e1_0296",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0295",
+      "b": "v03e1_0297",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0295",
+      "b": "v03e1_0297",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0298",
+      "b": "v03e1_0299",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0298",
+      "b": "v03e1_0299",
+      "reason": "dialogue_start"
+    },
+    {
+      "a": "v03e1_0298",
+      "b": "v03e1_0300",
+      "reason": "source_group"
+    },
+    {
+      "a": "v03e1_0298",
+      "b": "v03e1_0300",
+      "reason": "dialogue_start"
+    }
+  ],
+  "normalization": {
+    "business_targets": "Relevant FAQ IDs; clarification targets kept separately. Domains derive from IDs.",
+    "payment_error": "Renamed to payment_issue; values unchanged.",
+    "condition_notes": "Generic KB condition descriptions retained as notes, not structured user evidence.",
+    "original": "Full source row retained, including original intent taxonomy and review record."
+  },
+  "restrictions": [
+    "No train/val/test split",
+    "Not independent evaluation",
+    "Source human review does not imply approval of derived schema",
+    "No semantic independence proof; further provenance review before splitting",
+    "No slot inference from FAQ labels; known_slots coverage remains incomplete"
+  ],
+  "review_record": "data/v033_reviewed/human_review_20261211.json"
+}
