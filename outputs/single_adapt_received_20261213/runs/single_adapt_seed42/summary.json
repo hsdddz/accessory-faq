@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "best_epoch": 2,
+  "best_new_val_mrr": 0.9603174603174605,
+  "retention_top1_floor": 0.8125,
+  "optimizer_steps": 57,
+  "expected_steps": 57,
+  "elapsed_seconds": 30.193800912005827,
+  "cuda_peak_memory_bytes": 581111808,
+  "test_evaluated": false,
+  "deployed": false,
+  "policy_recalibrated": false,
+  "best_model_sha256": {
+    "config.json": "def0e46de71328d89acbbbc4e55c8274982518153f1e69ef0e3710a3fab421d7",
+    "model.safetensors": "50d7e832e6e86f80c20367660947e23ac8b62b14809c1f8265be549038c48d28",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "tokenizer.json": "b0d34f6f7b3287af74acab7a7023dea7140d249981c7dd20f4f0d5f89bc265b8",
+    "tokenizer_config.json": "5c773da956b129eb42ad24e7a00ddab347c0accfec8f3a1d9213abcc6351bc9e",
+    "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+  }
+}

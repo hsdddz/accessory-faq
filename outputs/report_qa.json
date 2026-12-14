@@ -5,11 +5,12 @@
   "contains_result_and_learning_figures": true,
   "student_id": "PB24061355",
   "student_name": "苏鸣谦",
-  "repository_url_pending": true,
+  "repository_url_pending": false,
   "video_recorded": false,
   "files": {
-    "PB24061355苏鸣谦简易购物自动问答系统.docx": "271044bd4b11dd807c17566eb4f1a3a2a336f0039c010c315c5dd67db4189656",
-    "PB24061355苏鸣谦简易购物自动问答系统.pdf": "2bd85f37407d223d6ceb6211ac72646757aca3aebb371e544de9933b5e80d34f"
+    "PB24061355苏鸣谦简易购物自动问答系统.docx": "9ae1e5bf779024b8ae09b9ec2f3e8cd31b99bd9088ce354dabae9ec0c75182dc",
+    "PB24061355苏鸣谦简易购物自动问答系统.pdf": "85bf31dbe495c46297536c018741fd8d0f39b666081ccab775ada0b26348a36e"
   },
-  "qa_images": "temporary only; excluded from deliverables"
+  "qa_images": "temporary only; excluded from deliverables",
+  "repository_url": "https://github.com/hsdddz/accessory-faq"
 }

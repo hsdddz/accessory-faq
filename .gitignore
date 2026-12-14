@@ -3,7 +3,7 @@ __pycache__/
 .venv/
 .cache/
 models/
-runs/
+/runs/
 dist/
 .DS_Store
 .env

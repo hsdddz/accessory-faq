@@ -1,10 +1,12 @@
 {
-  "scope": "Clean source extraction plus offline installation of the exact release model archives; existing local Python environment reused",
+  "scope": "Clean source extraction, exact offline release model installation, and isolated Python environment; CPU inference and saved-metric verification only",
   "environment": {
-    "python": "3.13.5",
-    "torch": "2.9.1",
+    "python": "3.12.14",
+    "torch": "2.6.0",
     "transformers": "4.57.3",
-    "device": "cpu"
+    "device": "cpu",
+    "platform": "macOS arm64",
+    "isolated_environment": true
   },
   "unit_tests_passed": 104,
   "frozen_data_verified": true,
@@ -14,7 +16,10 @@
   "development_400_matches": true,
   "development_40_matches": true,
   "gpu_training_executed": false,
-  "fresh_environment_ci": "pending publication",
-  "github_repository_created": false,
-  "model_manifest_sha256": "dddf17fd402eb376360018c7562ee89b9147796a069c33b280331b9088362358"
+  "fresh_environment_ci": "under investigation",
+  "github_repository_created": true,
+  "model_manifest_sha256": "dddf17fd402eb376360018c7562ee89b9147796a069c33b280331b9088362358",
+  "repository_url": "https://github.com/hsdddz/accessory-faq",
+  "model_release_url": "https://github.com/hsdddz/accessory-faq/releases/tag/models-v1",
+  "release_asset_hashes_match": true
 }
