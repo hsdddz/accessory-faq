@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# Frozen inputs and evidence must retain their exact byte hashes on every OS.
+data/** -text
+configs/** -text
+outputs/** -text
+*.csv whitespace=cr-at-eol
+*.docx -text
+*.pdf -text
+*.png -text

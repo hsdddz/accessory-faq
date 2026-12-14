@@ -16,7 +16,7 @@ def main():
     parser.add_argument('--include-models', action='store_true')
     args = parser.parse_args()
     folders = INCLUDE + (('models',) if args.include_models else ())
-    files = [ROOT / 'README.md', ROOT / '.gitignore', ROOT / 'requirements-model.txt', ROOT / 'requirements-report.txt', ROOT / 'requirements.txt', ROOT / 'environment.yml', ROOT / '.python-version']
+    files = [ROOT / 'README.md', ROOT / '.gitignore', ROOT / 'requirements-model.txt', ROOT / 'requirements-report.txt', ROOT / 'requirements.txt', ROOT / 'environment.yml', ROOT / '.python-version', ROOT / '.gitattributes']
     for folder in folders:
         files.extend(p for p in (ROOT / folder).rglob('*')
                      if p.is_file() and not EXCLUDE.intersection(p.parts)
