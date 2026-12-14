@@ -27,6 +27,8 @@ Linux 仅用 CPU 时，可先执行 `python -m pip install torch==2.6.0 --index-
 
 ## 验证与复现
 
+已通过 [GitHub 独立环境验证](https://github.com/hsdddz/accessory-faq/actions/runs/49318411858)：从仓库检出源码，安装 CPU 依赖并下载公开模型；98 项单元测试、400+40 开发回归、80 条导引、30 个多轮场景、页面脚本及训练入口前向检查通过。此次未执行 GPU 重训。
+
 ```bash
 # 校验三份模型、数据和训练输入；执行单元测试；重算已保存实验指标
 python tools/reproduce.py

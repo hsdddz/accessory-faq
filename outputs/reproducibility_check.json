@@ -1,5 +1,5 @@
 {
-  "scope": "Isolated environment check after repository cleanup; public GitHub clone verification pending",
+  "scope": "GitHub clean checkout and fresh Ubuntu CPU environment, public Release model downloads, plus local isolated macOS environment",
   "environment": {
     "python": "3.12.14",
     "torch": "2.6.0",
@@ -16,7 +16,7 @@
   "development_400_matches": true,
   "development_40_matches": true,
   "gpu_training_executed": false,
-  "fresh_environment_ci": "pending cleaned repository upload",
+  "fresh_environment_ci": "success",
   "github_repository_created": true,
   "model_manifest_sha256": "dddf17fd402eb376360018c7562ee89b9147796a069c33b280331b9088362358",
   "repository_url": "https://github.com/hsdddz/accessory-faq",
@@ -24,5 +24,18 @@
   "release_asset_hashes_match": true,
   "cpu_training_preflight_passed": true,
   "optimizer_steps": 0,
-  "webpage_dom_checks_passed": 2
+  "webpage_dom_checks_passed": 2,
+  "github_actions": {
+    "url": "https://github.com/hsdddz/accessory-faq/actions/runs/49318411858",
+    "commit": "bd1852e00a7bbc11d888307a65945baca138d58a",
+    "os": "ubuntu-24.04",
+    "python": "3.11",
+    "torch": "2.6.0+cpu",
+    "conclusion": "success",
+    "public_model_downloads_verified": true,
+    "local_development_files_used": false
+  },
+  "http_multi_cases_passed": 30,
+  "guide_questions_passed": 80,
+  "idle_connection_check_passed": true
 }
