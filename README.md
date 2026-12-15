@@ -44,6 +44,8 @@ runs/                本机运行新产生的结果，不提交到 Git
 
 ## 检查与复现
 
+[独立环境验证已通过](https://github.com/hsdddz/accessory-faq/actions/runs/49459173801)：直接使用 Git 仓库中的模型，98 项测试、400+40 开发回归、80 条导引、30 个对话场景及训练入口 CPU 前向检查通过，未执行 GPU 重训。
+
 ```bash
 # 校验仓库模型、正式数据、单元测试与已保存的实验指标
 python scripts/reproduce.py
