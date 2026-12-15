@@ -66,4 +66,4 @@ python -m training.adapt_single --device cuda --output runs/new_single_adapt
 
 原始测试保留四组逐条预测与汇总；适配训练保留配置、环境、逐 epoch 损失和指标、微调前与最佳 checkpoint 预测。每个中间 epoch 的完整预测已移出，训练曲线仍可由 history.jsonl 生成。当前开发回归仅保留 `results/evaluation/main/` 与 `results/evaluation/supplement/` 一套参考结果。历史日志中的路径、时间和源代码哈希描述当时运行，不因整理而改写；训练校验函数后来移入独立模块，历史代码哈希不表示当前源码完全相同。
 
-目录按用途划分：`data/` 是正式输入，`results/` 是报告依据，`runs/` 是新运行输出。旧日志内的来源路径和源代码哈希保留当时的记录，不作为当前运行路径；目录移动不改变已冻结的数据或权重字节。
+目录按用途划分：`data/` 是正式输入，`results/` 保存实验结果，`runs/` 是新运行输出。旧日志内的来源路径和源代码哈希保留当时的记录，不作为当前运行路径；目录移动不改变已冻结的数据或权重字节。

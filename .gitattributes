@@ -5,6 +5,3 @@ configs/** -text
 results/** -text
 models/** -text
 *.csv whitespace=cr-at-eol
-*.docx -text
-*.pdf -text
-*.png -text

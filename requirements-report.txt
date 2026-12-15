@@ -1,3 +1,0 @@
-# Optional: figure and editable report generation only
-matplotlib==3.11.2
-python-docx==1.2.0
