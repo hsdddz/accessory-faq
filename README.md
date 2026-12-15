@@ -25,8 +25,8 @@ python -m faq.customer --port 8766
 faq/                 检索、客服规则、会话状态与 HTTP 服务
 web/                 聊天网页
 training/            训练、负样本构建与划分校验
-scripts/             评估、复现、网页检查与报告生成
-tests/              自动化测试
+scripts/             评估、网页测试与报告生成
+tests/               自动化测试
 configs/             训练参数与当前模型决策协议
 data/
   baseline/          原始对照实验的数据
@@ -42,24 +42,19 @@ reports/             课程报告正文、Word、PDF 与图表
 runs/                本机运行新产生的结果，不提交到 Git
 ```
 
-## 检查与复现
-
-[独立环境验证已通过](https://github.com/hsdddz/accessory-faq/actions/runs/49459173801)：直接使用 Git 仓库中的模型，98 项测试、400+40 开发回归、80 条导引、30 个对话场景及训练入口 CPU 前向检查通过，未执行 GPU 重训。
+## 测试与评估
 
 ```bash
-# 校验仓库模型、正式数据、单元测试与已保存的实验指标
-python scripts/reproduce.py
-# 重新运行 400+40 条开发回归；输出目录须为新目录
-python scripts/reproduce.py --development --output-dir runs/reproduced
-# CPU 前向检查训练输入，不更新模型参数
-python -m training.adapt_single --preflight --device cpu --output runs/preflight
-# 网页启动后检查 80 条导引与 30 个多问题场景
+# 功能单元测试
+python -m unittest discover -s tests -q
+# 评估当前系统；输出目录须为新目录
+python scripts/evaluate_development.py --data-dir data/evaluation/main --output-dir runs/evaluation_main
+python scripts/evaluate_development.py --data-dir data/evaluation/supplement --output-dir runs/evaluation_supplement
+# 网页启动后测试导引与多轮对话
 python scripts/check_multi_reviewed.py --output runs/http_check.json
 ```
 
-安装 Node.js 后可运行 `node scripts/check_customer_guide_dom.js` 与 `node scripts/check_customer_reply_order.js`。GitHub 的 [CPU reproduction 工作流](https://github.com/hsdddz/accessory-faq/actions/workflows/reproduce.yml) 从干净仓库检出代码和模型，在独立 Linux 环境安装依赖后执行这些检查。最近的验证记录保存于 `results/verification.json`。
-
-模型校验表在 `models/checksums.json`。日常启动也会检查当前模型、tokenizer 与知识库指纹。正式数据保持原始字节；草稿、审查工作表和重复开发快照不属于复现依赖。
+页面脚本测试需要 Node.js：`node scripts/check_customer_guide_dom.js`、`node scripts/check_customer_reply_order.js`。模型训练命令见 [实验说明](docs/experiments.md)。
 
 ## 实验结果
 

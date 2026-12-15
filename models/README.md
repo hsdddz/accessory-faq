@@ -8,4 +8,4 @@
 |baseline|普通负样本 seed42|原始选定模型、后续适配初始化|
 |adapted|单问题适配 seed42 的 epoch2|当前客服|
 
-每个目录包含权重、配置、tokenizer 和模型许可。checksums.json 固定文件 SHA-256；`python scripts/verify_models.py` 执行校验，不下载任何文件。三个模型各约 91.4 MiB，总体约 276 MiB。
+每个目录包含权重、配置、tokenizer 和模型许可。当前客服模型与知识库的绑定见 `configs/single_adapt_protocol.json`，训练初始化要求见 `configs/adapt_single.json`。三个模型各约 91.4 MiB，总体约 276 MiB。

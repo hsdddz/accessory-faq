@@ -2,7 +2,7 @@
 
 ## 环境和模型
 
-开发环境：Python 3.13.5、PyTorch 2.9.1、Transformers 4.57.3，CPU。隔离环境另用 Python 3.12.14、PyTorch 2.6.0 验证；GitHub Actions 使用 Python 3.11 和 PyTorch 2.6.0 CPU。
+开发环境：Python 3.13.5、PyTorch 2.9.1、Transformers 4.57.3，CPU。推荐安装环境为 Python 3.11，依赖版本见 `requirements.txt`。
 适配训练日志：NVIDIA GeForce RTX 3090、Python 3.11.13、PyTorch 2.6.0+cu118、CUDA 11.8、Transformers 4.57.3。完整版本见 `results/adaptation/pip_freeze.txt`。
 
 |模型目录|用途|权重 SHA-256|
@@ -11,7 +11,7 @@
 |`models/baseline`|原始选定模型及适配初始化|182533144cc9acbaa6e58d8a62f62dd5d00b46ad916d6c5d7294bbe1a89ee638|
 |`models/adapted`|当前应用|50d7e832e6e86f80c20367660947e23ac8b62b14809c1f8265be549038c48d28|
 
-三份模型直接包含在仓库的 `models/base/`、`models/baseline/` 和 `models/adapted/`。克隆仓库或下载源码 ZIP 即可获得模型，无需额外安装脚本。运行 `python scripts/verify_models.py` 校验所有模型文件；当前应用启动时另行核对模型、tokenizer 和知识库指纹。
+三份模型直接包含在仓库的 `models/base/`、`models/baseline/` 和 `models/adapted/`。克隆仓库或下载源码 ZIP 即可获得模型，无需额外安装脚本。当前应用启动时核对模型、tokenizer 和知识库指纹。
 
 ## 已完成结果
 
@@ -28,12 +28,11 @@
 
 后续适配 epoch2：新开发验证 31/35 → 33/35，旧验证 65/80 → 66/80。299 条训练，3 epochs，batch16，学习率 1e-5，温度 0.05，FP32。当前阈值 0.50、margin0.03；原始实验为 0.53、0.07。新旧模型的协议必须配套。当前开发集不是新的独立测试。
 
-## 本地复核
+## 测试与评估
 
 ```bash
 python -m unittest discover -s tests -q
 python -m faq.dataset
-python scripts/verify_results.py
 python scripts/evaluate_development.py --data-dir data/evaluation/main --retrieval-protocol configs/single_adapt_protocol.json --output-dir runs/recheck_400
 python scripts/evaluate_development.py --data-dir data/evaluation/supplement --retrieval-protocol configs/single_adapt_protocol.json --output-dir runs/recheck_40
 ```
@@ -62,7 +61,6 @@ python -m training.adapt_single --device cuda --output runs/new_single_adapt
 
 仓库提供全部数据与训练代码、当前及初始化模型、原始 BGE，以及已保存预测和关键运行日志，可复现当前应用、结果统计、开发回归及从正式数据开始的训练流程。原始 hard_seed42 和 seed43/44 的权重及全部原始日志未从服务器接收；其历史结果只能依据所存预测或明确标注的转录核对，不能宣称已发布全部六次原始 checkpoint。要重新得到这些方案，需要运行对应 GPU 训练，另行记录新实验结果。
 
-一键 CPU 检查：`python scripts/reproduce.py --development`。它验证模型与数据、执行单元测试、重算保存结果并重跑 400+40 条开发集；不会训练，也不会用新模型重新评测最终测试集。GitHub Actions 的 CPU reproduction 工作流在相关代码更新时或手动触发时执行同样检查。
 
 ## 结果文件约定
 
