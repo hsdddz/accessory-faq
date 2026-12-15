@@ -192,3 +192,43 @@ class BusinessRuleTests(CustomerTestCase):
         a = self.app.ask("怎么付款都失败")
         self.assertEqual(a["action"], "clarify")
         self.assertEqual(self.app.sessions[a["session"]]["pending"], "charged")
+
+
+class ConditionExtractionTests(CustomerTestCase):
+    def test_negative_payment_overrides_overlapping_positive_phrase(self):
+        for text in ["这单一分钱没付", "钱还没付，准备明天支付", "钱没付"]:
+            with self.subTest(text=text):
+                self.assertEqual(extract(text)["paid"], "no")
+        self.assertEqual(extract("刚才还没付款，后来已经付了")["paid"], "yes")
+
+    def test_dispatch_state_excludes_refund_initiation(self):
+        for text in ["订单待发货", "仓库没出库"]:
+            self.assertEqual(extract(text)["shipped"], "no")
+        self.assertEqual(extract("已经发了")["shipped"], "yes")
+        self.assertNotIn("shipped", extract("退款已经发起"))
+
+    def test_return_dispatch_is_distinct_from_arrival(self):
+        self.assertEqual(extract("还没有把商品寄回")["return_sent"], "no")
+        self.assertNotEqual(extract("退件还没寄到仓库").get("return_sent"), "no")
+
+    def test_closed_order_status_does_not_mean_cancel_request(self):
+        for text in [
+            "订单还没关闭，也没付款，我想看付款截止时间。",
+            "订单已经因为没付款关闭了，我想重新购买。",
+        ]:
+            reply = self.app.ask(text)
+            self.assertNotEqual((reply.get("answer") or {}).get("faq_id"), "order_003")
+        reply = self.app.ask("这笔单没付钱，不买了，在哪关闭？")
+        self.assertEqual(reply["answer"]["faq_id"], "order_003")
+
+    def test_expired_warranty_and_explicit_repair(self):
+        reply = self.app.ask("保修期已经结束，坏了还能自费修理吗？")
+        self.assertEqual(reply["answer"]["faq_id"], "warranty_008")
+        for text in ["保修期还没到期，我想修理", "不知道保修期是否到期，想送修"]:
+            self.assertNotIn("expired", extract(text))
+
+    def test_fault_and_return_intent_are_not_asked_again(self):
+        reply = self.app.ask("充电器不开机，我想退掉，怎么申请？")
+        self.assertEqual(reply["answer"]["faq_id"], "returns_001")
+        reply = self.app.ask("充电器不好看，我想退掉，怎么申请？")
+        self.assertEqual(reply["action"], "clarify")

@@ -55,7 +55,7 @@ class Customer:
         self.by_id={r['faq_id']:r for r in self.kb}
         self.sessions=OrderedDict()
     def status(self):
-        return {**self.base.status(),'mode':'customer','version':'v0.3.7-rules','trained_on_v03':self.base.status().get('trained_on_v03',False)}
+        return {**self.base.status(),'mode':'customer','version':'v0.3.8-rules','trained_on_v03':self.base.status().get('trained_on_v03',False)}
     def examples(self):
         return [{'id':str(i),'text':t} for i,t in enumerate(['你好','什么时候发货','你好，我想改地址','怎么又支付失败，烦死了','个人发票需要哪些信息','谢谢你'])]
     def guide(self):
@@ -272,7 +272,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8766)
     a=p.parse_args()
     server=ThreadingHTTPServer(('127.0.0.1',a.port),handler_for(Customer()))
-    print(f'Customer v0.3.7: http://127.0.0.1:{a.port}',flush=True)
+    print(f'Customer v0.3.8: http://127.0.0.1:{a.port}',flush=True)
     try:server.serve_forever()
     except KeyboardInterrupt:pass
     finally:server.server_close()

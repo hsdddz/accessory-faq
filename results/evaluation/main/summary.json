@@ -7,7 +7,7 @@
   "all": {
     "samples": 400,
     "single_answer_target_match": {
-      "matched": 182,
+      "matched": 198,
       "total": 205
     },
     "multi_answer_complete_match": {
@@ -32,14 +32,14 @@
     },
     "flags": {
       "response_semantics_need_review": 84,
-      "answer_target_mismatch": 23
+      "answer_target_mismatch": 7
     }
   },
   "by_source": {
     "v033_reviewed": {
       "samples": 400,
       "single_answer_target_match": {
-        "matched": 182,
+        "matched": 198,
         "total": 205
       },
       "multi_answer_complete_match": {
@@ -64,7 +64,7 @@
       },
       "flags": {
         "response_semantics_need_review": 84,
-        "answer_target_mismatch": 23
+        "answer_target_mismatch": 7
       }
     }
   },
@@ -72,7 +72,7 @@
     "False": {
       "samples": 360,
       "single_answer_target_match": {
-        "matched": 152,
+        "matched": 167,
         "total": 174
       },
       "multi_answer_complete_match": {
@@ -97,13 +97,13 @@
       },
       "flags": {
         "response_semantics_need_review": 80,
-        "answer_target_mismatch": 22
+        "answer_target_mismatch": 7
       }
     },
     "True": {
       "samples": 40,
       "single_answer_target_match": {
-        "matched": 30,
+        "matched": 31,
         "total": 31
       },
       "multi_answer_complete_match": {
@@ -124,8 +124,7 @@
         "total": 0
       },
       "flags": {
-        "response_semantics_need_review": 4,
-        "answer_target_mismatch": 1
+        "response_semantics_need_review": 4
       }
     }
   },
@@ -161,7 +160,7 @@
     "business_complete": {
       "samples": 20,
       "single_answer_target_match": {
-        "matched": 17,
+        "matched": 20,
         "total": 20
       },
       "multi_answer_complete_match": {
@@ -179,14 +178,12 @@
         "matched": 17,
         "total": 20
       },
-      "flags": {
-        "answer_target_mismatch": 3
-      }
+      "flags": {}
     },
     "business_natural": {
       "samples": 80,
       "single_answer_target_match": {
-        "matched": 69,
+        "matched": 76,
         "total": 80
       },
       "multi_answer_complete_match": {
@@ -205,13 +202,13 @@
         "total": 80
       },
       "flags": {
-        "answer_target_mismatch": 11
+        "answer_target_mismatch": 4
       }
     },
     "contextual": {
       "samples": 40,
       "single_answer_target_match": {
-        "matched": 30,
+        "matched": 31,
         "total": 31
       },
       "multi_answer_complete_match": {
@@ -232,14 +229,13 @@
         "total": 0
       },
       "flags": {
-        "response_semantics_need_review": 4,
-        "answer_target_mismatch": 1
+        "response_semantics_need_review": 4
       }
     },
     "contrast": {
       "samples": 40,
       "single_answer_target_match": {
-        "matched": 37,
+        "matched": 39,
         "total": 40
       },
       "multi_answer_complete_match": {
@@ -258,7 +254,7 @@
         "total": 40
       },
       "flags": {
-        "answer_target_mismatch": 3
+        "answer_target_mismatch": 1
       }
     },
     "missing_conditions": {
@@ -337,7 +333,7 @@
     "tone_and_mixed": {
       "samples": 40,
       "single_answer_target_match": {
-        "matched": 29,
+        "matched": 32,
         "total": 34
       },
       "multi_answer_complete_match": {
@@ -356,7 +352,7 @@
         "total": 34
       },
       "flags": {
-        "answer_target_mismatch": 5
+        "answer_target_mismatch": 2
       }
     },
     "unsupported": {

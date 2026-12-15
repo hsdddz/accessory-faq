@@ -7,7 +7,7 @@
   "all": {
     "samples": 40,
     "single_answer_target_match": {
-      "matched": 16,
+      "matched": 23,
       "total": 24
     },
     "multi_answer_complete_match": {
@@ -30,7 +30,7 @@
       "total": 24
     },
     "flags": {
-      "answer_target_mismatch": 8,
+      "answer_target_mismatch": 1,
       "response_semantics_need_review": 8
     }
   },
@@ -38,7 +38,7 @@
     "single_supplement_20261211_reviewed": {
       "samples": 40,
       "single_answer_target_match": {
-        "matched": 16,
+        "matched": 23,
         "total": 24
       },
       "multi_answer_complete_match": {
@@ -61,7 +61,7 @@
         "total": 24
       },
       "flags": {
-        "answer_target_mismatch": 8,
+        "answer_target_mismatch": 1,
         "response_semantics_need_review": 8
       }
     }
@@ -70,7 +70,7 @@
     "False": {
       "samples": 40,
       "single_answer_target_match": {
-        "matched": 16,
+        "matched": 23,
         "total": 24
       },
       "multi_answer_complete_match": {
@@ -93,7 +93,7 @@
         "total": 24
       },
       "flags": {
-        "answer_target_mismatch": 8,
+        "answer_target_mismatch": 1,
         "response_semantics_need_review": 8
       }
     },
@@ -125,7 +125,7 @@
     "colloquial_state": {
       "samples": 21,
       "single_answer_target_match": {
-        "matched": 14,
+        "matched": 20,
         "total": 21
       },
       "multi_answer_complete_match": {
@@ -144,7 +144,7 @@
         "total": 21
       },
       "flags": {
-        "answer_target_mismatch": 7
+        "answer_target_mismatch": 1
       }
     },
     "explicit_uncertainty": {
@@ -173,7 +173,7 @@
     "field_distinction": {
       "samples": 3,
       "single_answer_target_match": {
-        "matched": 2,
+        "matched": 3,
         "total": 3
       },
       "multi_answer_complete_match": {
@@ -191,9 +191,7 @@
         "matched": 2,
         "total": 3
       },
-      "flags": {
-        "answer_target_mismatch": 1
-      }
+      "flags": {}
     },
     "natural_conversation": {
       "samples": 4,

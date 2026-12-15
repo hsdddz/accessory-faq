@@ -44,31 +44,37 @@ def extract(t):
         value=binary(t,*args)
         if value:slots[key]=value
     patterns={
-        'shipped': [('no',r'还没发|未发|没发|尚未发|没出库'),('yes',r'已.{0,2}发|发出了|发货了|已.{0,3}(揽|取|寄走)|快递.{0,4}(取走|揽走)')],
+        'shipped': [('no',r'还没发|未发货|未发出|未出库|没发|尚未发|没出库|待发货|备货中'),('yes',r'已(?:经)?(?:发货|发出|寄出|出库|发了)|发出了|发货了|已.{0,3}(揽|取|寄走)|快递.{0,4}(取走|揽走)')],
         'charged': [('no',r'没.{0,2}扣|未扣|资金未减少'),('yes',r'扣了|已.{0,2}扣|(?<!没)(?<!未)有.{0,4}扣款|查到.{0,4}扣款')],
-        'paid': [('no',r'还没付|未付|没付款|没有付款|没付钱|一分钱没付'),('yes',r'付了|付好|已.{0,3}付|付过|付完|钱.{0,5}付|付款成功')],
+        'paid': [('no',r'还没付|未付|没付款|没有付款|没付钱|一分钱没付|钱.{0,2}没付'),('yes',r'付了|付好|已.{0,3}付|付过|付完|钱.{0,5}付|付款成功')],
         'stage': [('returning',r'还没寄|未寄|退货处理|未收到退|没寄到|退货.{0,6}(路上|验收)|退款还没发起|退回路上'),('initiated',r'已经发起|已发起|发起成功')],
-        'request_target':[('order',r'购买订单|购物订单|这单|撤单|订单'),('after_sales',r'售后申请|退换申请'),('other',r'其他申请|开票申请')],
+        'request_target':[('order',r'购买订单|购物订单|这单|这笔单|撤单|订单'),('after_sales',r'售后(?:申请|单|流程)?|退换申请'),('other',r'其他申请|开票申请')],
         'shipment_kind':[('purchase',r'购买商品|买的商品|购物订单'),('exchange',r'换货|替换商品'),('repair_return',r'维修.{0,5}寄回|修完.{0,4}(东西|寄回)|维修完')],
     }
     for key,choices in patterns.items():
-        events=[(m.start(),len(m.group()),value) for value,p in choices for m in re.finditer(p,t)]
+        events=[(m.start(),m.end(),value) for value,p in choices for m in re.finditer(p,t)]
+        # A positive substring cannot override an overlapping negative state.
+        # Later, non-overlapping corrections still take precedence.
+        events=[event for event in events if not (event[2]=='yes' and any(
+            other[2]=='no' and event[0]<other[1] and other[0]<event[1]
+            for other in events))]
         if events:slots[key]=max(events)[2]
     # Never turn a question about payment into an asserted payment status.
     if has(r'扣没扣|不知道.{0,6}扣|不确定.{0,6}扣|没查.{0,6}扣|没.{0,3}核对|没有核对|还没查',t):slots['charged']='unknown'
     if has(r'不清楚|不知道|不确定',t) and not has(r'现货|预售',t):slots['product']='unknown'
     if has(r'不确定.{0,5}付|付款了吗|是否.{0,3}付款',t):slots.pop('paid',None)
     resolutions=[]
-    for m in re.finditer(r'退货|换货|维修|退吧|我要退|只.{0,2}退|换个同款|换一个|换同款|换新',t):
+    for m in re.finditer(r'退货|换货|维修|送修|修理|退掉|退吧|我要退|只.{0,2}退|换个同款|换一个|换同款|换新',t):
         before=t[max(0,m.start()-5):m.start()]
         if has(r'(不要|不想|不|不是|不需要)$',before):continue
-        value='repair' if '维修' in m.group() else 'exchange' if '换' in m.group() else 'return'
+        value='repair' if has(r'维修|送修|修理',m.group()) else 'exchange' if '换' in m.group() else 'return'
         resolutions.append((m.start(),value))
     if resolutions:slots['resolution']=max(resolutions)[1]
-    if has(r'坏|质量|故障|毛病|不能正常用|不能使用',t):slots['problem']='quality'
+    if has(r'坏|质量|故障|毛病|不能正常用|不能使用|不通电|不开机|不工作|无法启动',t):slots['problem']='quality'
     if has(r'没有质量|没.{0,2}坏|不喜欢|无理由',t):slots['problem']='non_quality'
-    if has(r'过保|保修.{0,3}过|超过保修',t):slots['expired']='yes'
-    if has(r'还没寄|未寄回|没有寄回|没寄回',t):slots['return_sent']='no'
+    if has(r'过保|保修.{0,3}过|超过保修|保修期.{0,8}(结束|到期)',t) and not has(
+        r'没过保|未过保|保修期内|还在保修|没到期|未到期|没结束|未结束|不确定|不知道',t):slots['expired']='yes'
+    if has(r'(?:还|尚)?(?:没(?:有)?|未)(?:把.{0,8})?寄(?!到)(?:回|出|东西.{0,4}回)?',t):slots['return_sent']='no'
     elif has(r'寄回去|已经寄回|旧件.{0,3}寄回|退件已',t):slots['return_sent']='yes'
     if has(r'发票.{0,4}(内容|名字|错字)|内容.{0,3}(错|改)|开票内容',t):slots['invoice_issue']='content'
     if has(r'(抬头|名称|姓名|内容).{0,8}(少.{0,3}字|漏字|错|更正)',t):slots['invoice_issue']='content'
@@ -81,7 +87,7 @@ def extract(t):
     elif has(r'一般发货|一般时限',t):slots['inquiry_kind']='general'
     for clause in re.split(r'[，,。；;]',t):
         if not has(UNCERTAIN,clause):continue
-        for key,words in {'charged':r'扣款|扣钱|账单','paid':r'付款|付钱|支付','shipped':r'发货|寄出|寄了','stage':r'退款.*阶段|退款.*发起','resolution':r'退货|换货|维修|该退|该换'}.items():
+        for key,words in {'charged':r'扣款|扣钱|账单','paid':r'付款|付钱|支付','shipped':r'发货|寄出|寄了','stage':r'退款.*阶段|退款.*发起','resolution':r'退货|退掉|换货|维修|修理|送修|该退|该换'}.items():
             if uncertain_about(clause,words):slots[key]='unknown'
     # A conditional policy question is not evidence that this order was paid.
     if has(r'(付款|支付|付钱|付完款|付完钱|付完)(完(?:成)?(?:款)?|成功)?了?(之后|以后|后)',t):
@@ -96,17 +102,20 @@ def detect(t):
     if has(r'订单.*不打算要',t):return 'cancel'
     if has(r'等.{0,5}(天|日).*没发货',t) and not has(r'超过.*期限|截止日',t):return 'shipping'
     # Specific topics precede general keywords such as "未发货".
-    if has(r'(撤|取消|关掉|不想继续|收回)',t) and not has(r'优惠券|发票',t):
-        return 'cancel' if has(r'订单|这单|撤单|刚下的单',t) else 'cancel_target'
-    if has(r'改|换|修改|写错|错了|新住处|不能用|重新填',t) and has(r'地址|收件地点|收货地方|新住处',t):return 'address'
+    if has(r'撤|取消|关掉|不想继续|收回|不买了|不打算买|(?:想|要|如何|怎么|哪里|哪|点|手动).{0,6}关闭',t) and not has(r'优惠券|发票|超时关闭|自动关闭|已经关闭',t):
+        if has(r'售后|退换申请',t):return 'cancel_target'
+        order_context=has(r'订单|这单|这笔单|撤单|刚下的单',t) or (
+            has(r'付过|已.{0,3}付|付款|付了',t) and has(r'没发|未发|出库',t))
+        return 'cancel' if order_context else 'cancel_target'
+    if has(r'改|换|修改|写错|错了|新住处|不能用|重新填|少写|漏写|补上',t) and has(r'地址|收件地点|收货地点|收货地方|新住处|门牌号',t):return 'address'
     if has(r'发票|开票|抬头|开过票',t):
         if has(r'信息不对|填错信息|资料有错|一栏弄错|填错了|发票有问题',t) and not has(r'邮箱|内容|名字',t):return 'invoice_fix'
         if not has(r'下载|邮箱|金额|重复|再申请一张|同一笔交易|开好|开出|开具|更正|错字|名字.*错|多久|工作日|几天|入口|哪里|哪儿|申请电子',t):return 'invoice'
     if has(r'(支付|付款|结账|结算|没付成功).{0,10}(失败|出错|不成功|报错|出错|没成功)|没付成功|扣.{0,3}(钱|款).{0,12}(没付|未付|待付)',t):return 'payment'
-    if has(r'退款|退的钱|退钱|退的金额',t) and has(r'多久|何时|啥时|几天|没到|到账|还要|时间',t):return 'refund'
+    if has(r'退款|退的钱|退钱|退的金额',t) and has(r'多久|何时|啥时|几天|没到|到账|还要|时间|开始|发起',t):return 'refund'
     if has(r'运单|运输信息|运输记录|运输进度|寄送进度|包裹.*轨迹|快递单号|寄到哪',t) and has(r'查|哪|看|找|进去',t) and not has(r'退货|寄回物流.{0,4}填|签收',t):return 'tracking'
     if has(r'(不能正常用|不能使用)',t) and not has(r'商品|配件|产品|设备|买来',t):return 'issue_domain'
-    if has(r'坏|故障|质量|毛病|有问题的货|退货|换货|想维修|申请维修|送修|过保',t) and not has(r'申请.{0,4}(撤销|取消)|寄回|报价|材料|准备|凭证|附件|运费|备份|运单|进度|多久|付费',t):return 'after_sales'
+    if has(r'坏|故障|质量|毛病|不通电|不开机|不工作|有问题的货|退货|退掉|换货|想维修|申请维修|送修|修理|过保',t) and not has(r'申请.{0,4}(撤销|取消)|寄回|报价|材料|准备|凭证|附件|运费|备份|运单|进度|多久|付费',t):return 'after_sales'
     if has(r'寄送.{0,5}(多久|多长)|安排寄送',t):return 'timing'
     if has(r'发货日期.{0,4}(怎么看|在哪)',t):return 'date_inquiry'
     if has(r'(何时|什么时候|啥时|多久|几天|时间|最迟).{0,10}(发货|寄|发出|出库|发[？?]?($|，|,))|(发货|寄出|发出|出库).{0,8}(何时|什么时候|多久|时间|几天|得等)|发货得|寄货日期',t):return 'shipping'
@@ -204,14 +213,17 @@ def specific_faq(t):
         ('invoice_008',r'(邮箱).{0,8}(写错|填错|错误|改)'),
         ('invoice_003',r'(发票|开票|开.{0,4}票|票已经开).{0,12}(内容|名字|错字).{0,8}(错|更正|改)|内容写错'),
         ('invoice_006',r'(发票|开票).{0,12}(折前|原价|实付|折后)'),
-        ('invoice_009',r'(退款|退货).{0,12}(发票|开.*票).{0,10}(处理|怎么)'),
+        ('invoice_009',r'(退款|退货).{0,12}(发票|开.*票).{0,10}(处理|怎么)|(发票|开.*票).{0,16}(退货|退款).{0,12}(处理|怎么)'),
         ('refund_006',r'退款.{0,6}明细|每件商品.{0,5}退了多少'),
         ('refund_009',r'(退完|退款).{0,12}(券|优惠).{0,8}(回来|返还|恢复)'),
         ('refund_004',r'(退款|退钱).{0,10}(进度|到哪步|处理到哪|在哪.*查)'),
-        ('refund_003',r'(退款|退的钱|这笔退的钱|退回).{0,12}(哪个账户|回哪里|回到哪|去向)'),
+        ('refund_005',r'(退款|到账|退回).{0,12}(少了|少退|多退|金额不对|金额不同|金额差|钱不对)'),
+        ('refund_007',r'退款.{0,16}(朋友|别人|他人|其他人).{0,5}账户'),
+        ('refund_003',r'(退款|退的钱|退的款|退回).{0,16}(哪个账户|回哪里|回到哪|去向|原路|原付款账户)'),
+        ('warranty_004',r'(摔坏|人为损坏|进水|自己弄坏).{0,16}(免费|保修|免费保)'),
         ('payment_001',r'支持.{0,6}(支付|付款)|(支付|付款).{0,6}(方式|渠道).{0,4}(哪些|什么|有哪些)|哪些支付(方式|渠道)|可.{0,4}支付方式'),
         ('order_009',r'(收件人|收货人).{0,3}(姓名|名字).{0,6}(写错|填错|错了)'),
-        ('order_010',r'(电话|手机号|收货号码|联系号码).{0,6}(写错|填错|错了|更正)'),
+        ('order_010',r'(电话|手机号|收货号码|联系号码).{0,16}(写错|填错|错了|更正|颠倒|少写|漏写)'),
         ('returns_010',r'(退货|寄回|退件|运单).{0,16}(运单|号码).{0,8}(错|更正)'),
         ('returns_005',r'(退货|退件).{0,10}(寄出|寄了).{0,12}(运单|单号).{0,6}(填|登记)'),
         ('delivery_001',r'(已发出|已寄出|发出后|发出了).{0,12}(几天|多久).{0,6}(到|收到)'),

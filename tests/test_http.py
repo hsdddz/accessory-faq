@@ -66,7 +66,7 @@ class HttpTests(unittest.TestCase):
 
     def test_guide_selects_all_questions(self):
         status = self.request("/api/status")
-        self.assertEqual(status["version"], "v0.3.7-rules")
+        self.assertEqual(status["version"], "v0.3.8-rules")
         guide = self.request("/api/guide")
         questions = [q for group in guide for q in group["questions"]]
         self.assertEqual(len(guide), 8)

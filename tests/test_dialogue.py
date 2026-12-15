@@ -361,3 +361,18 @@ class GuideTests(CustomerTestCase):
         history = self.app.sessions[sid]["choice_history"]
         self.assertLessEqual(len(history), 256)
         self.assertTrue(all(("choice_history" not in v for v in history.values())))
+
+
+class AddressContextTests(CustomerTestCase):
+    def test_alternative_address_wording_keeps_dispatch_followup(self):
+        reply = self.app.ask("我想换收货地点")
+        self.assertEqual(reply["action"], "clarify")
+        reply = self.app.ask("快递已经取走了", session=reply["session"])
+        self.assertEqual(reply["answer"]["faq_id"], "order_002")
+
+    def test_dispatch_correction_after_short_confirmation(self):
+        reply = self.app.ask("我想改收货地址")
+        reply = self.app.ask("已经发了", session=reply["session"])
+        self.assertEqual(reply["answer"]["faq_id"], "order_002")
+        reply = self.app.ask("刚看错了，是还没发货", session=reply["session"])
+        self.assertEqual(reply["answer"]["faq_id"], "order_001")
