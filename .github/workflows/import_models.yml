@@ -18,9 +18,13 @@ jobs:
           for old, new in [('bge-small-zh-v1.5', 'base'), ('faq-random-seed42', 'baseline'), ('faq-single-adapt-seed42', 'adapted')]:
               Path('models', old).rename(Path('models', new))
           PY
-          git switch -c model-import-modelsv1
+          git switch -c model-import-v2
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f models/base models/baseline models/adapted
-          git commit -m 'Stage verified model files for repository migration'
-          git push origin HEAD:refs/heads/model-import-modelsv1
+          git config http.version HTTP/1.1
+          git config http.postBuffer 524288000
+          for model in base baseline adapted; do
+            git add -f "models/$model"
+            git commit -m "Stage verified $model model"
+            git push origin HEAD:refs/heads/model-import-v2
+          done
