@@ -26,7 +26,7 @@ class DatasetTests(unittest.TestCase):
     def test_train_has_only_answerable_queries(self):
         _, rows = load_split("train")
         self.assertEqual({r["query_type"] for r in rows}, {"answerable"})
-        self.assertTrue(all((r["human_reviewed"] is False for r in rows)))
+        self.assertTrue(all((r["human_reviewed"] is True for r in rows)))
 
     def test_training_variants_align(self):
         if not (ROOT / "data/baseline/training_manifest.json").exists():

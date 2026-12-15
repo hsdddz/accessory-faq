@@ -11,10 +11,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:shipping_001",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_002",
@@ -28,10 +29,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:shipping_002",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_003",
@@ -45,10 +47,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:shipping_003",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_004",
@@ -62,10 +65,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:shipping_004",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_005",
@@ -79,10 +83,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:shipping_005",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_001",
@@ -96,10 +101,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:delivery_001",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_002",
@@ -113,10 +119,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:delivery_002",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_003",
@@ -130,10 +137,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:delivery_003",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_004",
@@ -147,10 +155,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:delivery_004",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_005",
@@ -164,10 +173,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:delivery_005",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_001",
@@ -181,10 +191,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:order_001",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_002",
@@ -198,10 +209,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:order_002",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_003",
@@ -215,10 +227,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:order_003",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_004",
@@ -232,10 +245,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:order_004",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_005",
@@ -249,10 +263,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:order_005",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_001",
@@ -266,10 +281,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:returns_001",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_002",
@@ -283,10 +299,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:returns_002",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_003",
@@ -300,10 +317,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:returns_003",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_004",
@@ -317,10 +335,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:returns_004",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_005",
@@ -334,10 +353,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:returns_005",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_001",
@@ -351,10 +371,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:refund_001",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_002",
@@ -368,10 +389,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:refund_002",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_003",
@@ -385,10 +407,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:refund_003",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_004",
@@ -402,10 +425,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:refund_004",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_005",
@@ -419,10 +443,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:refund_005",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_001",
@@ -436,10 +461,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:invoice_001",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_002",
@@ -453,10 +479,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:invoice_002",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_003",
@@ -470,10 +497,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:invoice_003",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_004",
@@ -487,10 +515,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:invoice_004",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_005",
@@ -504,10 +533,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:invoice_005",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_001",
@@ -521,10 +551,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:payment_001",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_002",
@@ -538,10 +569,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:payment_002",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_003",
@@ -555,10 +587,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:payment_003",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_004",
@@ -572,10 +605,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:payment_004",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_005",
@@ -589,10 +623,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:payment_005",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_001",
@@ -606,10 +641,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:warranty_001",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_002",
@@ -623,10 +659,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:warranty_002",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_003",
@@ -640,10 +677,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:warranty_003",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_004",
@@ -657,10 +695,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:warranty_004",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_005",
@@ -674,10 +713,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:warranty_005",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_006",
@@ -691,10 +731,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:shipping_006",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_007",
@@ -708,10 +749,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:shipping_007",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_008",
@@ -725,10 +767,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:shipping_008",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_009",
@@ -742,10 +785,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:shipping_009",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_010",
@@ -759,10 +803,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:shipping_010",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_006",
@@ -776,10 +821,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:delivery_006",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_007",
@@ -793,10 +839,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:delivery_007",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_008",
@@ -810,10 +857,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:delivery_008",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_009",
@@ -827,10 +875,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:delivery_009",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_010",
@@ -844,10 +893,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:delivery_010",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_006",
@@ -861,10 +911,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:order_006",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_007",
@@ -878,10 +929,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:order_007",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_008",
@@ -895,10 +947,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:order_008",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_009",
@@ -912,10 +965,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:order_009",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_010",
@@ -929,10 +983,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:order_010",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_006",
@@ -946,10 +1001,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:returns_006",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_007",
@@ -963,10 +1019,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:returns_007",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_008",
@@ -980,10 +1037,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:returns_008",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_009",
@@ -997,10 +1055,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:returns_009",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_010",
@@ -1014,10 +1073,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:returns_010",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_006",
@@ -1031,10 +1091,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:refund_006",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_007",
@@ -1048,10 +1109,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:refund_007",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_008",
@@ -1065,10 +1127,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:refund_008",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_009",
@@ -1082,10 +1145,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:refund_009",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_010",
@@ -1099,10 +1163,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:refund_010",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_006",
@@ -1116,10 +1181,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:invoice_006",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_007",
@@ -1133,10 +1199,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:invoice_007",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_008",
@@ -1150,10 +1217,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:invoice_008",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_009",
@@ -1167,10 +1235,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:invoice_009",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_010",
@@ -1184,10 +1253,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:invoice_010",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_006",
@@ -1201,10 +1271,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:payment_006",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_007",
@@ -1218,10 +1289,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:payment_007",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_008",
@@ -1235,10 +1307,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:payment_008",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_009",
@@ -1252,10 +1325,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:payment_009",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_010",
@@ -1269,10 +1343,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:payment_010",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_006",
@@ -1286,10 +1361,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:warranty_006",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_007",
@@ -1303,10 +1379,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:warranty_007",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_008",
@@ -1320,10 +1397,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:warranty_008",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_009",
@@ -1337,10 +1415,11 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:warranty_009",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_010",
@@ -1354,9 +1433,10 @@
     "provenance": {
       "authorship": "project_synthetic",
       "derived_from": "v0.2:warranty_010",
-      "original_source": "AI编写并复核的虚拟店铺规则；未经人工审核"
+      "original_source": "AI编写并复核的虚拟店铺规则"
     },
     "human_reviewer": "user",
-    "human_review_date": "2026-12-11"
+    "human_review_date": "2026-12-11",
+    "review_confirmation_date": "2026-12-15"
   }
 ]

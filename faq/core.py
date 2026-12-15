@@ -46,7 +46,7 @@ def validate(kb, queries):
         split = row.get("split")
         if split not in {"draft", "train", "val", "test"}:
             errors.append(f"Query {qid}: invalid split")
-        if split != "draft" and row.get("review_status") not in {"reviewed", "ai_reviewed"}:
+        if split != "draft" and row.get("review_status") not in {"reviewed", "ai_reviewed", "human_reviewed"}:
             errors.append(f"Query {qid}: formal split requires review")
         group_splits.setdefault(row.get("source_group"), set()).add(split)
         normalized = normalize(row.get("text", ""))

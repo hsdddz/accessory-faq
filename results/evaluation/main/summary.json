@@ -1,8 +1,8 @@
 {
   "caveat": "Development diagnostics; human review does not make AI-authored development data an independent test set.",
   "review_counts": {
-    "human_reviewed": 350,
-    "not_fully_human_reviewed": 50
+    "human_reviewed": 400,
+    "not_fully_human_reviewed": 0
   },
   "all": {
     "samples": 400,

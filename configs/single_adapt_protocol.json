@@ -9,7 +9,7 @@
     "models/adapted/config.json": "def0e46de71328d89acbbbc4e55c8274982518153f1e69ef0e3710a3fab421d7",
     "models/adapted/tokenizer.json": "b0d34f6f7b3287af74acab7a7023dea7140d249981c7dd20f4f0d5f89bc265b8",
     "models/adapted/vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
-    "data/adaptation/knowledge_base.json": "42baccee31d50e1dd0f5da5f1a536361762f2e04388e032b0783f68005911e3e"
+    "data/adaptation/knowledge_base.json": "8023b6ef6d0c92e98aa916b5faea5b5f9faa9d7a72da6e3cbc6c45ba3afe6f4e"
   },
   "policy": {
     "threshold": 0.5,
@@ -17,7 +17,7 @@
   },
   "calibration_plan": {
     "data": "data/adaptation/val_policy.jsonl",
-    "sha256": "6d36b4e5dbb35fd577132b8f4c0035503a987231d9091175a999c79ad67c4703",
+    "sha256": "93625de1100084d21e810bdd76e6d14c1297af7be9e05a1ec690223e84735eb3",
     "objective": "maximize correct direct answers with zero incorrect or unwarranted direct FAQ answers; ties prefer clarification proxy then closest original thresholds",
     "thresholds": [
       0.4,

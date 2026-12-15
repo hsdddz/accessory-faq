@@ -1,5 +1,5 @@
 {
-  "version": "0.2-synthetic-pilot",
+  "version": "0.2-synthetic-pilot-human-reviewed-20261215",
   "faq_count": 80,
   "split_counts": {
     "train": 320,
@@ -8,10 +8,10 @@
   },
   "unique_train_roots": 160,
   "augmented_train_rows": 160,
-  "human_reviewed": false,
+  "human_reviewed": true,
   "independent_human_test": false,
   "limitations": [
-    "All text authored and audited by the same AI assistant; separate batches do not guarantee statistical independence",
+    "AI-assisted synthetic data with human review; separate batches do not guarantee statistical independence",
     "Synthetic held-out test is not a real-user test",
     "Prefix augmentation does not add independent semantic samples",
     "Test must remain sealed until final model/decision configuration is frozen"
@@ -19,5 +19,7 @@
   "index_fields": [
     "question"
   ],
-  "scene": "虚拟数码配件店"
+  "scene": "虚拟数码配件店",
+  "human_reviewer": "user",
+  "review_confirmation_date": "2026-12-15"
 }

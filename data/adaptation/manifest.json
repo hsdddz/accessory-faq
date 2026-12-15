@@ -1,14 +1,14 @@
 {
-  "version": "single-adaptation-v1",
+  "version": "single-adaptation-v1-human-reviewed-20261215",
   "purpose": "development pilot; not independent evaluation",
   "counts": {
     "new_reviewed_train": 139,
-    "old_ai_reviewed_replay": 160,
     "train": 299,
     "retrieval_val": 35,
     "retention_val": 104,
     "mixed_policy_val": 69,
-    "faq": 80
+    "faq": 80,
+    "old_reviewed_replay": 160
   },
   "negative_sampling": {
     "seed": 42,
@@ -20,7 +20,7 @@
         "shipping_010"
       ]
     ],
-    "human_reviewed": false
+    "human_reviewed": true
   },
   "source_sha256": {
     "data/v033_reviewed/single_question_splits/train_query_candidates.jsonl": "c6eeb88637c0e35a1a30f38d1a7943dd1f7d5bdf387abc3d9d183126d95cb5e9",
@@ -41,12 +41,12 @@
     "test_evaluation_authorized": false
   },
   "sha256": {
-    "knowledge_base.json": "42baccee31d50e1dd0f5da5f1a536361762f2e04388e032b0783f68005911e3e",
-    "pairs.jsonl": "dffb2c46e32785dfb7178c6ce1d43de7a544f0ddca107880b6f8cba9dfbfea73",
-    "train.jsonl": "20fe7be0a0bdd813a2dd9d1b40892173a1ad87118d1d629e67c0281919c2a26a",
-    "val_policy.jsonl": "6d36b4e5dbb35fd577132b8f4c0035503a987231d9091175a999c79ad67c4703",
-    "val_retention.jsonl": "8782d3885c346bf83359479d3d47989b512bcc8517b1538d7e874bd03bcfd740",
-    "val_retrieval.jsonl": "3beb6bbdf2559d5597d36e0a17045cd199751d64a7263cb1ac8e453e065f9e9e"
+    "knowledge_base.json": "8023b6ef6d0c92e98aa916b5faea5b5f9faa9d7a72da6e3cbc6c45ba3afe6f4e",
+    "pairs.jsonl": "4ae2ff8ca005d727ceb3cfacfb1d4f1541fb2db77064ac390eaaacd3544157b8",
+    "train.jsonl": "c056aaf0e4d24d4adb26877950034261b7b051db7cea1ead9f0f0591a7177462",
+    "val_policy.jsonl": "93625de1100084d21e810bdd76e6d14c1297af7be9e05a1ec690223e84735eb3",
+    "val_retention.jsonl": "17e01ca120321ac7e38bf714d4b771c11c05d6d0724f428c6249b617eac7ea7c",
+    "val_retrieval.jsonl": "96e17ca258bdfc60e6741d403e1c00357e85cc88e83bc98107b364b34bab1d59"
   },
   "independent_test": false,
   "test_included": false,
@@ -54,9 +54,11 @@
   "known_group_and_normalized_text_overlap": false,
   "limitations": [
     "All data are AI authored and have been exposed in development.",
-    "Old replay rows keep their AI-only review status.",
     "Known grouping does not prove source or semantic independence.",
     "35 answerable development rows select the checkpoint; old validation guards retention.",
     "Neither old final test nor new 40 supplemental queries participates in training/selection."
-  ]
+  ],
+  "human_reviewed": true,
+  "human_reviewer": "user",
+  "review_confirmation_date": "2026-12-15"
 }

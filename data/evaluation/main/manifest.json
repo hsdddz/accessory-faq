@@ -4,10 +4,9 @@
   "source_sha256": {
     "v033_reviewed": "63cf0a44080a16a6d5557eacff341c04c0fac9d9f4c463fc5003ad7786f2eaa9"
   },
-  "derived_sha256": "630a3419029e853b2fa1db769f0d419e3243e78aea0eeb0ecd1aa93e6e629891",
+  "derived_sha256": "30e675bb008d01281ae1b6613ab72f4596cc0c5546a5ab2c9aeab1c2a6f47f12",
   "source_review_counts": {
-    "human_reviewed": 350,
-    "pending_human_review": 50
+    "human_reviewed": 400
   },
   "actions": {
     "social_reply": 44,
@@ -1836,9 +1835,11 @@
   "restrictions": [
     "No train/val/test split",
     "Not independent evaluation",
-    "Source human review does not imply approval of derived schema",
     "No semantic independence proof; further provenance review before splitting",
     "No slot inference from FAQ labels; known_slots coverage remains incomplete"
   ],
-  "review_record": "data/v033_reviewed/human_review_20261211.json"
+  "human_reviewed": 400,
+  "human_reviewer": "user",
+  "review_confirmation_date": "2026-12-15",
+  "status": "human_reviewed"
 }

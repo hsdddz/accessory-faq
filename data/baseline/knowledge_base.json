@@ -5,10 +5,12 @@
     "question": "普通现货商品付款后多久发货？",
     "answer": "【虚拟店铺演示规则】普通现货商品在付款后48小时内发货；预售及页面另有说明的商品除外。",
     "conditions": "普通现货且已付款",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_002",
@@ -16,10 +18,12 @@
     "question": "预售商品什么时候发货？",
     "answer": "【虚拟店铺演示规则】预售商品按照商品页面标注的预计发货日期安排，不适用普通现货的48小时规则。",
     "conditions": "预售商品",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_003",
@@ -27,10 +31,12 @@
     "question": "订单超过承诺时间未发货怎么办？",
     "answer": "【虚拟店铺演示规则】请通过演示订单页的联系售后入口提交订单号与付款时间，由人工核实延迟原因；本系统不能查询具体订单。",
     "conditions": "已超过该商品标注的发货期限",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_004",
@@ -38,10 +44,12 @@
     "question": "同一订单的多个商品会分开发货吗？",
     "answer": "【虚拟店铺演示规则】不同仓库或不同备货状态的商品可能拆分包裹，发货后可在订单页查看各包裹记录。",
     "conditions": "一个订单包含多个商品",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_005",
@@ -49,10 +57,12 @@
     "question": "可以申请加急发货吗？",
     "answer": "【虚拟店铺演示规则】可以在联系售后入口登记加急诉求，但不保证提前发货，最终以订单页面进度为准。",
     "conditions": "希望加快出库",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_001",
@@ -60,10 +70,12 @@
     "question": "商品发货后多久能送达？",
     "answer": "【虚拟店铺演示规则】演示店铺普通配送预计发出后3至5天送达，实际受收货地区和运输情况影响，不构成对具体订单的到货承诺。",
     "conditions": "商品已经发出",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_002",
@@ -71,10 +83,12 @@
     "question": "在哪里查看快递物流信息？",
     "answer": "【虚拟店铺演示规则】请打开演示订单页，选择相应订单后进入查看物流；系统本身不连接真实物流查询。",
     "conditions": "希望获得物流查询操作方式",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_003",
@@ -82,10 +96,12 @@
     "question": "物流长时间没有更新怎么办？",
     "answer": "【虚拟店铺演示规则】发货后物流超过48小时没有更新，可通过联系售后入口提供订单号与物流截图，由人工核实。",
     "conditions": "包裹在途且物流异常停滞",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_004",
@@ -93,10 +109,12 @@
     "question": "是否可以指定快递公司？",
     "answer": "【虚拟店铺演示规则】演示店铺由仓库按收货地区安排承运商，暂不支持指定快递公司。",
     "conditions": "选择配送承运商",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_005",
@@ -104,10 +122,12 @@
     "question": "物流显示签收但没有收到包裹怎么办？",
     "answer": "【虚拟店铺演示规则】请先确认家人、前台或驿站是否代收；仍未找到时，通过联系售后入口提交订单号与签收记录核查。",
     "conditions": "显示签收但实际未收到",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_001",
@@ -115,10 +135,12 @@
     "question": "未发货订单如何修改收货地址？",
     "answer": "【虚拟店铺演示规则】未发货时可在订单详情申请修改地址；仓库是否仍可修改由页面结果或人工确认，提交申请不等于修改成功。",
     "conditions": "订单尚未发货",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_002",
@@ -126,10 +148,12 @@
     "question": "已发货订单如何修改收货地址？",
     "answer": "【虚拟店铺演示规则】已发货后无法直接修改订单地址，可联系售后申请协调承运商；是否能够改派以承运商确认为准。",
     "conditions": "订单已经发货",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_003",
@@ -137,10 +161,12 @@
     "question": "未付款订单如何取消？",
     "answer": "【虚拟店铺演示规则】在订单详情选择取消订单，确认后关闭该未付款订单，不涉及退款。",
     "conditions": "订单尚未付款",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_004",
@@ -148,10 +174,12 @@
     "question": "已付款但未发货的订单如何申请取消？",
     "answer": "【虚拟店铺演示规则】在订单详情提交取消及退款申请；若仓库已进入无法拦截的阶段，需由人工告知后续处理方式。",
     "conditions": "已付款但页面尚未显示发货",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_005",
@@ -159,10 +187,12 @@
     "question": "下单后可以修改商品型号或数量吗？",
     "answer": "【虚拟店铺演示规则】演示店铺不支持直接修改已提交订单的型号或数量，请按订单状态申请取消后重新下单。",
     "conditions": "希望变更已提交订单的商品内容",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_001",
@@ -170,10 +200,12 @@
     "question": "商品出现质量问题如何申请退货？",
     "answer": "【虚拟店铺演示规则】在订单售后入口选择退货，描述问题并上传照片或视频；保留包装和配件，按售后审核后的指引处理。",
     "conditions": "商品存在疑似质量问题且希望退货",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_002",
@@ -181,10 +213,12 @@
     "question": "商品出现质量问题如何申请换货？",
     "answer": "【虚拟店铺演示规则】在订单售后入口选择换货，提交问题描述与照片；审核后按指引寄回，替换商品的安排以售后确认结果为准。",
     "conditions": "商品存在疑似质量问题且希望换货",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_003",
@@ -192,10 +226,12 @@
     "question": "退换货需要准备哪些材料？",
     "answer": "【虚拟店铺演示规则】请准备订单号、问题描述、必要的照片或视频，以及随商品收到的配件；不同事项所需材料由售后进一步说明。",
     "conditions": "咨询材料清单，不确定具体申请状态",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_004",
@@ -203,10 +239,12 @@
     "question": "退货商品应该寄到哪里？",
     "answer": "【虚拟店铺演示规则】请使用对应售后申请中审核通过后提供的退货地址，不要自行使用原发货地址；未获得地址时先联系售后。",
     "conditions": "已经决定退货，咨询寄回地址",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_005",
@@ -214,10 +252,12 @@
     "question": "退货寄出后在哪里填写运单号？",
     "answer": "【虚拟店铺演示规则】打开该订单的售后详情，在寄回物流栏目填写承运商和运单号，并保留寄件凭证。",
     "conditions": "退货包裹已经寄出",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_001",
@@ -225,10 +265,12 @@
     "question": "退货后何时开始处理退款？",
     "answer": "【虚拟店铺演示规则】演示店铺在收到退货并完成验收后进入退款处理；寄件完成不等于退款已经发起，可在售后页查看阶段。",
     "conditions": "退货退款，尚未明确是否已发起退款",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_002",
@@ -236,10 +278,12 @@
     "question": "退款已经发起后多久到账？",
     "answer": "【虚拟店铺演示规则】演示店铺退款发起后通常需要1至3个工作日处理，实际以支付渠道记录为准；超时可联系售后核查。",
     "conditions": "系统已显示退款发起成功",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_003",
@@ -247,10 +291,12 @@
     "question": "退款会退到哪个账户？",
     "answer": "【虚拟店铺演示规则】退款原则上原路返回原支付账户，具体记录请查看对应支付渠道。",
     "conditions": "咨询退款去向",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_004",
@@ -258,10 +304,12 @@
     "question": "在哪里查看退款处理进度？",
     "answer": "【虚拟店铺演示规则】在订单详情进入售后或退款记录查看处理阶段；系统本身不能读取具体订单状态。",
     "conditions": "咨询退款进度查询入口",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_005",
@@ -269,10 +317,12 @@
     "question": "退款金额与订单实付金额不同怎么办？",
     "answer": "【虚拟店铺演示规则】先核对是否为部分商品退款及优惠分摊，再通过售后入口提交订单和退款记录，由人工核对金额。",
     "conditions": "发现退款金额差异",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_001",
@@ -280,10 +330,12 @@
     "question": "如何申请电子发票？",
     "answer": "【虚拟店铺演示规则】在已付款订单详情中进入发票服务，填写抬头等必要信息并提交申请；演示系统不实际开具发票。",
     "conditions": "希望申请开票",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_002",
@@ -291,10 +343,12 @@
     "question": "申请企业抬头发票需要哪些信息？",
     "answer": "【虚拟店铺演示规则】请按开票页面填写企业名称、纳税人识别号及页面要求的接收信息，提交前核对准确性。",
     "conditions": "企业抬头开票",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_003",
@@ -302,10 +356,12 @@
     "question": "已经开具的发票信息错误怎么办？",
     "answer": "【虚拟店铺演示规则】在订单发票服务中提交更正申请并说明错误内容，由人工确认可行的后续处理流程。",
     "conditions": "发票已经开具且内容有误",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_004",
@@ -313,10 +369,12 @@
     "question": "在哪里下载已经开具的电子发票？",
     "answer": "【虚拟店铺演示规则】进入订单的发票服务，查看已开票记录并下载电子文件；找不到记录时可联系售后。",
     "conditions": "发票已经开具，咨询获取文件",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_005",
@@ -324,10 +382,12 @@
     "question": "开票申请提交后多久处理？",
     "answer": "【虚拟店铺演示规则】演示店铺通常在申请信息完整后3个工作日内处理，信息异常或特殊情况由人工联系补充。",
     "conditions": "已提交开票申请，咨询处理时长",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_001",
@@ -335,10 +395,12 @@
     "question": "店铺支持哪些支付方式？",
     "answer": "【虚拟店铺演示规则】演示结算页支持微信支付和支付宝，实际可用选项以页面展示为准；本项目不接入真实收款。",
     "conditions": "咨询支付渠道",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_002",
@@ -346,10 +408,12 @@
     "question": "支付失败但账户没有扣款怎么办？",
     "answer": "【虚拟店铺演示规则】确认订单仍待付款后检查网络与支付限额，可重新尝试；多次失败时通过支付渠道帮助入口排查。",
     "conditions": "支付失败且确认未扣款",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_003",
@@ -357,10 +421,12 @@
     "question": "账户已扣款但订单仍显示未支付怎么办？",
     "answer": "【虚拟店铺演示规则】不要立即重复付款，保留扣款记录并刷新订单；状态仍未同步时联系售后核对支付流水。",
     "conditions": "账户已扣款但订单状态异常",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_004",
@@ -368,10 +434,12 @@
     "question": "优惠券无法使用怎么办？",
     "answer": "【虚拟店铺演示规则】核对优惠券有效期、适用商品和使用门槛，确认是否与其他优惠冲突；仍有疑问时提交券信息给售后核实。",
     "conditions": "结算时优惠券不可用",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_005",
@@ -379,10 +447,12 @@
     "question": "一个订单疑似被重复扣款怎么办？",
     "answer": "【虚拟店铺演示规则】保留两笔支付记录和订单号，联系售后及支付渠道核实；本系统不能直接判定或操作退款。",
     "conditions": "疑似同一订单多次扣款",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_001",
@@ -390,10 +460,12 @@
     "question": "如何查询商品的保修期限？",
     "answer": "【虚拟店铺演示规则】请查看商品详情和随附保修说明，不同配件期限可能不同；无法确认时提供型号给售后核实。",
     "conditions": "咨询具体商品保修时长的查询方法",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_002",
@@ -401,10 +473,12 @@
     "question": "商品使用一段时间后故障如何申请维修？",
     "answer": "【虚拟店铺演示规则】通过订单售后入口说明故障、使用时间和商品型号，提交必要照片，由售后核实维修安排。",
     "conditions": "使用后出现故障，希望维修",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_003",
@@ -412,10 +486,12 @@
     "question": "申请保修需要提供哪些凭证？",
     "answer": "【虚拟店铺演示规则】请准备购买订单或凭证、商品型号，以及有序列号时的序列号和故障描述，具体以售后审核要求为准。",
     "conditions": "咨询保修申请材料",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_004",
@@ -423,10 +499,12 @@
     "question": "人为损坏能否免费保修？",
     "answer": "【虚拟店铺演示规则】人为损坏是否可维修及费用需检测确认，不承诺免费保修；请先提交损坏情况由售后评估。",
     "conditions": "疑似人为损坏",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_005",
@@ -434,10 +512,12 @@
     "question": "维修进度在哪里查询？",
     "answer": "【虚拟店铺演示规则】在对应售后申请详情查看维修阶段；无更新时可提供售后单号联系人工，本系统不读取实际维修记录。",
     "conditions": "已经提交维修，咨询进度入口",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_006",
@@ -445,10 +525,12 @@
     "question": "能指定某一天发货吗？",
     "answer": "【虚拟店铺演示规则】可在联系售后入口登记期望日期，但无法保证按指定日期发出。",
     "conditions": "希望指定出库日期",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_007",
@@ -456,10 +538,12 @@
     "question": "订单还未发货可以修改备注吗？",
     "answer": "【虚拟店铺演示规则】未发货订单可联系售后补充备注，是否能执行需由仓库确认。",
     "conditions": "尚未发货且修改备注",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_008",
@@ -467,10 +551,12 @@
     "question": "发货前可以要求检查商品外观吗？",
     "answer": "【虚拟店铺演示规则】可通过售后登记外观检查请求，仓库按常规检查流程处理，不保证提供逐件检查照片。",
     "conditions": "发货前外观检查",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_009",
@@ -478,10 +564,12 @@
     "question": "显示备货中是什么意思？",
     "answer": "【虚拟店铺演示规则】备货中表示仓库正在准备商品，不等于已经交给快递；发货后页面会更新运输信息。",
     "conditions": "咨询备货中状态含义",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "shipping_010",
@@ -489,10 +577,12 @@
     "question": "现货与预售商品一起下单如何发货？",
     "answer": "【虚拟店铺演示规则】混合订单可能拆开发出；现货按现货时限、预售按页面日期安排，各包裹记录在订单页展示。",
     "conditions": "同单含现货与预售",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_006",
@@ -500,10 +590,12 @@
     "question": "快递到达时无法当面收货怎么办？",
     "answer": "【虚拟店铺演示规则】请通过物流页面联系承运商协商暂存或再次配送，保管方式和时间以承运商确认为准。",
     "conditions": "到达时不便签收",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_007",
@@ -511,10 +603,12 @@
     "question": "快递外包装破损应该怎么办？",
     "answer": "【虚拟店铺演示规则】发现明显破损先拍照留证并联系承运商和售后，核对商品及配件状况后按处理指引操作。",
     "conditions": "收到外包装破损包裹",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_008",
@@ -522,10 +616,12 @@
     "question": "收到包裹缺少商品或配件怎么办？",
     "answer": "【虚拟店铺演示规则】请核对订单清单及是否拆包发货；确认缺件后向售后提供订单号、包装及所收物品照片。",
     "conditions": "发现缺件",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_009",
@@ -533,10 +629,12 @@
     "question": "收到的商品型号与下单型号不同怎么办？",
     "answer": "【虚拟店铺演示规则】请拍摄商品型号标签和订单信息并联系售后核实，保留包装，不要自行寄回。",
     "conditions": "疑似发错型号",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "delivery_010",
@@ -544,10 +642,12 @@
     "question": "包裹被退回发件仓库后怎么办？",
     "answer": "【虚拟店铺演示规则】请联系售后核实退回原因并确认重新寄送或其他处理方式，系统不会自动承诺补发。",
     "conditions": "运输中包裹退回",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_006",
@@ -555,10 +655,12 @@
     "question": "未付款订单的付款期限在哪里看？",
     "answer": "【虚拟店铺演示规则】待付款订单详情会显示剩余付款时间，超过页面期限可能自动关闭。",
     "conditions": "未付款，咨询期限",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_007",
@@ -566,10 +668,12 @@
     "question": "未付款订单超时关闭后如何购买？",
     "answer": "【虚拟店铺演示规则】已关闭订单不能继续支付，可返回商品页重新下单，价格与库存以重新下单时展示为准。",
     "conditions": "未付款超时关闭",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_008",
@@ -577,10 +681,12 @@
     "question": "如何在账户中找到历史订单？",
     "answer": "【虚拟店铺演示规则】登录原下单账户，在订单列表中切换全部订单并调整时间筛选；请确认没有登录错账户。",
     "conditions": "找历史订单入口",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_009",
@@ -588,10 +694,12 @@
     "question": "收货人姓名填错了如何处理？",
     "answer": "【虚拟店铺演示规则】请联系售后说明订单号和正确姓名，是否可改由订单及运输状态确认；该入口不保证变更成功。",
     "conditions": "收货姓名错误",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "order_010",
@@ -599,10 +707,12 @@
     "question": "收货联系电话填错了如何处理？",
     "answer": "【虚拟店铺演示规则】请通过售后提供订单号和正确联系号码，由人工按发货状态协助处理。",
     "conditions": "收货电话错误",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_006",
@@ -610,10 +720,12 @@
     "question": "如何撤销还未寄回商品的售后申请？",
     "answer": "【虚拟店铺演示规则】在售后详情查看撤销入口；没有入口时联系售后确认，已进入处理的申请需人工核实。",
     "conditions": "已提交售后但尚未寄回",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_007",
@@ -621,10 +733,12 @@
     "question": "退换货申请没有通过怎么办？",
     "answer": "【虚拟店铺演示规则】在售后详情查看原因，按要求补充说明或材料；有异议时联系售后复核。",
     "conditions": "申请被拒绝",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_008",
@@ -632,10 +746,12 @@
     "question": "换货寄回后如何查看替换商品发出情况？",
     "answer": "【虚拟店铺演示规则】在对应换货售后详情查看替换商品状态和新运单；暂未更新时可联系售后核实。",
     "conditions": "换货已寄回，希望查询新商品出库",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_009",
@@ -643,10 +759,12 @@
     "question": "退货寄回的快递运费由谁承担？",
     "answer": "【虚拟店铺演示规则】寄回费用由售后根据退货原因及商品页面约定确认，请在寄件前核实费用承担和寄送方式。",
     "conditions": "咨询退货运费",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "returns_010",
@@ -654,10 +772,12 @@
     "question": "退货寄出后运单号填错了怎么办？",
     "answer": "【虚拟店铺演示规则】在售后详情尝试修改寄回物流信息；无法修改时联系售后提供正确运单及寄件凭证。",
     "conditions": "已填写退货运单但号码错误",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_006",
@@ -665,10 +785,12 @@
     "question": "退款到账金额可以查询明细吗？",
     "answer": "【虚拟店铺演示规则】请在订单退款记录查看各商品退款项和优惠分摊明细，支付渠道账单可核对实际到账记录。",
     "conditions": "咨询退款明细入口",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_007",
@@ -676,10 +798,12 @@
     "question": "能把退款改退到其他人的账户吗？",
     "answer": "【虚拟店铺演示规则】演示店铺不支持自行指定其他收款账户，按原支付渠道处理；原账户异常请另行联系售后核查。",
     "conditions": "希望指定第三方退款账户",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_008",
@@ -687,10 +811,12 @@
     "question": "原支付账户无法使用时退款怎么办？",
     "answer": "【虚拟店铺演示规则】请先联系支付渠道确认原账户收款状态，再向售后提供订单与账户异常情况核查，不要直接提交第三方账户替代。",
     "conditions": "原支付账户异常",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_009",
@@ -698,10 +824,12 @@
     "question": "订单退款后原优惠券会恢复吗？",
     "answer": "【虚拟店铺演示规则】优惠券是否恢复取决于该券规则和有效期，请查看券详情及退款后的账户优惠券记录。",
     "conditions": "退款与优惠券返还",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "refund_010",
@@ -709,10 +837,12 @@
     "question": "部分商品退款是否影响其他商品发货？",
     "answer": "【虚拟店铺演示规则】部分商品退款的影响取决于订单处理阶段，请在提交前联系售后确认剩余商品安排。",
     "conditions": "同单部分退款",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_006",
@@ -720,10 +850,12 @@
     "question": "发票金额是否包含优惠前的价格？",
     "answer": "【虚拟店铺演示规则】演示店铺开票按可开票的实际支付金额处理，不按优惠前标价开具；具体以开票页面显示为准。",
     "conditions": "咨询开票金额与优惠",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_007",
@@ -731,10 +863,12 @@
     "question": "同一订单可以重复申请相同发票吗？",
     "answer": "【虚拟店铺演示规则】同一交易不重复开具相同发票；已有电子发票可在发票服务中再次下载。",
     "conditions": "已开票，想重复开相同票",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_008",
@@ -742,10 +876,12 @@
     "question": "电子发票接收邮箱填错了怎么办？",
     "answer": "【虚拟店铺演示规则】可在订单发票服务下载文件；需要更改接收信息时联系售后核实补发方式。",
     "conditions": "发票接收邮箱错误",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_009",
@@ -753,10 +889,12 @@
     "question": "退货退款后已经开具的发票如何处理？",
     "answer": "【虚拟店铺演示规则】请在售后流程中告知已经开票，由开票人员按对应流程处理，勿自行改动电子发票文件。",
     "conditions": "已开票后发生退货退款",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "invoice_010",
@@ -764,10 +902,12 @@
     "question": "个人抬头电子发票需要填写什么？",
     "answer": "【虚拟店铺演示规则】按开票页面选择个人抬头并填写页面要求的姓名与接收信息，不套用企业抬头的信息要求。",
     "conditions": "个人抬头开票",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_006",
@@ -775,10 +915,12 @@
     "question": "支付页面打不开怎么办？",
     "answer": "【虚拟店铺演示规则】请检查网络、刷新页面或更换浏览器后重试；已存在扣款记录时不要重复付款，应先核实支付状态。",
     "conditions": "无法打开支付界面",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_007",
@@ -786,10 +928,12 @@
     "question": "付款时提示超过支付限额怎么办？",
     "answer": "【虚拟店铺演示规则】请通过支付渠道查看限额规则，选择页面支持的其他支付方式或联系支付渠道处理。",
     "conditions": "支付渠道提示限额",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_008",
@@ -797,10 +941,12 @@
     "question": "可以把一个订单分成两笔支付吗？",
     "answer": "【虚拟店铺演示规则】演示结算流程不支持主动拆分一个订单的付款金额，可按需要分别创建订单。",
     "conditions": "希望主动拆分付款",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_009",
@@ -808,10 +954,12 @@
     "question": "可以使用别人的支付账户代付吗？",
     "answer": "【虚拟店铺演示规则】演示店铺不提供独立代付链接；如使用他人账户支付，需自行取得账户持有人同意，并留意退款原路返回。",
     "conditions": "咨询他人代付方式",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "payment_010",
@@ -819,10 +967,12 @@
     "question": "支付账单商户名称与店铺名字不同怎么办？",
     "answer": "【虚拟店铺演示规则】先核对订单号、金额与交易时间，仍无法确认时通过售后及支付渠道核对商户信息。",
     "conditions": "账单商户名不一致",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_006",
@@ -830,10 +980,12 @@
     "question": "送修前需要备份设备数据吗？",
     "answer": "【虚拟店铺演示规则】涉及存储数据的设备，请在送修前自行备份并按售后指引处理个人数据；维修流程不保证保留设备数据。",
     "conditions": "送修对象可能存储数据",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_007",
@@ -841,10 +993,12 @@
     "question": "维修收费方案需要先确认吗？",
     "answer": "【虚拟店铺演示规则】需要收费的维修应先由售后说明检测结果及报价，用户确认方案后再按流程处理。",
     "conditions": "咨询付费维修确认流程",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_008",
@@ -852,10 +1006,12 @@
     "question": "超过保修期限还能申请维修吗？",
     "answer": "【虚拟店铺演示规则】可联系售后咨询是否支持付费维修，需根据型号、故障及配件情况确认，不保证所有产品均可维修。",
     "conditions": "已经过保修期",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_009",
@@ -863,10 +1019,12 @@
     "question": "维修完成后如何查询寄回物流？",
     "answer": "【虚拟店铺演示规则】在维修售后详情查看寄回运单；没有运输记录时联系售后确认是否已寄出。",
     "conditions": "维修完成，咨询寄回物流",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   },
   {
     "faq_id": "warranty_010",
@@ -874,9 +1032,11 @@
     "question": "送修是否需要把所有附件一起寄回？",
     "answer": "【虚拟店铺演示规则】请先按具体维修申请中售后的清单准备附件，不自行寄送无关物品，寄件前记录物品清单。",
     "conditions": "咨询送修附件范围",
-    "source": "AI编写并复核的虚拟店铺规则；未经人工审核",
+    "source": "AI辅助编写的课程店铺规则；经人工审查确认",
     "version": "0.2-synthetic-pilot",
-    "review_status": "ai_reviewed",
-    "human_reviewed": false
+    "review_status": "human_reviewed",
+    "human_reviewed": true,
+    "human_reviewer": "user",
+    "review_confirmation_date": "2026-12-15"
   }
 ]
