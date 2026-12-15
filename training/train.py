@@ -64,7 +64,7 @@ def main():
     parser.add_argument("--variant",choices=["random","hard"],required=True)
     parser.add_argument("--seed",type=int,default=42)
     parser.add_argument("--device",default="cuda")
-    parser.add_argument("--model-path",default=str(ROOT/"models/bge-small-zh-v1.5"))
+    parser.add_argument("--model-path",default=str(ROOT/"models/base"))
     parser.add_argument("--config",default=str(ROOT/"configs/train.json"))
     parser.add_argument("--preflight",action="store_true",help="Validate inputs, load weights and run forward only; no optimizer or weights saved")
     args=parser.parse_args()
@@ -77,10 +77,10 @@ def main():
     freeze=verify_freeze()
     kb,train=load_split("train");_,val=load_split("val")
     by_id={r["faq_id"]:r for r in kb}
-    pair_path=ROOT/f"data/training_{args.variant}.jsonl"
-    manifest=json.loads((ROOT/"data/training_manifest.json").read_text(encoding="utf-8"))
+    pair_path=ROOT/f"data/baseline/training_{args.variant}.jsonl"
+    manifest=json.loads((ROOT/"data/baseline/training_manifest.json").read_text(encoding="utf-8"))
     for name,expected in manifest["sha256"].items():
-        if hashlib.sha256((ROOT/"data"/name).read_bytes()).hexdigest()!=expected:raise ValueError("Training artifacts changed: "+name)
+        if hashlib.sha256((ROOT/"data/baseline"/name).read_bytes()).hexdigest()!=expected:raise ValueError("Training artifacts changed: "+name)
     if manifest["data_freeze"]!=freeze:raise ValueError("Negative data belongs to another dataset version")
     rows=read_jsonl(pair_path)
     validate_pairs(rows,train,kb,cfg["negative_count"])

@@ -2,12 +2,10 @@ __pycache__/
 *.py[cod]
 .venv/
 .cache/
-models/
 /runs/
 dist/
 .DS_Store
 .env
 .env.*
 *.log
-outputs/reproduced*/
 .tools/

@@ -46,7 +46,7 @@ def main():
     elapsed=time.perf_counter()-t1
     report={"model":args.model,"split":args.split,"data_freeze":verify_freeze(),"python":sys.version,"platform":platform.platform(),"device":args.device if args.model=="bge" else "cpu","initialization_seconds":initialization,"batch_evaluation_seconds_including_doc_encoding":elapsed,"not_online_latency":True,"synthetic_data_not_human_test":True,**summarize(rows,kb),"predictions":rows}
     if args.model=="bge":report.update(torch_version=torch.__version__,transformers_version=transformers.__version__,model_path=str(engine.path),pooling="CLS",normalized=True,query_prefix="",max_length=128)
-    output=ROOT/"outputs"/(args.name or f"{args.model}_{args.split}.json")
+    output=ROOT/"runs"/(args.name or f"{args.model}_{args.split}.json")
     output.parent.mkdir(exist_ok=True)
     output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({k:v for k,v in report.items() if k not in {"predictions","data_freeze"}},ensure_ascii=False,indent=2))

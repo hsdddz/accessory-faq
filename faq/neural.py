@@ -19,7 +19,7 @@ def encode_grad(model,tokenizer,texts,device,max_length=128):
 
 class Encoder:
     def __init__(self,path=None,device="cpu",max_length=128):
-        self.path=Path(path) if path else ROOT/"models/bge-small-zh-v1.5"
+        self.path=Path(path) if path else ROOT/"models/base"
         self.device=device;self.max_length=max_length
         self.tokenizer=AutoTokenizer.from_pretrained(self.path,local_files_only=True)
         self.model=AutoModel.from_pretrained(self.path,local_files_only=True).to(device).eval()

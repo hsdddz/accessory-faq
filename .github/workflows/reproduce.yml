@@ -5,17 +5,15 @@ on:
     paths:
       - 'faq/**'
       - 'training/**'
-      - 'data_tools/**'
       - 'tests/**'
-      - 'tools/**'
+      - 'scripts/**'
       - 'data/**'
       - 'configs/**'
+      - 'models/**'
       - 'web/**'
       - 'requirements*.txt'
       - '.github/workflows/**'
   workflow_dispatch:
-  release:
-    types: [published]
 permissions:
   contents: read
 jobs:
@@ -31,17 +29,15 @@ jobs:
       - name: Install CPU dependencies
         run: |
           python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install -r requirements-model.txt
-      - name: Restore exact released models
-        run: python tools/model_assets.py install
+          python -m pip install -r requirements.txt
       - name: Verify data, unit tests, recorded results and development regressions
-        run: python tools/reproduce.py --development
+        run: python scripts/reproduce.py --development
       - name: Verify training input on CPU without optimization
         run: python -m training.adapt_single --preflight --device cpu --output runs/preflight
       - name: Verify webpage scripts and HTTP conversations
         run: |
-          node tools/check_customer_guide_dom.js
-          node tools/check_customer_reply_order.js
+          node scripts/check_customer_guide_dom.js
+          node scripts/check_customer_reply_order.js
           python -m faq.customer --port 8766 > /tmp/faq-server.log 2>&1 &
           server_pid=$!
           trap 'kill "$server_pid"' EXIT
@@ -56,5 +52,5 @@ jobs:
           else:
               raise SystemExit('Server did not become ready')
           PY
-          python tools/check_multi_reviewed.py --output runs/http_check.json
-          python tools/check_customer_transport.py
+          python scripts/check_multi_reviewed.py --output runs/http_check.json
+          python scripts/check_customer_transport.py

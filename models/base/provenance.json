@@ -1,0 +1,8 @@
+{
+  "repo_id": "BAAI/bge-small-zh-v1.5",
+  "revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "pooling": "CLS",
+  "normalize": true,
+  "query_prefix": "",
+  "instruction_choice": "Symmetric short question-to-question retrieval; no instruction for queries or documents; consistent across M1/M2/M3"
+}

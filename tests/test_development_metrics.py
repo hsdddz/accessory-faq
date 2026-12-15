@@ -1,5 +1,5 @@
 import unittest
-from tools.evaluate_development import diagnose
+from scripts.evaluate_development import diagnose
 
 
 class DiagnosticGradingTests(unittest.TestCase):

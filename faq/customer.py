@@ -51,7 +51,7 @@ class Customer:
     page='customer.html'
     def __init__(self, base=None):
         self.base=base or VerifiedRetriever(ROOT/'configs/single_adapt_protocol.json')
-        self.kb=json.loads((ROOT/'data/single_adaptation_v1/knowledge_base.json').read_text())
+        self.kb=json.loads((ROOT/'data/adaptation/knowledge_base.json').read_text())
         self.by_id={r['faq_id']:r for r in self.kb}
         self.sessions=OrderedDict()
     def status(self):

@@ -9,9 +9,9 @@ def read_jsonl(path):
 
 
 def verify_freeze():
-    spec = json.loads((ROOT/"data/freeze.json").read_text(encoding="utf-8"))
+    spec = json.loads((ROOT/"data/baseline/freeze.json").read_text(encoding="utf-8"))
     for name, expected in spec["sha256"].items():
-        got=hashlib.sha256((ROOT/"data"/name).read_bytes()).hexdigest()
+        got=hashlib.sha256((ROOT/"data/baseline"/name).read_bytes()).hexdigest()
         if got != expected:
             raise ValueError(f"Frozen file changed: {name}; create a documented data revision")
     return spec
@@ -22,14 +22,14 @@ def load_split(split, allow_test=False):
     if split=="test" and not allow_test:
         raise ValueError("Sealed test: only evaluate after final configuration freeze")
     verify_freeze()
-    kb=json.loads((ROOT/"data/knowledge_base.json").read_text(encoding="utf-8"))
-    return kb,read_jsonl(ROOT/f"data/{split}.jsonl")
+    kb=json.loads((ROOT/"data/baseline/knowledge_base.json").read_text(encoding="utf-8"))
+    return kb,read_jsonl(ROOT/f"data/baseline/{split}.jsonl")
 
 
 def audit():
     freeze=verify_freeze()
-    kb=json.loads((ROOT/"data/knowledge_base.json").read_text(encoding="utf-8"))
-    splits={s:read_jsonl(ROOT/f"data/{s}.jsonl") for s in ("train","val","test")}
+    kb=json.loads((ROOT/"data/baseline/knowledge_base.json").read_text(encoding="utf-8"))
+    splits={s:read_jsonl(ROOT/f"data/baseline/{s}.jsonl") for s in ("train","val","test")}
     errors=validate(kb,[r for rows in splits.values() for r in rows])
     # Remove known train-only augmentation to catch cross-split copies.
     seen={}

@@ -85,10 +85,10 @@ def main():
     cfg = json.loads((ROOT / 'configs/adapt_single.json').read_text())
     seed_all(cfg['seed'])
     torch.set_num_threads(4)
-    data_dir = ROOT / 'data/single_adaptation_v1'
-    model_path = ROOT / 'models/faq-random-seed42'
+    data_dir = ROOT / 'data/adaptation'
+    model_path = ROOT / 'models/baseline'
     manifest, kb, pairs, val, retention = load_inputs(data_dir, model_path, cfg)
-    out = args.output or ROOT / ('outputs/single_adaptation_preflight' if args.preflight else 'runs/single_adapt_seed42')
+    out = args.output or ROOT / ('runs/preflight' if args.preflight else 'runs/single_adapt_seed42')
     out.mkdir(parents=True, exist_ok=False)
     metadata = {'config': cfg, 'data_manifest': manifest, 'bundle_manifest_sha256': bundle_hash,
                 'torch': torch.__version__, 'transformers': transformers.__version__, 'python': sys.version,

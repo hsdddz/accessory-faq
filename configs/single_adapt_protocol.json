@@ -1,22 +1,22 @@
 {
   "name": "single_adapt_seed42_epoch2",
-  "model_path": "models/faq-single-adapt-seed42",
-  "knowledge_base": "data/single_adaptation_v1/knowledge_base.json",
+  "model_path": "models/adapted",
+  "knowledge_base": "data/adaptation/knowledge_base.json",
   "sha256": {
-    "models/faq-single-adapt-seed42/model.safetensors": "50d7e832e6e86f80c20367660947e23ac8b62b14809c1f8265be549038c48d28",
-    "models/faq-single-adapt-seed42/tokenizer_config.json": "5c773da956b129eb42ad24e7a00ddab347c0accfec8f3a1d9213abcc6351bc9e",
-    "models/faq-single-adapt-seed42/special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
-    "models/faq-single-adapt-seed42/config.json": "def0e46de71328d89acbbbc4e55c8274982518153f1e69ef0e3710a3fab421d7",
-    "models/faq-single-adapt-seed42/tokenizer.json": "b0d34f6f7b3287af74acab7a7023dea7140d249981c7dd20f4f0d5f89bc265b8",
-    "models/faq-single-adapt-seed42/vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
-    "data/single_adaptation_v1/knowledge_base.json": "42baccee31d50e1dd0f5da5f1a536361762f2e04388e032b0783f68005911e3e"
+    "models/adapted/model.safetensors": "50d7e832e6e86f80c20367660947e23ac8b62b14809c1f8265be549038c48d28",
+    "models/adapted/tokenizer_config.json": "5c773da956b129eb42ad24e7a00ddab347c0accfec8f3a1d9213abcc6351bc9e",
+    "models/adapted/special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "models/adapted/config.json": "def0e46de71328d89acbbbc4e55c8274982518153f1e69ef0e3710a3fab421d7",
+    "models/adapted/tokenizer.json": "b0d34f6f7b3287af74acab7a7023dea7140d249981c7dd20f4f0d5f89bc265b8",
+    "models/adapted/vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+    "data/adaptation/knowledge_base.json": "42baccee31d50e1dd0f5da5f1a536361762f2e04388e032b0783f68005911e3e"
   },
   "policy": {
     "threshold": 0.5,
     "margin": 0.03
   },
   "calibration_plan": {
-    "data": "data/single_adaptation_v1/val_policy.jsonl",
+    "data": "data/adaptation/val_policy.jsonl",
     "sha256": "6d36b4e5dbb35fd577132b8f4c0035503a987231d9091175a999c79ad67c4703",
     "objective": "maximize correct direct answers with zero incorrect or unwarranted direct FAQ answers; ties prefer clarification proxy then closest original thresholds",
     "thresholds": [

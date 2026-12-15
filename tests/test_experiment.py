@@ -16,9 +16,9 @@ class DatasetTests(unittest.TestCase):
         self.assertTrue(all(r["human_reviewed"] is False for r in rows))
 
     def test_training_variants_align(self):
-        if not (ROOT/"data/training_manifest.json").exists():self.skipTest("Mining not yet run")
+        if not (ROOT/"data/baseline/training_manifest.json").exists():self.skipTest("Mining not yet run")
         from faq.dataset import read_jsonl
-        a=read_jsonl(ROOT/"data/training_random.jsonl");b=read_jsonl(ROOT/"data/training_hard.jsonl")
+        a=read_jsonl(ROOT/"data/baseline/training_random.jsonl");b=read_jsonl(ROOT/"data/baseline/training_hard.jsonl")
         self.assertEqual(len(a),len(b))
         for x,y in zip(a,b):
             self.assertEqual((x["query_id"],x["query"],x["positive_id"]),(y["query_id"],y["query"],y["positive_id"]))

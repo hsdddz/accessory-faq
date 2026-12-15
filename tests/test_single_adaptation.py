@@ -27,7 +27,7 @@ class AdaptationTests(unittest.TestCase):
 
     def test_prepared_inputs_and_false_negative_exclusion(self):
         cfg = json.loads((ROOT / 'configs/adapt_single.json').read_text())
-        _, kb, pairs, val, retention = load_inputs(ROOT / 'data/single_adaptation_v1', ROOT / 'models/faq-random-seed42', cfg)
+        _, kb, pairs, val, retention = load_inputs(ROOT / 'data/adaptation', ROOT / 'models/baseline', cfg)
         self.assertEqual((len(kb), len(pairs), len(val), len(retention)), (80, 299, 35, 104))
         for row in pairs:
             for excluded in EXCLUDED_PAIRS:
@@ -42,7 +42,7 @@ class AdaptationTests(unittest.TestCase):
             model.mkdir()
             (model / 'model.safetensors').write_bytes(b'weight stub for integrity checks only')
             cfg = json.loads((ROOT / 'configs/adapt_single.json').read_text())
-            shutil.copytree(ROOT / 'data/single_adaptation_v1', data)
+            shutil.copytree(ROOT / 'data/adaptation', data)
             with self.assertRaisesRegex(ValueError, 'Initial weights'):
                 load_inputs(data, model, cfg)
             cfg['expected_initial_weights_sha256'] = sha(model / 'model.safetensors')
