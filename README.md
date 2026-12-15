@@ -1,10 +1,23 @@
 # 配件小站 FAQ 客服
 
-《深度学习实践》进阶题 4，苏鸣谦（PB24061355）。系统使用 BGE 中文语义检索、业务条件澄清和多问题会话管理，回答 80 条固定 FAQ，提供聊天网页、问题导引、帮助与可重复选择的选项。
+《深度学习实践》进阶题 4：简易购物自动问答系统
+
+作者：苏鸣谦（PB24061355）
+
+面向数码配件店铺的 FAQ 问答系统，以 80 条知识库条目为依据，结合 BGE 中文语义检索、业务条件澄清和会话管理提供客服答复。
+
+## 功能与方法
+
+- **语义检索**：对用户问题和标准问题编码，通过相似度检索 FAQ；结合分数阈值与分差决定回答、澄清或拒答。
+- **条件澄清**：根据现货或预售、付款状态等条件追问，匹配适用的业务规则。
+- **对话管理**：支持多个问题、条件补充与纠正，以及历史选项的重复选择。
+- **网页交互**：支持自由输入、八类业务的问题导引、帮助、礼貌语与投诉回应。
+
+答案来自固定知识库，系统不连接真实订单、支付或售后接口。
 
 ## 快速启动
 
-需要 Python 3.11，CPU 即可运行。**三份模型权重直接包含在 `models/` 中**，克隆仓库后不需要额外下载模型，也不需要 Git LFS。
+运行环境为 Python 3.11，支持 CPU 推理。三份模型权重随仓库提供。
 
 ```bash
 git clone --depth 1 https://github.com/hsdddz/accessory-faq.git
@@ -15,62 +28,73 @@ python -m pip install -r requirements.txt
 python -m faq.customer --port 8766
 ```
 
-浏览器打开 <http://127.0.0.1:8766/>，保持终端运行。Windows 可用 `py -3.11 -m venv .venv` 创建环境，使用 `.venv\Scripts\Activate.ps1` 激活。
+服务地址：<http://127.0.0.1:8766/>。
 
-使用 Conda 时，运行 `conda env create -f environment.yml` 和 `conda activate accessory-faq`，然后执行同一启动命令。Linux 仅使用 CPU 时，可在安装 requirements.txt 前执行 `python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu`。
+Windows 环境使用 `py -3.11 -m venv .venv` 创建环境，使用 `.venv\Scripts\Activate.ps1` 激活。Conda 环境通过 `conda env create -f environment.yml` 创建，再执行 `conda activate accessory-faq`。
+
+Linux CPU 环境可在安装依赖前执行：
+
+```bash
+python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+```
 
 ## 项目结构
 
 ```text
-faq/                 检索、客服规则、会话状态与 HTTP 服务
+faq/                 检索、业务规则、会话管理、评价指标与 HTTP 服务
 web/                 聊天网页
-training/            训练、负样本构建与划分校验
+training/            模型训练、负样本构建与数据划分校验
 scripts/             系统评估、对照实验与阈值校准
 tests/               单元测试、HTTP 集成测试与前端测试
-configs/             训练参数与当前模型决策协议
+configs/             训练参数与模型决策配置
 data/
-  baseline/          原始对照实验的数据
-  adaptation/        后续微调的数据及当前知识库
-  evaluation/        main、supplement、dialogues 三组开发用例
+  baseline/          原始对照实验数据
+  adaptation/        后续微调数据及当前知识库
+  evaluation/        主开发集、补充集与多轮对话用例
 models/
-  base/              原始 BGE
-  baseline/          普通负样本 seed42，后续微调的初始化模型
-  adapted/           当前客服使用的微调模型
-results/             baseline、adaptation、calibration、evaluation 的保存结果
+  base/              原始 BGE 模型
+  baseline/          普通负样本 seed42 微调模型
+  adapted/           当前客服模型
+results/             预测结果、训练日志与评价指标
 docs/                数据、实验与来源说明
 ```
 
-## 测试与评估
-
-```bash
-# 功能单元测试
-python -m unittest discover -s tests -q
-# 评估当前系统；输出目录须为新目录
-python scripts/evaluate.py --data-dir data/evaluation/main --output-dir runs/evaluation_main
-python scripts/evaluate.py --data-dir data/evaluation/supplement --output-dir runs/evaluation_supplement
-# 网页启动后测试导引与多轮对话
-python -m tests.test_http --url http://127.0.0.1:8766
-```
-
-页面脚本测试需要 Node.js 18 或更新版本：`node --test tests/test_web.js`。单元测试默认跳过需要运行网站的 HTTP 测试；后者使用上面的独立命令。模型训练与三个实验脚本的用法见 [实验说明](docs/experiments.md)。
-
 ## 实验结果
 
-|原始测试模型|Top-1（80 条可回答问题）|MRR|
+原始最终测试集包含 104 条问题，下表的检索指标在其中 80 条可回答问题上计算。
+
+|模型|Top-1|MRR|
 |---|---:|---:|
 |TF-IDF|31.25%|0.4458|
 |原始 BGE|66.25%|0.7882|
 |普通负样本 seed42|67.50%|0.8028|
 |困难负样本 seed42|73.75%|0.8406|
 
-普通负样本方案由验证集选定。后续适配在 35 条开发验证问题上从 31 条提高到 33 条，不作为新的独立测试成绩。网页的导引点击直接查知识库，不计入神经检索准确率。
+普通负样本方案依据三种子平均验证 MRR 选定，seed42 为预先固定的代表模型。后续适配在 35 条新开发验证问题上的 Top-1 从 31/35 提高至 33/35，旧验证集从 65/80 提高至 66/80。
 
-可复现范围为当前应用、保存预测的统计、开发回归及从正式数据开始的训练流程。仓库提供上面列明的三份权重；原始 hard_seed42 和 seed43/44 的完整权重及全部训练日志未接收，需要按 [实验说明](docs/experiments.md) 重训。不同硬件重训不保证权重逐字节相同。
+数据为 AI 辅助编写、部分经人工审查的合成数据。后续开发集参与系统迭代，其结果用于开发评估；导引点击直接查询知识库，不计入语义检索准确率。
 
-## 文档
+## 测试与评估
 
-- [数据说明](docs/data.md)：文件用途、划分和评价边界。
-- [实验说明](docs/experiments.md)：训练命令、模型选择与结果文件。
-- [来源说明](docs/attribution.md)：预训练模型、数据与 AI 辅助范围。
+```bash
+# 单元测试
+python -m unittest discover -s tests -q
+# 当前系统开发集评估
+python scripts/evaluate.py --data-dir data/evaluation/main --output-dir runs/evaluation_main
+python scripts/evaluate.py --data-dir data/evaluation/supplement --output-dir runs/evaluation_supplement
+# HTTP 集成测试（需先启动服务）
+python -m tests.test_http --url http://127.0.0.1:8766
+# 前端脚本测试（Node.js 18+）
+node --test tests/test_web.js
+```
 
-数据为 AI 辅助编写的合成数据，部分经人工审查，不包含真实订单和客户记录。系统不连接真实支付或售后接口。模型的 MIT 许可保留于各模型目录及 `third_party/BGE_LICENSE`。
+单元测试覆盖数据、训练、检索、策略、客服规则、对话与计分逻辑；HTTP 测试覆盖导引、多轮交互及连接处理；前端测试在模拟 DOM 中执行实际页面脚本。默认单元测试发现过程跳过 HTTP 测试。
+
+评估结果写入 `runs/`，每次评估使用新的输出目录。训练参数、校准流程及模型发布范围见 [实验说明](docs/experiments.md)。
+
+## 技术文档
+
+- [数据说明](docs/data.md)：数据组成、划分方法与评价范围。
+- [实验说明](docs/experiments.md)：环境、训练、模型选择、评估与结果文件。
+- [模型说明](models/README.md)：三份权重的用途与配置。
+- [来源说明](docs/attribution.md)：预训练模型、第三方依赖及 AI 辅助范围。

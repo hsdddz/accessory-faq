@@ -1,35 +1,37 @@
 # 数据说明
 
-仓库提供可直接用于训练、评估与网页运行的正式数据。数据由 AI 辅助编写，部分经过人工审查；审查工作表、语料草稿和重复快照留在开发者本地归档，不是复现依赖。正式文件保留原始来源和审查状态，未将未审查样本改写为人工标注。
+数据覆盖八类数码配件店铺业务，用于 FAQ 检索训练、系统评估与网页运行。所有问题均为合成数据，由 AI 辅助编写，部分经过人工审查。发布文件包含来源分组、标签、上下文与审查状态。
 
 ## 应用与开发评估
 
 |文件|内容|用途|
 |---|---|---|
-|`data/adaptation/knowledge_base.json`|80 条 FAQ、8 类业务|当前网页的标准问题、固定答案与适用条件|
-|`data/evaluation/main/samples.jsonl`|400 条开发用例|单问题、多问题、澄清、礼貌语和能力边界回归|
-|`data/evaluation/supplement/samples.jsonl`|40 条补充用例|补充开发回归|
-|`data/evaluation/dialogues/cases.jsonl`|30 个多轮场景|HTTP 对话验收，包含既有案例，不能当作额外 30 条独立数据|
+|`data/adaptation/knowledge_base.json`|80 条 FAQ、8 类业务|当前客服的标准问题、固定答案与适用条件|
+|`data/evaluation/main/samples.jsonl`|400 条开发用例|单问题、多问题、澄清、礼貌语和能力边界评估|
+|`data/evaluation/supplement/samples.jsonl`|40 条补充用例|补充开发评估|
+|`data/evaluation/dialogues/cases.jsonl`|30 个多轮场景|HTTP 对话功能测试，包含既有开发案例|
 
-开发评估直接读取最终 samples.jsonl，并检查其 manifest 中的样本数及 SHA-256。manifest 中的历史 source_sha256 仅记录来源，指向的审查快照不要求随仓库分发。实际分组、上下文、标签和审查状态均保留在发布样本中。
+评估程序读取 `samples.jsonl`，并核对对应 `manifest.json` 中的样本数与 SHA-256。`source_sha256` 记录数据来源版本，评估所需的样本内容已包含在发布文件中。
 
-## 原始实验与适配
+## 原始实验与适配训练
 
 |数据|数量|用途|
 |---|---:|---|
-|`data/baseline/knowledge_base.json`|80|原始实验知识库；与当前客服知识库分别保留|
+|`data/baseline/knowledge_base.json`|80|原始对照实验知识库|
 |`data/baseline/train.jsonl`|320|160 条根问法及 160 条前缀增强|
-|`data/baseline/val.jsonl`|104|原始选型与阈值；80 可回答、16 域外、8 模糊|
-|`data/baseline/test.jsonl`|104|已经使用的原始最终测试，同上组成|
-|`data/baseline/training_random.jsonl`、`data/baseline/training_hard.jsonl`|各 320|原始两种负样本训练输入|
-|`data/adaptation/train.jsonl`|299|139 条新审查问法 + 160 条旧根问法回放|
+|`data/baseline/val.jsonl`|104|模型选择与阈值校准；80 条可回答、16 条域外、8 条模糊问题|
+|`data/baseline/test.jsonl`|104|原始最终测试；组成与验证集相同|
+|`data/baseline/training_random.jsonl`、`data/baseline/training_hard.jsonl`|各 320|普通负样本与困难负样本训练输入|
+|`data/adaptation/train.jsonl`|299|139 条新审查问法与 160 条原始根问法回放|
 |`data/adaptation/pairs.jsonl`|299|适配训练的正负候选|
-|`data/adaptation/val_retrieval.jsonl`|35|选择适配 checkpoint 的新开发验证|
-|`data/adaptation/val_retention.jsonl`|104|旧验证保留能力；检索分母为 80|
-|`data/adaptation/val_policy.jsonl`|69|混合开发验证，包含上述 35 条，用于阈值校准|
+|`data/adaptation/val_retrieval.jsonl`|35|适配 checkpoint 选择|
+|`data/adaptation/val_retention.jsonl`|104|原有能力评估；检索指标在 80 条可回答问题上计算|
+|`data/adaptation/val_policy.jsonl`|69|混合开发验证，用于阈值校准，包含上述 35 条问题|
 
-所有问题均为合成数据。人工审查不使开发数据变成独立测试。380 条单问题审查、400 条原始快照中的审查数和后续多问题批准范围不同，不能直接求和；正式数据保持各自生成时的元数据。
+## 划分与评价范围
 
-划分检查使用 query ID、source group 与去标点文本。同源增强不得跨训练与验证/测试；shipping_004 与 shipping_010 不互作负样本。检查不能保证所有语义改写相互独立。已有最终测试不能再用于调参，400+40 开发用例也不能用于宣称新的无偏最终成绩。
+划分检查基于 query ID、source group 和去标点文本，限制同源增强跨训练、验证与测试划分。`shipping_004` 与 `shipping_010` 不互作负样本，以避免相近答案造成错误负例。数据文件通过校验值固定版本。
 
-冻结数据及校验文件保留原始字节。若新增数据，应另建版本，不覆盖已有划分或修改历史指标。
+原始测试集用于原始对照实验。400 条主开发用例、40 条补充用例及多轮场景参与后续系统开发，存在重叠或关联，不构成新的独立测试集；69 条校准数据与 35 条检索验证数据也不能视为互不重叠的样本。
+
+人工审查用于检查标签与业务内容，不能消除合成数据的分布偏差。上述划分检查能够发现文本重复和已知同源关系，但不保证所有语义改写相互独立。

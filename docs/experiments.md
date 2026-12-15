@@ -1,95 +1,119 @@
-# 实验与复现
+# 实验说明
 
-## 环境和模型
+## 环境与模型
 
-开发环境：Python 3.13.5、PyTorch 2.9.1、Transformers 4.57.3，CPU。推荐安装环境为 Python 3.11，依赖版本见 `requirements.txt`。
-适配训练日志：NVIDIA GeForce RTX 3090、Python 3.11.13、PyTorch 2.6.0+cu118、CUDA 11.8、Transformers 4.57.3。完整版本见 `results/adaptation/pip_freeze.txt`。
+应用支持 CPU 推理，安装环境为 Python 3.11，依赖版本见 `requirements.txt`。开发环境使用 Python 3.13.5、PyTorch 2.9.1 和 Transformers 4.57.3。
 
-|模型目录|用途|权重 SHA-256|
+适配训练使用 NVIDIA GeForce RTX 3090、Python 3.11.13、PyTorch 2.6.0+cu118、CUDA 11.8 和 Transformers 4.57.3，完整环境记录见 `results/adaptation/pip_freeze.txt`。
+
+|模型目录|用途|版本标识|
 |---|---|---|
-|`models/base`|原始基线及原始微调初始化|官方 revision 见 `provenance.json`|
-|`models/baseline`|原始选定模型及适配初始化|182533144cc9acbaa6e58d8a62f62dd5d00b46ad916d6c5d7294bbe1a89ee638|
-|`models/adapted`|当前应用|50d7e832e6e86f80c20367660947e23ac8b62b14809c1f8265be549038c48d28|
+|`models/base`|原始基线及对照实验初始化|官方 revision 见 `models/base/provenance.json`|
+|`models/baseline`|原始选定模型及适配初始化|权重 SHA-256：182533144cc9acbaa6e58d8a62f62dd5d00b46ad916d6c5d7294bbe1a89ee638|
+|`models/adapted`|当前应用|权重 SHA-256：50d7e832e6e86f80c20367660947e23ac8b62b14809c1f8265be549038c48d28|
 
-三份模型直接包含在仓库的 `models/base/`、`models/baseline/` 和 `models/adapted/`。克隆仓库或下载源码 ZIP 即可获得模型，无需额外安装脚本。当前应用启动时核对模型、tokenizer 和知识库指纹。
+三份模型随仓库提供。应用启动时核对模型、tokenizer 和知识库指纹。
 
-## 已完成结果
+## 原始对照实验
 
-原始最终测试见 `results/baseline/test_report.json`，对应四组逐条预测在 `results/baseline/test_predictions/`。已保存预测可使用 `faq.evaluate.summarize` 和 `faq.policy.policy_metrics` 重算指标，无需重新运行模型。三种子选型汇总部分来自远程屏幕转录，证据强度低于原始日志；不宣称已保存全部六次训练原始日志。
+原始实验比较 TF-IDF、预训练 BGE，以及使用普通负样本和困难负样本微调的 BGE。两个微调方案分别运行 seed42、43、44，以三种子平均验证 MRR 选择模型方案，再使用预先固定的 seed42 模型进行最终测试。
 
-|模型|测试 Top-1（80 条）|MRR|
+|模型|测试 Top-1（80 条可回答问题）|MRR|
 |---|---:|---:|
 |TF-IDF|31.25%|0.4458|
-|BGE 原始|66.25%|0.7882|
-|随机负样本 seed42|67.50%|0.8028|
+|原始 BGE|66.25%|0.7882|
+|普通负样本 seed42|67.50%|0.8028|
 |困难负样本 seed42|73.75%|0.8406|
 
-原始模型家族根据三种子平均验证 MRR 选择，使用事先固定的 seed42；不会因为 hard 在测试上更高而追溯修改选型。
+验证集选定普通负样本方案。最终测试结果保存在 `results/baseline/test_report.json`，四组逐条预测位于 `results/baseline/test_predictions/`。指标可通过 `faq.evaluate.summarize` 和 `faq.policy.policy_metrics` 从保存预测重新计算。
 
-后续适配 epoch2：新开发验证 31/35 → 33/35，旧验证 65/80 → 66/80。299 条训练，3 epochs，batch16，学习率 1e-5，温度 0.05，FP32。当前阈值 0.50、margin0.03；原始实验为 0.53、0.07。新旧模型的协议必须配套。当前开发集不是新的独立测试。
+## 后续适配
 
-## 测试与评估
+适配训练以普通负样本 seed42 模型为初始化，使用 299 条训练样本，其中包含 139 条新审查问法和 160 条原始根问法回放。
+
+|参数|设置|
+|---|---|
+|训练轮数|3 epochs|
+|Batch size|16|
+|学习率|1e-5|
+|温度|0.05|
+|精度|FP32|
+|选定 checkpoint|epoch2|
+
+编码器采用 CLS 池化和 L2 归一化。原始微调与适配训练均为每条 query 配置 1 个正样本、3 个显式负样本，使用候选交叉熵损失，不使用批内负样本。
+
+适配 checkpoint 按新验证集 MRR 提升、旧验证集 Top-1 不低于初始值的条件选择。选定模型在新开发验证集上由 31/35 提升至 33/35，在旧验证集上由 65/80 提升至 66/80。当前决策阈值为 0.50，分差为 0.03；原始实验对应值为 0.53 和 0.07。
+
+这些适配及校准数据用于开发和模型选择，其指标不作为新的独立测试成绩。
+
+## 训练与校准
+
+原始训练参数位于 `configs/train.json`，适配参数位于 `configs/adapt_single.json`。GPU 训练使用与上述训练环境兼容的 PyTorch 和 CUDA 配置。
 
 ```bash
-python -m unittest discover -s tests -q
-python -m faq.dataset
-python scripts/evaluate.py --data-dir data/evaluation/main --retrieval-protocol configs/single_adapt_protocol.json --output-dir runs/recheck_400
-python scripts/evaluate.py --data-dir data/evaluation/supplement --retrieval-protocol configs/single_adapt_protocol.json --output-dir runs/recheck_40
-```
-
-评估输出目录需为新目录，避免覆盖已有证据。400 条中目标为单答案的 205 条命中 182 条；补充集 24 条命中16条。其余有澄清、礼貌语或能力边界，不能用一个总准确率混算。`clarification_route_proxy` 只评价澄清路径，不是完整人机对话成功率。
-
-## 训练复现命令
-
-以下仅供需要重跑时参考。需要 NVIDIA GPU 时使用原兼容服务器环境，并在新的结果目录或仓库副本运行。重训可能因平台与算子版本产生数值差异，不保证权重哈希逐字节一致。
-
-```bash
-# 无反向传播的本地前向检查
+# CPU 前向检查，不执行参数更新
 python -m training.adapt_single --preflight --device cpu --output runs/new_preflight
-# 已有原始输入，每个 family 分别运行 seed42、43、44
-python -m training.train --variant random --seed 42 --device cuda
-python -m training.train --variant hard --seed 42 --device cuda
-# 后续单问题适配，需已有冻结 random_seed42 初始化权重
+# 原始两种负样本方案，每种运行三个随机种子
+for variant in random hard; do
+  for seed in 42 43 44; do
+    python -m training.train --variant "$variant" --seed "$seed" --device cuda
+  done
+done
+# 后续适配训练
 python -m training.adapt_single --device cuda --output runs/new_single_adapt
 ```
 
-原始训练参数在 `configs/train.json`；适配参数在 `configs/adapt_single.json`。两者均共享 BGE 编码器，CLS 池化、L2 归一化，每条 query 采用 1 正样本 + 3 显式负样本交叉熵，不使用批内负样本。不要在已经用过的最终测试集上调参或挑 checkpoint。
+`scripts/` 提供三个实验入口：
 
-`training/mine_negatives.py` 保留原始负样本抽样方法，输入为正式训练集及 `results/baseline/bge_train.json`；冻结候选已提供，普通复现无需重新生成。语料草稿生成与人工审查工具已移出仓库。训练所需划分检查位于 `training/data_validation.py`。
-
-## 实验脚本与功能测试
-
-`scripts/` 提供三个命令：`evaluate.py` 评估当前系统，`benchmark.py` 汇总原始对照实验并执行最终测试，`calibrate.py` 为当前模型校准决策阈值。共用的检索指标和对话计分函数位于 `faq/evaluate.py`。
+|脚本|用途|
+|---|---|
+|`evaluate.py`|评估当前系统的开发集表现|
+|`benchmark.py`|汇总原始对照实验、执行验证集选型及最终测试|
+|`calibrate.py`|在指定的 69 条开发验证数据上校准决策阈值|
 
 ```bash
-# 当前模型阈值校准：输出新结果及候选 protocol.json
-python scripts/calibrate.py --output-dir runs/new_calibration
-# 完成 random/hard 各三个种子训练后，在独立实验副本汇总选型
+# 六次原始微调完成后，汇总验证结果并固定决策配置
 python scripts/benchmark.py validation
-# 验证集选型完成、协议冻结后，执行该轮最终测试
+# 按固定配置执行原始最终测试
 python scripts/benchmark.py test
+# 校准当前模型，输出候选配置及评价结果
+python scripts/calibrate.py --output-dir runs/new_calibration
 ```
 
-校准命令将候选协议写入指定新目录，不覆盖应用的 `configs/single_adapt_protocol.json`。评估候选协议时，在 `evaluate.py` 命令中指定 `--retrieval-protocol runs/new_calibration/protocol.json`。原始对照脚本需要六次训练产物，沿用原实验的验证选型约束；已有测试结果不应反复用于调参。
+`benchmark.py` 读取 `runs/` 中六次训练的配置、日志和预测，执行原实验的选型与冻结流程；上述命令对应一轮独立实验。`calibrate.py` 将候选配置写入输出目录的 `protocol.json`，应用当前配置仍为 `configs/single_adapt_protocol.json`。
 
-`tests/` 按数据、训练、检索、决策策略、客服规则、对话状态和计分逻辑组织单元测试；公共模拟检索器位于 `tests/helpers.py`。默认发现测试时跳过 HTTP 集成测试，不要求后台服务已启动。
+正式训练数据已包含正负候选。`training/mine_negatives.py` 实现负样本构建，输入为训练集和 `results/baseline/bge_train.json`；`training/data_validation.py` 实现训练数据划分校验。
+
+## 系统评估与功能测试
 
 ```bash
-# 另一个终端启动 python -m faq.customer --port 8766 后运行
+# 单元测试及数据校验
+python -m unittest discover -s tests -q
+python -m faq.dataset
+# 主开发集与补充集评估
+python scripts/evaluate.py --data-dir data/evaluation/main --output-dir runs/evaluation_main
+python scripts/evaluate.py --data-dir data/evaluation/supplement --output-dir runs/evaluation_supplement
+# HTTP 集成测试，需先启动本地服务
 python -m tests.test_http --url http://127.0.0.1:8766
-# Node.js 18+；执行实际网页脚本的模拟 DOM 测试
+# 前端脚本测试，使用 Node.js 18+
 node --test tests/test_web.js
 ```
 
-HTTP 测试包含全部 80 条导引、重复选项、30 个多问题对话和空闲连接处理。前端测试检查导引交互及回复顺序，不能替代真实浏览器的视觉验收。
+评估和校准结果写入新的输出目录。候选决策配置可通过 `evaluate.py` 的 `--retrieval-protocol runs/new_calibration/protocol.json` 参数指定。
 
-## 可复现范围
+主开发集包含 400 条样本，其中单答案目标匹配为 182/205；补充集包含 40 条样本，其中单答案目标匹配为 16/24。澄清、礼貌语和能力边界分别统计，`clarification_route_proxy` 表示澄清路径匹配，不等同于完整对话成功率。
 
-仓库提供全部数据与训练代码、当前及初始化模型、原始 BGE，以及已保存预测和关键运行日志，可复现当前应用、结果统计、开发回归及从正式数据开始的训练流程。原始 hard_seed42 和 seed43/44 的权重及全部原始日志未从服务器接收；其历史结果只能依据所存预测或明确标注的转录核对，不能宣称已发布全部六次原始 checkpoint。要重新得到这些方案，需要运行对应 GPU 训练，另行记录新实验结果。
+单元测试按数据、训练、检索、决策策略、客服规则、对话状态和计分逻辑组织。HTTP 测试覆盖全部 80 条导引、重复选项、30 个多问题场景和空闲连接处理；该测试通过独立命令运行。前端测试在模拟 DOM 中检查实际页面脚本的导引交互与回复顺序，测试范围不包含真实浏览器视觉效果。
 
+## 结果文件与复现范围
 
-## 结果文件约定
+|目录|内容|
+|---|---|
+|`results/baseline/`|原始对照实验预测、指标与选型汇总|
+|`results/adaptation/`|适配配置、环境、逐 epoch 损失与指标、微调前和最佳 checkpoint 预测|
+|`results/calibration/`|阈值搜索方案、搜索结果及选定配置的预测|
+|`results/evaluation/`|主开发集和补充集的参考预测与指标|
 
-原始测试保留四组逐条预测与汇总；适配训练保留配置、环境、逐 epoch 损失和指标、微调前与最佳 checkpoint 预测。每个中间 epoch 的完整预测已移出，训练曲线仍可由 history.jsonl 生成。当前开发回归仅保留 `results/evaluation/main/` 与 `results/evaluation/supplement/` 一套参考结果。历史日志中的路径、时间和源代码哈希描述当时运行，不因整理而改写；训练校验函数后来移入独立模块，历史代码哈希不表示当前源码完全相同。
+仓库提供正式数据、训练与评估代码、三份模型及上述结果，支持运行当前应用、重算已保存预测指标、执行开发评估和重新训练。原始 hard_seed42 及 seed43/44 的模型权重未包含在发布内容中；这些方案的重训使用对应训练命令。不同硬件和算子版本可能产生数值差异。
 
-目录按用途划分：`data/` 是正式输入，`results/` 保存实验结果，`runs/` 是新运行输出。旧日志内的来源路径和源代码哈希保留当时的记录，不作为当前运行路径；目录移动不改变已冻结的数据或权重字节。
+三种子选型汇总中有部分数据来自远程运行界面的转录，未保留全部六次训练的原始日志。历史结果中的路径与源代码哈希记录当时的运行环境；当前执行路径以本文命令和仓库配置为准。
