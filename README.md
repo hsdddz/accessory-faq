@@ -25,8 +25,8 @@ python -m faq.customer --port 8766
 faq/                 检索、客服规则、会话状态与 HTTP 服务
 web/                 聊天网页
 training/            训练、负样本构建与划分校验
-scripts/             评估与网页测试
-tests/               自动化测试
+scripts/             系统评估、对照实验与阈值校准
+tests/               单元测试、HTTP 集成测试与前端测试
 configs/             训练参数与当前模型决策协议
 data/
   baseline/          原始对照实验的数据
@@ -46,13 +46,13 @@ docs/                数据、实验与来源说明
 # 功能单元测试
 python -m unittest discover -s tests -q
 # 评估当前系统；输出目录须为新目录
-python scripts/evaluate_development.py --data-dir data/evaluation/main --output-dir runs/evaluation_main
-python scripts/evaluate_development.py --data-dir data/evaluation/supplement --output-dir runs/evaluation_supplement
+python scripts/evaluate.py --data-dir data/evaluation/main --output-dir runs/evaluation_main
+python scripts/evaluate.py --data-dir data/evaluation/supplement --output-dir runs/evaluation_supplement
 # 网页启动后测试导引与多轮对话
-python scripts/check_multi_reviewed.py --output runs/http_check.json
+python -m tests.test_http --url http://127.0.0.1:8766
 ```
 
-页面脚本测试需要 Node.js：`node scripts/check_customer_guide_dom.js`、`node scripts/check_customer_reply_order.js`。模型训练命令见 [实验说明](docs/experiments.md)。
+页面脚本测试需要 Node.js 18 或更新版本：`node --test tests/test_web.js`。单元测试默认跳过需要运行网站的 HTTP 测试；后者使用上面的独立命令。模型训练与三个实验脚本的用法见 [实验说明](docs/experiments.md)。
 
 ## 实验结果
 
