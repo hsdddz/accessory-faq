@@ -39,7 +39,6 @@ models/
 results/             baseline、adaptation、calibration、evaluation 的保存结果
 docs/                数据、实验、来源和演示说明
 reports/             课程报告正文、Word、PDF 与图表
-runs/                本机运行新产生的结果，不提交到 Git
 ```
 
 ## 测试与评估
