@@ -1,0 +1,24 @@
+{
+  "purpose": "development diagnosis, not independent test or model selection",
+  "retrieval_protocol": "configs/rerank.json",
+  "retrieval_protocol_sha256": "43922ad7255acdfbef34ba9aa9b1b20a2e0706d7ad40f3e16ae08fa07643da81",
+  "base_protocol_sha256": "638d0b87abb53c412418b0800ab46000245434bc5c1ca7f23f7733325ac276c9",
+  "data_sha256": "b478f474a0f56bd3ea43e0d10d23d022cb68245fc9a9c8c922f9095b79235be4",
+  "source_sha256": {
+    "single_supplement_20261211_reviewed": "5d4919df0db12766691beb4f76f90fff98823878c125b49943787b8a17b82458"
+  },
+  "model_sha256": "50d7e832e6e86f80c20367660947e23ac8b62b14809c1f8265be549038c48d28",
+  "runtime_sha256": "9743bf066975cf271bef0177dcd221693824caf231b9abfac969ee888a28acfa",
+  "runtime_path": "/Users/a.../Documents/ChatGPT/深度学习实践/faq-project/faq/customer.py",
+  "multi_sha256": "941cd4341be6bea28ec4ad93c6db85f0caf0f5baa64dd06965a211d6b7455c2f",
+  "retriever_implementation_sha256": "b9fd8bfafa0f2fbbc29a544790f87f0ca7d81e10a24ef5ef4f459317d4921768",
+  "neural_implementation_sha256": "d2c279c4412bc373ed8f521e9f5d98f663bb83784f677c4d73f1aa7d55930efc",
+  "evaluation_sha256": "377d724c087367a608dd352bd065d106d19c3b1a2e69f991c7abfb425d4d8891",
+  "rules_sha256": "60e5ae257ec13d3db6dfa642466f3913d8c8875673c3074fcb8db43edd4c981d",
+  "script_sha256": "a14f9473e3801073e9c001755c1e9fc0b8fc1dbb44a331dcba127f0f0a610e7d",
+  "context_protocol": "Replay all prior user turns with actual runtime responses; never inject gold assistant text, slots or target IDs. Reset each sample. Correlated rows are not independent.",
+  "grading": "FAQ ID exact set match; clarification route proxy only; social/boundary wording requires review. No overall accuracy.",
+  "split": "development_unsplit",
+  "device": "cpu",
+  "training": false
+}

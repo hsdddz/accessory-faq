@@ -9,3 +9,6 @@ dist/
 .env.*
 *.log
 .tools/
+
+# Optional pretrained reranker, installed on demand.
+/models/reranker/

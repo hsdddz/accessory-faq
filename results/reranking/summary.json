@@ -1,0 +1,33 @@
+{
+  "independent_test": false,
+  "final_test_used": false,
+  "protocol_sha256": "43922ad7255acdfbef34ba9aa9b1b20a2e0706d7ad40f3e16ae08fa07643da81",
+  "ranking_scope": "Raw top-10 reranking before the answer-preservation policy",
+  "splits": {
+    "new": {
+      "total": 35,
+      "encoder_top1": 33,
+      "reranker_top1": 34,
+      "fixed": [
+        "v03e1_0090"
+      ],
+      "regressed": []
+    },
+    "old": {
+      "total": 80,
+      "encoder_top1": 66,
+      "reranker_top1": 71,
+      "fixed": [
+        "val_0011",
+        "val_0013",
+        "val_0020",
+        "val_0052",
+        "val_0054",
+        "val_0057"
+      ],
+      "regressed": [
+        "val_0058"
+      ]
+    }
+  }
+}

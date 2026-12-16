@@ -55,7 +55,7 @@ class Customer:
         self.by_id={r['faq_id']:r for r in self.kb}
         self.sessions=OrderedDict()
     def status(self):
-        return {**self.base.status(),'mode':'customer','version':'v0.3.8-rules','trained_on_v03':self.base.status().get('trained_on_v03',False)}
+        return {**self.base.status(),'mode':'customer','version':'v0.4.0','trained_on_v03':self.base.status().get('trained_on_v03',False)}
     def examples(self):
         return [{'id':str(i),'text':t} for i,t in enumerate(['你好','什么时候发货','你好，我想改地址','怎么又支付失败，烦死了','个人发票需要哪些信息','谢谢你'])]
     def guide(self):
@@ -193,7 +193,7 @@ class Customer:
         query=re.sub(r'(?:不是问|不是查)[^，,。]+[，,。]','',text)
         query=re.sub(r'(?:姓名|号码|手机号)没错[，,。]','',query)
         r=self.base.ask(query)
-        result=self.fresh_result();result.update(r,mode='customer',route='frozen_encoder_fallback')
+        result=self.fresh_result();result.update(r,mode='customer',route='reranked_fallback' if r.get('retrieval_method')=='reranked' else 'encoder_fallback')
         if r.get('answer'):
             fid=r['answer']['faq_id']
             # Gate conditional FAQ answers even when a lexical router misses them.
@@ -270,9 +270,11 @@ class Customer:
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8766)
+    p.add_argument('--rerank',action='store_true',help='Use the optional pretrained reranker; install it with python -m faq.neural --download-reranker')
     a=p.parse_args()
-    server=ThreadingHTTPServer(('127.0.0.1',a.port),handler_for(Customer()))
-    print(f'Customer v0.3.8: http://127.0.0.1:{a.port}',flush=True)
+    protocol='configs/rerank.json' if a.rerank else 'configs/single_adapt_protocol.json'
+    server=ThreadingHTTPServer(('127.0.0.1',a.port),handler_for(Customer(VerifiedRetriever(ROOT/protocol))))
+    print(f'Customer v0.4.0 ({"reranked" if a.rerank else "default"}): http://127.0.0.1:{a.port}',flush=True)
     try:server.serve_forever()
     except KeyboardInterrupt:pass
     finally:server.server_close()

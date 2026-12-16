@@ -148,3 +148,18 @@ test('available answer precedes the clarification question and buttons', async (
   assert(answerAt >= 0 && answerAt < questionAt && questionAt < optionsAt);
   assert.equal(body.children[optionsAt].children.length, 2);
 });
+
+test('optional reranking is identified without presenting scores as probabilities', async () => {
+  const page = await loadPage(url => {
+    if (url === '/api/status') return { mode: 'customer', reranking: true };
+    if (url === '/api/guide') return [];
+    return { session: 's1', action: 'answer', route: 'reranked_fallback',
+      answer: { faq_id: 'delivery_003', question: '物流不更新怎么办', answer: '请联系售后核实。' },
+      top_ids: ['delivery_003'], scores: [.55] };
+  });
+  assert.equal(page.elements.status.textContent, '已连接 · 已启用候选复核');
+  await page.send('物流一直没更新');
+  const evidence = page.all().filter(node => node.tag === 'p').map(node => node.textContent).join('\n');
+  assert(evidence.includes('语义检索与候选复核'));
+  assert(evidence.includes('匹配分数不是正确概率'));
+});

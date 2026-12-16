@@ -3,6 +3,7 @@
 ## 预训练模型与依赖
 
 - 预训练模型：[BAAI/bge-small-zh-v1.5](https://huggingface.co/BAAI/bge-small-zh-v1.5)，固定 revision 为 `7999e1d3359715c523056ef9478215996d62a620`。
+- 可选重排序模型：[BAAI/bge-reranker-base](https://huggingface.co/BAAI/bge-reranker-base)，固定 revision 为 `2cfc18c9415c912f9d8155881c133215df768a70`，采用 MIT 许可；原始权重未在本项目中微调，另提供 [ModelScope 发布源](https://modelscope.cn/models/BAAI/bge-reranker-base)。
 - 模型架构参考：Devlin 等，[BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805)。
 - 主要依赖：PyTorch、Hugging Face Transformers、NumPy、Safetensors；具体版本见 `requirements.txt`。
 

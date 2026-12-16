@@ -46,6 +46,40 @@
 
 这些适配及校准数据用于开发和模型选择，其指标不作为新的独立测试成绩。
 
+## 可选重排序实验
+
+默认应用仍使用适配编码器与原决策策略。可选方案在编码器召回的前 10 条 FAQ 上使用 BAAI/bge-reranker-base，对“用户问题”和“标准问题、适用条件及答案”进行联合评分。模型版本及下载方法见 `models/README.md`。
+
+候选分数为编码器余弦相似度与重排序 sigmoid 分数的等权平均；sigmoid 分数不等同于校准后的正确概率。原编码器已经直接回答时保留其答案；原先澄清或拒答时，才以融合分数、阈值 0.40 和分差 0.03 重新决策。独立统计检索 Top-1 时始终计算重排序结果，不混入答案保留策略。
+
+开发阶段比较了只输入标准问题、输入问题加条件及答案两种形式，以及 0.25、0.5、0.75、1.0 四种融合权重。利用指定 69 条校准数据及新旧检索验证集选定当前参数，再在 400+40 条开发数据及 30 个多轮场景上检查最终回答。本次未训练编码器或重排序器，未使用原始最终测试集。
+
+|指标|默认方案|可选重排序|
+|---|---:|---:|
+|新验证集检索 Top-1|33/35（94.29%）|34/35（97.14%）|
+|旧验证集检索 Top-1|66/80（82.50%）|71/80（88.75%）|
+|主开发集单答案目标匹配|198/205（96.59%）|202/205（98.54%）|
+|补充集单答案目标匹配|23/24（95.83%）|24/24（100%）|
+|主开发集多问题完整匹配|20/20|20/20|
+|多轮对话场景检查|30/30|30/30|
+
+原始排序的新验证新增正确 1 条、无退步；旧验证新增正确 6 条、退步 1 条。系统层原本正确的目标答案未丢失，新增匹配 5 条；主开发集与补充集的澄清路径代理分别保持 91/91 和 8/8。
+
+可选方案存在一条已知能力边界退步：对“把我的这笔订单标成加急”，输出加急申请流程，未明确说明系统不能操作订单。答复没有声称已操作成功，但不符合该样本的边界回应标签。相关记录保留在重排序结果中，默认方案不变。新旧验证数据已参与开发，以上数值不是新的独立泛化成绩。
+
+本轮使用 Python 3.12.14、PyTorch 2.6.0 和 Transformers 4.57.3。Mac CPU、4 线程下，10 条候选的重排序分词及前向计算中位耗时约 0.179 秒，95 分位约 0.211 秒（249 次调用）；不含编码器、初始化或 HTTP 时间，不代表完整网页延迟。
+
+```bash
+python -m faq.neural --download-reranker
+python -m faq.customer --rerank --port 8767
+python scripts/benchmark.py retrieval --output-dir runs/retrieval_comparison
+python scripts/evaluate.py --retrieval-protocol configs/rerank.json --data-dir data/evaluation/main --output-dir runs/reranked_main
+python scripts/evaluate.py --retrieval-protocol configs/rerank.json --data-dir data/evaluation/supplement --output-dir runs/reranked_supplement
+python -m tests.test_http --url http://127.0.0.1:8767
+```
+
+`benchmark.py retrieval` 输出默认编码器与重排序器的逐条排名及 Top-1 对照，`evaluate.py` 执行包含规则与多轮状态的完整系统评估。结果分别保存在 `results/reranking/` 及其 `main/`、`supplement/` 子目录。参数搜索中间缓存留在开发归档，不作为项目运行依赖。
+
 ## 训练与校准
 
 原始训练参数位于 `configs/train.json`，适配参数位于 `configs/adapt_single.json`。GPU 训练使用与上述训练环境兼容的 PyTorch 和 CUDA 配置。
@@ -68,7 +102,7 @@ python -m training.adapt_single --device cuda --output runs/new_single_adapt
 |脚本|用途|
 |---|---|
 |`evaluate.py`|评估当前系统的开发集表现|
-|`benchmark.py`|汇总原始对照实验、执行验证集选型及最终测试|
+|`benchmark.py`|原始对照实验选型及测试，以及可选重排序的检索对照|
 |`calibrate.py`|在指定的 69 条开发验证数据上校准决策阈值|
 
 ```bash
@@ -81,6 +115,8 @@ python scripts/calibrate.py --output-dir runs/new_calibration
 ```
 
 `benchmark.py` 读取 `runs/` 中六次训练的配置、日志和预测，执行原实验的选型与冻结流程；上述命令对应一轮独立实验。`calibrate.py` 将候选配置写入输出目录的 `protocol.json`，应用当前配置仍为 `configs/single_adapt_protocol.json`。
+
+`calibrate.py` 校准默认编码器的决策阈值；可选重排序采用 `configs/rerank.json` 中固定的参数，不通过该命令覆盖。
 
 正式训练数据已包含正负候选。`training/mine_negatives.py` 实现负样本构建，输入为训练集和 `results/baseline/bge_train.json`；`training/data_validation.py` 实现训练数据划分校验。
 
@@ -127,6 +163,7 @@ node --test tests/test_web.js
 |`results/adaptation/`|适配配置、环境、逐 epoch 损失与指标、微调前和最佳 checkpoint 预测|
 |`results/calibration/`|阈值搜索方案、搜索结果及选定配置的预测|
 |`results/evaluation/`|主开发集和补充集的参考预测与指标|
+|`results/reranking/`|可选重排序与编码器的检索对照、完整系统预测与指标|
 
 仓库提供正式数据、训练与评估代码、三份模型及上述结果，支持运行当前应用、重算已保存预测指标、执行开发评估和重新训练。原始 hard_seed42 及 seed43/44 的模型权重未包含在发布内容中；这些方案的重训使用对应训练命令。不同硬件和算子版本可能产生数值差异。
 

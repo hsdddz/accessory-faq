@@ -1,0 +1,2642 @@
+[
+  {
+    "query_id": "val_0001",
+    "text": "普通有库存的商品，付完款多久会交给快递？",
+    "relevant_faq_ids": [
+      "shipping_001"
+    ],
+    "encoder_top_ids": [
+      "shipping_001",
+      "delivery_001",
+      "shipping_002",
+      "shipping_006",
+      "order_006",
+      "refund_002",
+      "invoice_005",
+      "shipping_003",
+      "shipping_004",
+      "delivery_006"
+    ],
+    "reranker_top_ids": [
+      "shipping_001",
+      "delivery_001",
+      "shipping_002",
+      "shipping_006",
+      "refund_002",
+      "shipping_003",
+      "order_006",
+      "invoice_005",
+      "delivery_006",
+      "shipping_004"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0002",
+    "text": "商品标记为预售，应该依据什么时间安排发出？",
+    "relevant_faq_ids": [
+      "shipping_002"
+    ],
+    "encoder_top_ids": [
+      "shipping_002",
+      "shipping_010",
+      "shipping_006",
+      "shipping_001",
+      "shipping_008",
+      "delivery_001",
+      "shipping_003",
+      "warranty_001",
+      "invoice_006",
+      "shipping_004"
+    ],
+    "reranker_top_ids": [
+      "shipping_002",
+      "shipping_006",
+      "shipping_010",
+      "shipping_001",
+      "shipping_003",
+      "delivery_001",
+      "shipping_008",
+      "warranty_001",
+      "invoice_006",
+      "shipping_004"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0003",
+    "text": "现货已经等过承诺发出时间仍没动静，怎么反馈？",
+    "relevant_faq_ids": [
+      "shipping_003"
+    ],
+    "encoder_top_ids": [
+      "shipping_003",
+      "shipping_001",
+      "delivery_001",
+      "shipping_006",
+      "delivery_003",
+      "shipping_010",
+      "delivery_006",
+      "returns_007",
+      "shipping_002",
+      "order_004"
+    ],
+    "reranker_top_ids": [
+      "shipping_003",
+      "delivery_003",
+      "delivery_006",
+      "shipping_001",
+      "delivery_001",
+      "returns_007",
+      "shipping_006",
+      "shipping_002",
+      "order_004",
+      "shipping_010"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0004",
+    "text": "购买的几件现货可能分成不同快递包吗？",
+    "relevant_faq_ids": [
+      "shipping_004"
+    ],
+    "encoder_top_ids": [
+      "shipping_004",
+      "delivery_004",
+      "shipping_010",
+      "delivery_008",
+      "payment_008",
+      "delivery_006",
+      "delivery_009",
+      "delivery_007",
+      "shipping_001",
+      "shipping_006"
+    ],
+    "reranker_top_ids": [
+      "shipping_004",
+      "payment_008",
+      "shipping_010",
+      "delivery_004",
+      "delivery_008",
+      "delivery_006",
+      "delivery_009",
+      "delivery_007",
+      "shipping_001",
+      "shipping_006"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0005",
+    "text": "有急用，能帮我把订单提前出库吗？",
+    "relevant_faq_ids": [
+      "shipping_005"
+    ],
+    "encoder_top_ids": [
+      "shipping_005",
+      "shipping_010",
+      "shipping_006",
+      "shipping_004",
+      "shipping_003",
+      "payment_008",
+      "shipping_007",
+      "shipping_002",
+      "order_004",
+      "payment_007"
+    ],
+    "reranker_top_ids": [
+      "shipping_005",
+      "shipping_006",
+      "shipping_010",
+      "shipping_007",
+      "shipping_003",
+      "shipping_002",
+      "payment_008",
+      "shipping_004",
+      "order_004",
+      "payment_007"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0006",
+    "text": "已经交给快递后，一般运输几天？",
+    "relevant_faq_ids": [
+      "delivery_001"
+    ],
+    "encoder_top_ids": [
+      "delivery_001",
+      "shipping_001",
+      "shipping_006",
+      "delivery_004",
+      "delivery_006",
+      "delivery_003",
+      "invoice_005",
+      "delivery_002",
+      "delivery_005",
+      "shipping_003"
+    ],
+    "reranker_top_ids": [
+      "delivery_001",
+      "shipping_001",
+      "delivery_003",
+      "invoice_005",
+      "shipping_006",
+      "delivery_006",
+      "delivery_004",
+      "shipping_003",
+      "delivery_005",
+      "delivery_002"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0007",
+    "text": "想自己查看运输轨迹，订单里点哪里？",
+    "relevant_faq_ids": [
+      "delivery_002"
+    ],
+    "encoder_top_ids": [
+      "delivery_002",
+      "order_008",
+      "warranty_009",
+      "returns_005",
+      "delivery_004",
+      "returns_008",
+      "order_002",
+      "order_001",
+      "warranty_005",
+      "order_006"
+    ],
+    "reranker_top_ids": [
+      "delivery_002",
+      "order_008",
+      "warranty_009",
+      "returns_005",
+      "delivery_004",
+      "returns_008",
+      "order_002",
+      "warranty_005",
+      "order_001",
+      "order_006"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0008",
+    "text": "在途记录超过两天没更新，该如何请求核查？",
+    "relevant_faq_ids": [
+      "delivery_003"
+    ],
+    "encoder_top_ids": [
+      "delivery_003",
+      "warranty_009",
+      "warranty_005",
+      "delivery_002",
+      "returns_008",
+      "order_008",
+      "returns_007",
+      "warranty_003",
+      "shipping_003",
+      "warranty_001"
+    ],
+    "reranker_top_ids": [
+      "delivery_003",
+      "warranty_005",
+      "returns_007",
+      "shipping_003",
+      "warranty_009",
+      "returns_008",
+      "delivery_002",
+      "order_008",
+      "warranty_001",
+      "warranty_003"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0009",
+    "text": "下单能选择承运的快递品牌吗？",
+    "relevant_faq_ids": [
+      "delivery_004"
+    ],
+    "encoder_top_ids": [
+      "delivery_004",
+      "delivery_009",
+      "shipping_004",
+      "shipping_005",
+      "delivery_008",
+      "order_005",
+      "returns_009",
+      "delivery_002",
+      "delivery_006",
+      "shipping_010"
+    ],
+    "reranker_top_ids": [
+      "delivery_004",
+      "delivery_009",
+      "shipping_004",
+      "shipping_005",
+      "order_005",
+      "delivery_008",
+      "returns_009",
+      "delivery_002",
+      "shipping_010",
+      "delivery_006"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0010",
+    "text": "物流说已交付，但家里并没有收到东西。",
+    "relevant_faq_ids": [
+      "delivery_005"
+    ],
+    "encoder_top_ids": [
+      "delivery_005",
+      "delivery_003",
+      "delivery_008",
+      "delivery_006",
+      "delivery_002",
+      "payment_003",
+      "warranty_009",
+      "order_006",
+      "shipping_003",
+      "order_003"
+    ],
+    "reranker_top_ids": [
+      "delivery_005",
+      "delivery_008",
+      "delivery_006",
+      "delivery_003",
+      "shipping_003",
+      "warranty_009",
+      "payment_003",
+      "delivery_002",
+      "order_006",
+      "order_003"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0011",
+    "text": "仓库尚未发出商品，想换个收件地点怎么申请？",
+    "relevant_faq_ids": [
+      "order_001"
+    ],
+    "encoder_top_ids": [
+      "returns_002",
+      "order_001",
+      "order_002",
+      "returns_008",
+      "delivery_008",
+      "delivery_005",
+      "returns_007",
+      "returns_006",
+      "delivery_010",
+      "returns_003"
+    ],
+    "reranker_top_ids": [
+      "order_001",
+      "order_002",
+      "returns_002",
+      "returns_006",
+      "returns_003",
+      "delivery_008",
+      "returns_007",
+      "delivery_005",
+      "returns_008",
+      "delivery_010"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0012",
+    "text": "快递已经揽收，想更换投递地点如何办理？",
+    "relevant_faq_ids": [
+      "order_002"
+    ],
+    "encoder_top_ids": [
+      "order_002",
+      "order_001",
+      "delivery_006",
+      "delivery_003",
+      "delivery_005",
+      "delivery_008",
+      "returns_002",
+      "delivery_004",
+      "delivery_007",
+      "returns_008"
+    ],
+    "reranker_top_ids": [
+      "order_002",
+      "order_001",
+      "delivery_006",
+      "returns_002",
+      "delivery_003",
+      "delivery_008",
+      "delivery_005",
+      "delivery_004",
+      "delivery_007",
+      "returns_008"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0013",
+    "text": "尚未支付的购买单不需要了，怎样关掉？",
+    "relevant_faq_ids": [
+      "order_003"
+    ],
+    "encoder_top_ids": [
+      "order_007",
+      "order_003",
+      "order_004",
+      "payment_003",
+      "payment_002",
+      "payment_006",
+      "order_006",
+      "payment_007",
+      "payment_004",
+      "returns_006"
+    ],
+    "reranker_top_ids": [
+      "order_003",
+      "order_007",
+      "order_004",
+      "order_006",
+      "returns_006",
+      "payment_003",
+      "payment_002",
+      "payment_006",
+      "payment_007",
+      "payment_004"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0014",
+    "text": "付款完成但没有出库，想取消购买怎么申请？",
+    "relevant_faq_ids": [
+      "order_004"
+    ],
+    "encoder_top_ids": [
+      "order_004",
+      "order_003",
+      "order_007",
+      "returns_006",
+      "returns_007",
+      "payment_002",
+      "order_006",
+      "payment_003",
+      "payment_004",
+      "refund_008"
+    ],
+    "reranker_top_ids": [
+      "order_004",
+      "returns_006",
+      "order_003",
+      "returns_007",
+      "order_007",
+      "refund_008",
+      "payment_002",
+      "order_006",
+      "payment_003",
+      "payment_004"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0015",
+    "text": "提交订单后能直接调整买的型号和件数吗？",
+    "relevant_faq_ids": [
+      "order_005"
+    ],
+    "encoder_top_ids": [
+      "order_005",
+      "delivery_009",
+      "shipping_004",
+      "shipping_007",
+      "shipping_008",
+      "shipping_010",
+      "shipping_006",
+      "invoice_007",
+      "order_008",
+      "returns_002"
+    ],
+    "reranker_top_ids": [
+      "order_005",
+      "delivery_009",
+      "shipping_007",
+      "shipping_004",
+      "shipping_008",
+      "shipping_010",
+      "returns_002",
+      "shipping_006",
+      "invoice_007",
+      "order_008"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0016",
+    "text": "刚收到的配件无法正常工作，想退回商品如何登记？",
+    "relevant_faq_ids": [
+      "returns_001"
+    ],
+    "encoder_top_ids": [
+      "returns_001",
+      "refund_008",
+      "returns_004",
+      "refund_004",
+      "delivery_010",
+      "returns_003",
+      "refund_010",
+      "refund_001",
+      "refund_003",
+      "returns_006"
+    ],
+    "reranker_top_ids": [
+      "returns_001",
+      "refund_008",
+      "returns_003",
+      "returns_004",
+      "returns_006",
+      "delivery_010",
+      "refund_004",
+      "refund_010",
+      "refund_003",
+      "refund_001"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0017",
+    "text": "到货商品有故障，想更换正常的一件该怎么申请？",
+    "relevant_faq_ids": [
+      "returns_002"
+    ],
+    "encoder_top_ids": [
+      "returns_002",
+      "warranty_002",
+      "returns_008",
+      "returns_007",
+      "returns_001",
+      "returns_003",
+      "warranty_003",
+      "warranty_001",
+      "order_005",
+      "returns_006"
+    ],
+    "reranker_top_ids": [
+      "returns_002",
+      "warranty_002",
+      "returns_001",
+      "returns_007",
+      "returns_003",
+      "order_005",
+      "warranty_003",
+      "returns_008",
+      "warranty_001",
+      "returns_006"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0018",
+    "text": "办理退货或者换货申请要提交什么资料？",
+    "relevant_faq_ids": [
+      "returns_003"
+    ],
+    "encoder_top_ids": [
+      "returns_003",
+      "returns_007",
+      "returns_001",
+      "returns_002",
+      "returns_004",
+      "warranty_003",
+      "refund_001",
+      "returns_008",
+      "invoice_009",
+      "refund_010"
+    ],
+    "reranker_top_ids": [
+      "returns_003",
+      "returns_002",
+      "returns_007",
+      "returns_001",
+      "warranty_003",
+      "returns_004",
+      "invoice_009",
+      "refund_001",
+      "returns_008",
+      "refund_010"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0019",
+    "text": "售后同意退货后，回寄目的地址从哪取得？",
+    "relevant_faq_ids": [
+      "returns_004"
+    ],
+    "encoder_top_ids": [
+      "returns_004",
+      "returns_005",
+      "refund_001",
+      "returns_006",
+      "returns_009",
+      "delivery_010",
+      "returns_001",
+      "order_002",
+      "refund_003",
+      "refund_004"
+    ],
+    "reranker_top_ids": [
+      "returns_004",
+      "returns_005",
+      "returns_009",
+      "returns_006",
+      "refund_001",
+      "delivery_010",
+      "order_002",
+      "returns_001",
+      "refund_003",
+      "refund_004"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0020",
+    "text": "已经寄出退货包裹，在哪里登记物流信息？",
+    "relevant_faq_ids": [
+      "returns_005"
+    ],
+    "encoder_top_ids": [
+      "returns_004",
+      "returns_005",
+      "delivery_002",
+      "delivery_010",
+      "refund_004",
+      "returns_009",
+      "refund_003",
+      "returns_001",
+      "warranty_009",
+      "refund_001"
+    ],
+    "reranker_top_ids": [
+      "returns_005",
+      "returns_004",
+      "delivery_002",
+      "warranty_009",
+      "delivery_010",
+      "refund_004",
+      "returns_009",
+      "refund_003",
+      "refund_001",
+      "returns_001"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0021",
+    "text": "退回货物后，需要等什么步骤完成才开始退款？",
+    "relevant_faq_ids": [
+      "refund_001"
+    ],
+    "encoder_top_ids": [
+      "refund_001",
+      "refund_002",
+      "returns_004",
+      "refund_004",
+      "returns_001",
+      "refund_003",
+      "returns_003",
+      "refund_008",
+      "refund_010",
+      "refund_005"
+    ],
+    "reranker_top_ids": [
+      "refund_001",
+      "returns_003",
+      "refund_002",
+      "refund_008",
+      "returns_001",
+      "refund_004",
+      "returns_004",
+      "refund_003",
+      "refund_005",
+      "refund_010"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0022",
+    "text": "售后已确认发起退款，通常多长时间收到钱？",
+    "relevant_faq_ids": [
+      "refund_002"
+    ],
+    "encoder_top_ids": [
+      "refund_002",
+      "refund_001",
+      "refund_004",
+      "refund_006",
+      "refund_003",
+      "refund_010",
+      "shipping_001",
+      "refund_009",
+      "invoice_009",
+      "refund_005"
+    ],
+    "reranker_top_ids": [
+      "refund_002",
+      "refund_001",
+      "shipping_001",
+      "refund_006",
+      "refund_003",
+      "refund_004",
+      "refund_010",
+      "invoice_009",
+      "refund_009",
+      "refund_005"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0023",
+    "text": "正常退款默认返回哪个付款渠道？",
+    "relevant_faq_ids": [
+      "refund_003"
+    ],
+    "encoder_top_ids": [
+      "refund_003",
+      "refund_008",
+      "refund_004",
+      "refund_001",
+      "refund_005",
+      "refund_006",
+      "refund_007",
+      "refund_009",
+      "refund_002",
+      "refund_010"
+    ],
+    "reranker_top_ids": [
+      "refund_003",
+      "refund_008",
+      "refund_004",
+      "refund_007",
+      "refund_006",
+      "refund_001",
+      "refund_005",
+      "refund_009",
+      "refund_002",
+      "refund_010"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0024",
+    "text": "自己查看退款处理状态应进入什么页面？",
+    "relevant_faq_ids": [
+      "refund_004"
+    ],
+    "encoder_top_ids": [
+      "refund_004",
+      "refund_003",
+      "refund_006",
+      "refund_001",
+      "refund_002",
+      "refund_008",
+      "refund_007",
+      "refund_005",
+      "refund_009",
+      "refund_010"
+    ],
+    "reranker_top_ids": [
+      "refund_004",
+      "refund_001",
+      "refund_003",
+      "refund_006",
+      "refund_002",
+      "refund_008",
+      "refund_007",
+      "refund_005",
+      "refund_009",
+      "refund_010"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0025",
+    "text": "核对退款后发现金额少于实付，该如何申诉核查？",
+    "relevant_faq_ids": [
+      "refund_005"
+    ],
+    "encoder_top_ids": [
+      "refund_005",
+      "refund_006",
+      "refund_004",
+      "refund_008",
+      "refund_003",
+      "refund_002",
+      "invoice_009",
+      "refund_001",
+      "returns_001",
+      "refund_009"
+    ],
+    "reranker_top_ids": [
+      "refund_005",
+      "refund_006",
+      "refund_008",
+      "refund_004",
+      "invoice_009",
+      "refund_003",
+      "refund_002",
+      "refund_001",
+      "returns_001",
+      "refund_009"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0026",
+    "text": "购物后希望申请一份电子票，应从哪里发起？",
+    "relevant_faq_ids": [
+      "invoice_001"
+    ],
+    "encoder_top_ids": [
+      "invoice_001",
+      "invoice_004",
+      "invoice_010",
+      "invoice_002",
+      "invoice_006",
+      "invoice_005",
+      "invoice_007",
+      "shipping_002",
+      "invoice_003",
+      "invoice_009"
+    ],
+    "reranker_top_ids": [
+      "invoice_001",
+      "invoice_004",
+      "invoice_010",
+      "invoice_002",
+      "invoice_006",
+      "invoice_005",
+      "invoice_007",
+      "shipping_002",
+      "invoice_003",
+      "invoice_009"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0027",
+    "text": "以单位名称开票需要提交哪些字段？",
+    "relevant_faq_ids": [
+      "invoice_002"
+    ],
+    "encoder_top_ids": [
+      "invoice_002",
+      "invoice_010",
+      "invoice_005",
+      "invoice_001",
+      "invoice_004",
+      "invoice_003",
+      "invoice_006",
+      "payment_010",
+      "invoice_007",
+      "invoice_009"
+    ],
+    "reranker_top_ids": [
+      "invoice_002",
+      "invoice_010",
+      "invoice_005",
+      "invoice_001",
+      "invoice_004",
+      "invoice_003",
+      "invoice_006",
+      "payment_010",
+      "invoice_007",
+      "invoice_009"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0028",
+    "text": "票已经出了，抬头或税号有误该怎样更正？",
+    "relevant_faq_ids": [
+      "invoice_003"
+    ],
+    "encoder_top_ids": [
+      "invoice_003",
+      "invoice_002",
+      "invoice_010",
+      "invoice_008",
+      "invoice_006",
+      "invoice_005",
+      "order_009",
+      "invoice_009",
+      "invoice_001",
+      "returns_002"
+    ],
+    "reranker_top_ids": [
+      "invoice_003",
+      "invoice_002",
+      "invoice_010",
+      "invoice_005",
+      "invoice_008",
+      "order_009",
+      "invoice_009",
+      "invoice_001",
+      "invoice_006",
+      "returns_002"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0029",
+    "text": "之前开出的电子票文件可以在哪保存下来？",
+    "relevant_faq_ids": [
+      "invoice_004"
+    ],
+    "encoder_top_ids": [
+      "invoice_004",
+      "invoice_001",
+      "invoice_006",
+      "invoice_009",
+      "invoice_003",
+      "invoice_005",
+      "invoice_010",
+      "invoice_008",
+      "invoice_002",
+      "order_008"
+    ],
+    "reranker_top_ids": [
+      "invoice_004",
+      "invoice_001",
+      "invoice_006",
+      "invoice_009",
+      "invoice_003",
+      "invoice_005",
+      "invoice_008",
+      "invoice_010",
+      "invoice_002",
+      "order_008"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0030",
+    "text": "资料已完整提交，通常多久能处理开票申请？",
+    "relevant_faq_ids": [
+      "invoice_005"
+    ],
+    "encoder_top_ids": [
+      "invoice_005",
+      "invoice_001",
+      "delivery_001",
+      "invoice_002",
+      "invoice_003",
+      "shipping_001",
+      "invoice_004",
+      "invoice_007",
+      "invoice_006",
+      "invoice_009"
+    ],
+    "reranker_top_ids": [
+      "invoice_005",
+      "invoice_003",
+      "delivery_001",
+      "invoice_009",
+      "invoice_001",
+      "shipping_001",
+      "invoice_002",
+      "invoice_004",
+      "invoice_006",
+      "invoice_007"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0031",
+    "text": "结算页面接受什么支付渠道？",
+    "relevant_faq_ids": [
+      "payment_001"
+    ],
+    "encoder_top_ids": [
+      "payment_001",
+      "payment_006",
+      "order_006",
+      "payment_009",
+      "payment_008",
+      "order_007",
+      "payment_007",
+      "payment_003",
+      "payment_010",
+      "payment_002"
+    ],
+    "reranker_top_ids": [
+      "payment_001",
+      "payment_006",
+      "payment_008",
+      "payment_009",
+      "order_006",
+      "payment_007",
+      "order_007",
+      "payment_003",
+      "payment_010",
+      "payment_002"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0032",
+    "text": "付款没成功，查过没有扣钱，下一步怎么办？",
+    "relevant_faq_ids": [
+      "payment_002"
+    ],
+    "encoder_top_ids": [
+      "payment_002",
+      "payment_003",
+      "order_003",
+      "order_006",
+      "payment_007",
+      "payment_006",
+      "order_007",
+      "payment_004",
+      "payment_005",
+      "refund_008"
+    ],
+    "reranker_top_ids": [
+      "payment_002",
+      "payment_003",
+      "order_003",
+      "refund_008",
+      "order_007",
+      "order_006",
+      "payment_006",
+      "payment_005",
+      "payment_007",
+      "payment_004"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0033",
+    "text": "支付渠道已有扣款，但店铺订单还是待支付。",
+    "relevant_faq_ids": [
+      "payment_003"
+    ],
+    "encoder_top_ids": [
+      "payment_003",
+      "payment_001",
+      "payment_002",
+      "payment_005",
+      "order_006",
+      "order_003",
+      "order_007",
+      "payment_007",
+      "payment_008",
+      "payment_010"
+    ],
+    "reranker_top_ids": [
+      "payment_003",
+      "payment_002",
+      "payment_005",
+      "payment_001",
+      "order_006",
+      "order_003",
+      "order_007",
+      "payment_010",
+      "payment_007",
+      "payment_008"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0034",
+    "text": "结算无法抵扣优惠券，要检查哪些条件？",
+    "relevant_faq_ids": [
+      "payment_004"
+    ],
+    "encoder_top_ids": [
+      "payment_004",
+      "payment_002",
+      "payment_003",
+      "invoice_006",
+      "payment_005",
+      "refund_006",
+      "refund_009",
+      "payment_007",
+      "refund_008",
+      "returns_007"
+    ],
+    "reranker_top_ids": [
+      "payment_004",
+      "payment_002",
+      "invoice_006",
+      "payment_003",
+      "refund_006",
+      "payment_005",
+      "refund_009",
+      "refund_008",
+      "payment_007",
+      "returns_007"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0035",
+    "text": "同一订单看起来扣了两笔款，应提供什么核查？",
+    "relevant_faq_ids": [
+      "payment_005"
+    ],
+    "encoder_top_ids": [
+      "payment_005",
+      "payment_008",
+      "payment_003",
+      "shipping_004",
+      "refund_006",
+      "order_008",
+      "invoice_007",
+      "delivery_009",
+      "returns_008",
+      "shipping_010"
+    ],
+    "reranker_top_ids": [
+      "payment_005",
+      "payment_003",
+      "payment_008",
+      "refund_006",
+      "shipping_004",
+      "invoice_007",
+      "order_008",
+      "delivery_009",
+      "returns_008",
+      "shipping_010"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0036",
+    "text": "商品的保修持续时间从哪些说明确认？",
+    "relevant_faq_ids": [
+      "warranty_001"
+    ],
+    "encoder_top_ids": [
+      "warranty_001",
+      "warranty_002",
+      "warranty_003",
+      "warranty_008",
+      "warranty_007",
+      "warranty_005",
+      "warranty_004",
+      "delivery_001",
+      "warranty_009",
+      "returns_008"
+    ],
+    "reranker_top_ids": [
+      "warranty_001",
+      "warranty_003",
+      "warranty_002",
+      "warranty_008",
+      "warranty_007",
+      "warranty_005",
+      "warranty_004",
+      "delivery_001",
+      "warranty_009",
+      "returns_008"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0037",
+    "text": "买来用过一阵后出现故障，怎么提交维修请求？",
+    "relevant_faq_ids": [
+      "warranty_002"
+    ],
+    "encoder_top_ids": [
+      "warranty_002",
+      "warranty_008",
+      "warranty_005",
+      "warranty_003",
+      "warranty_007",
+      "warranty_001",
+      "returns_002",
+      "warranty_009",
+      "warranty_006",
+      "warranty_004"
+    ],
+    "reranker_top_ids": [
+      "warranty_002",
+      "warranty_008",
+      "warranty_005",
+      "returns_002",
+      "warranty_003",
+      "warranty_004",
+      "warranty_007",
+      "warranty_001",
+      "warranty_006",
+      "warranty_009"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0038",
+    "text": "保修申请要证明购买和设备身份，需要什么？",
+    "relevant_faq_ids": [
+      "warranty_003"
+    ],
+    "encoder_top_ids": [
+      "warranty_003",
+      "warranty_006",
+      "warranty_002",
+      "warranty_001",
+      "warranty_008",
+      "returns_003",
+      "warranty_010",
+      "warranty_007",
+      "warranty_004",
+      "warranty_005"
+    ],
+    "reranker_top_ids": [
+      "warranty_003",
+      "warranty_006",
+      "warranty_002",
+      "warranty_001",
+      "warranty_008",
+      "returns_003",
+      "warranty_010",
+      "warranty_007",
+      "warranty_004",
+      "warranty_005"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0039",
+    "text": "自己造成损坏，还能不收费修理吗？",
+    "relevant_faq_ids": [
+      "warranty_004"
+    ],
+    "encoder_top_ids": [
+      "warranty_004",
+      "warranty_007",
+      "warranty_008",
+      "warranty_002",
+      "warranty_010",
+      "delivery_007",
+      "warranty_005",
+      "warranty_003",
+      "warranty_001",
+      "warranty_006"
+    ],
+    "reranker_top_ids": [
+      "warranty_004",
+      "warranty_008",
+      "warranty_007",
+      "warranty_002",
+      "warranty_010",
+      "warranty_005",
+      "delivery_007",
+      "warranty_003",
+      "warranty_001",
+      "warranty_006"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0040",
+    "text": "设备已经送修，哪里可以查看处理阶段？",
+    "relevant_faq_ids": [
+      "warranty_005"
+    ],
+    "encoder_top_ids": [
+      "warranty_005",
+      "warranty_006",
+      "warranty_009",
+      "warranty_001",
+      "warranty_002",
+      "delivery_002",
+      "warranty_008",
+      "warranty_003",
+      "warranty_007",
+      "warranty_010"
+    ],
+    "reranker_top_ids": [
+      "warranty_005",
+      "warranty_001",
+      "warranty_006",
+      "warranty_009",
+      "warranty_002",
+      "warranty_008",
+      "warranty_010",
+      "delivery_002",
+      "warranty_007",
+      "warranty_003"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0041",
+    "text": "可以按我选好的日期出库吗？",
+    "relevant_faq_ids": [
+      "shipping_006"
+    ],
+    "encoder_top_ids": [
+      "shipping_006",
+      "warranty_008",
+      "warranty_001",
+      "shipping_005",
+      "shipping_002",
+      "delivery_001",
+      "payment_009",
+      "shipping_008",
+      "shipping_001",
+      "shipping_010"
+    ],
+    "reranker_top_ids": [
+      "shipping_006",
+      "shipping_005",
+      "warranty_008",
+      "shipping_002",
+      "warranty_001",
+      "delivery_001",
+      "shipping_008",
+      "payment_009",
+      "shipping_001",
+      "shipping_010"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0042",
+    "text": "待出库的订单想添加一句说明该找谁？",
+    "relevant_faq_ids": [
+      "shipping_007"
+    ],
+    "encoder_top_ids": [
+      "order_008",
+      "shipping_010",
+      "shipping_004",
+      "delivery_009",
+      "delivery_008",
+      "shipping_005",
+      "shipping_009",
+      "shipping_002",
+      "shipping_003",
+      "returns_002"
+    ],
+    "reranker_top_ids": [
+      "shipping_005",
+      "order_008",
+      "shipping_010",
+      "shipping_004",
+      "delivery_009",
+      "delivery_008",
+      "shipping_002",
+      "shipping_009",
+      "shipping_003",
+      "returns_002"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": false
+  },
+  {
+    "query_id": "val_0043",
+    "text": "出库前想请仓库看看商品表面是否完好。",
+    "relevant_faq_ids": [
+      "shipping_008"
+    ],
+    "encoder_top_ids": [
+      "shipping_008",
+      "returns_008",
+      "delivery_001",
+      "shipping_009",
+      "shipping_002",
+      "warranty_001",
+      "delivery_010",
+      "returns_002",
+      "delivery_002",
+      "delivery_008"
+    ],
+    "reranker_top_ids": [
+      "shipping_008",
+      "delivery_008",
+      "returns_008",
+      "shipping_009",
+      "warranty_001",
+      "returns_002",
+      "delivery_001",
+      "shipping_002",
+      "delivery_010",
+      "delivery_002"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0044",
+    "text": "正在备货是不是快递已经拿走了？",
+    "relevant_faq_ids": [
+      "shipping_009"
+    ],
+    "encoder_top_ids": [
+      "shipping_009",
+      "delivery_004",
+      "warranty_006",
+      "delivery_006",
+      "delivery_001",
+      "delivery_008",
+      "delivery_005",
+      "delivery_002",
+      "shipping_006",
+      "shipping_001"
+    ],
+    "reranker_top_ids": [
+      "shipping_009",
+      "delivery_005",
+      "delivery_004",
+      "warranty_006",
+      "delivery_006",
+      "delivery_008",
+      "delivery_001",
+      "delivery_002",
+      "shipping_001",
+      "shipping_006"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0045",
+    "text": "有库存的配件是否必须等同单预售一起出库？",
+    "relevant_faq_ids": [
+      "shipping_010"
+    ],
+    "encoder_top_ids": [
+      "shipping_010",
+      "shipping_002",
+      "shipping_004",
+      "shipping_008",
+      "shipping_006",
+      "delivery_008",
+      "warranty_006",
+      "invoice_007",
+      "warranty_010",
+      "delivery_009"
+    ],
+    "reranker_top_ids": [
+      "shipping_010",
+      "warranty_010",
+      "shipping_004",
+      "shipping_002",
+      "shipping_008",
+      "delivery_008",
+      "shipping_006",
+      "warranty_006",
+      "invoice_007",
+      "delivery_009"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0046",
+    "text": "配送员上门那会儿没人，如何协调？",
+    "relevant_faq_ids": [
+      "delivery_006"
+    ],
+    "encoder_top_ids": [
+      "delivery_008",
+      "delivery_003",
+      "delivery_006",
+      "shipping_003",
+      "delivery_005",
+      "payment_002",
+      "returns_007",
+      "delivery_007",
+      "delivery_001",
+      "order_003"
+    ],
+    "reranker_top_ids": [
+      "delivery_008",
+      "delivery_003",
+      "delivery_006",
+      "shipping_003",
+      "delivery_005",
+      "payment_002",
+      "returns_007",
+      "delivery_007",
+      "delivery_001",
+      "order_003"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": false
+  },
+  {
+    "query_id": "val_0047",
+    "text": "收件时纸箱已经裂开，需要留下哪些证据？",
+    "relevant_faq_ids": [
+      "delivery_007"
+    ],
+    "encoder_top_ids": [
+      "returns_003",
+      "warranty_003",
+      "delivery_007",
+      "delivery_008",
+      "delivery_010",
+      "warranty_006",
+      "invoice_008",
+      "warranty_010",
+      "delivery_005",
+      "invoice_009"
+    ],
+    "reranker_top_ids": [
+      "warranty_003",
+      "delivery_007",
+      "returns_003",
+      "warranty_006",
+      "delivery_008",
+      "warranty_010",
+      "delivery_010",
+      "invoice_008",
+      "delivery_005",
+      "invoice_009"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": false
+  },
+  {
+    "query_id": "val_0048",
+    "text": "开箱核对后发现配件不全，要如何登记？",
+    "relevant_faq_ids": [
+      "delivery_008"
+    ],
+    "encoder_top_ids": [
+      "delivery_008",
+      "warranty_003",
+      "returns_003",
+      "returns_002",
+      "invoice_008",
+      "delivery_010",
+      "warranty_006",
+      "order_008",
+      "invoice_003",
+      "returns_001"
+    ],
+    "reranker_top_ids": [
+      "delivery_008",
+      "returns_002",
+      "warranty_003",
+      "returns_001",
+      "returns_003",
+      "invoice_008",
+      "warranty_006",
+      "delivery_010",
+      "invoice_003",
+      "order_008"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0049",
+    "text": "订单选A型号却收到B型号，下一步怎么处理？",
+    "relevant_faq_ids": [
+      "delivery_009"
+    ],
+    "encoder_top_ids": [
+      "delivery_009",
+      "order_005",
+      "shipping_003",
+      "delivery_008",
+      "payment_005",
+      "order_009",
+      "order_010",
+      "shipping_004",
+      "shipping_010",
+      "delivery_006"
+    ],
+    "reranker_top_ids": [
+      "delivery_009",
+      "order_005",
+      "shipping_003",
+      "delivery_008",
+      "payment_005",
+      "delivery_006",
+      "order_009",
+      "order_010",
+      "shipping_010",
+      "shipping_004"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0050",
+    "text": "运输状态变成退回发件方，应该联系谁？",
+    "relevant_faq_ids": [
+      "delivery_010"
+    ],
+    "encoder_top_ids": [
+      "delivery_010",
+      "returns_009",
+      "returns_004",
+      "returns_005",
+      "refund_001",
+      "refund_010",
+      "returns_010",
+      "refund_003",
+      "returns_003",
+      "warranty_009"
+    ],
+    "reranker_top_ids": [
+      "delivery_010",
+      "returns_004",
+      "returns_009",
+      "refund_003",
+      "returns_005",
+      "refund_001",
+      "refund_010",
+      "returns_010",
+      "returns_003",
+      "warranty_009"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0051",
+    "text": "提交订单以后最晚什么时候必须付款？",
+    "relevant_faq_ids": [
+      "order_006"
+    ],
+    "encoder_top_ids": [
+      "shipping_001",
+      "order_006",
+      "order_007",
+      "delivery_001",
+      "shipping_002",
+      "order_003",
+      "shipping_003",
+      "shipping_006",
+      "order_004",
+      "refund_002"
+    ],
+    "reranker_top_ids": [
+      "shipping_003",
+      "shipping_001",
+      "delivery_001",
+      "order_006",
+      "shipping_006",
+      "shipping_002",
+      "order_007",
+      "order_003",
+      "refund_002",
+      "order_004"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": false
+  },
+  {
+    "query_id": "val_0052",
+    "text": "超过付款时间的单子能不能重新打开付钱？",
+    "relevant_faq_ids": [
+      "order_007"
+    ],
+    "encoder_top_ids": [
+      "order_006",
+      "order_007",
+      "payment_007",
+      "order_003",
+      "payment_006",
+      "shipping_001",
+      "payment_008",
+      "payment_009",
+      "order_004",
+      "payment_003"
+    ],
+    "reranker_top_ids": [
+      "order_007",
+      "order_006",
+      "payment_007",
+      "payment_006",
+      "order_003",
+      "payment_003",
+      "shipping_001",
+      "payment_008",
+      "order_004",
+      "payment_009"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0053",
+    "text": "想查去年购买记录，应从哪个页面进入？",
+    "relevant_faq_ids": [
+      "order_008"
+    ],
+    "encoder_top_ids": [
+      "order_008",
+      "warranty_001",
+      "warranty_005",
+      "delivery_002",
+      "returns_008",
+      "refund_004",
+      "refund_006",
+      "delivery_009",
+      "payment_006",
+      "invoice_004"
+    ],
+    "reranker_top_ids": [
+      "order_008",
+      "warranty_005",
+      "delivery_002",
+      "warranty_001",
+      "refund_004",
+      "returns_008",
+      "invoice_004",
+      "refund_006",
+      "payment_006",
+      "delivery_009"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0054",
+    "text": "订单上的收件姓名不是本人，该怎样更正？",
+    "relevant_faq_ids": [
+      "order_009"
+    ],
+    "encoder_top_ids": [
+      "payment_010",
+      "order_009",
+      "delivery_009",
+      "order_002",
+      "order_001",
+      "order_008",
+      "shipping_007",
+      "order_005",
+      "payment_005",
+      "returns_002"
+    ],
+    "reranker_top_ids": [
+      "order_009",
+      "payment_010",
+      "order_002",
+      "order_001",
+      "shipping_007",
+      "delivery_009",
+      "order_008",
+      "order_005",
+      "payment_005",
+      "returns_002"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0055",
+    "text": "快递联系号码录入错误，怎样申请更正？",
+    "relevant_faq_ids": [
+      "order_010"
+    ],
+    "encoder_top_ids": [
+      "order_010",
+      "returns_010",
+      "invoice_008",
+      "order_009",
+      "returns_002",
+      "invoice_003",
+      "returns_007",
+      "delivery_004",
+      "delivery_009",
+      "returns_005"
+    ],
+    "reranker_top_ids": [
+      "order_010",
+      "order_009",
+      "returns_010",
+      "invoice_003",
+      "returns_002",
+      "invoice_008",
+      "returns_007",
+      "delivery_009",
+      "delivery_004",
+      "returns_005"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0056",
+    "text": "货还在我手上，想结束已提交的退货申请。",
+    "relevant_faq_ids": [
+      "returns_006"
+    ],
+    "encoder_top_ids": [
+      "refund_001",
+      "returns_001",
+      "refund_010",
+      "returns_004",
+      "returns_007",
+      "refund_002",
+      "refund_003",
+      "refund_004",
+      "refund_007",
+      "returns_003"
+    ],
+    "reranker_top_ids": [
+      "returns_007",
+      "returns_001",
+      "refund_001",
+      "returns_004",
+      "returns_003",
+      "refund_010",
+      "refund_003",
+      "refund_002",
+      "refund_004",
+      "refund_007"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": false
+  },
+  {
+    "query_id": "val_0057",
+    "text": "退货审核失败后该查看什么信息？",
+    "relevant_faq_ids": [
+      "returns_007"
+    ],
+    "encoder_top_ids": [
+      "refund_004",
+      "refund_006",
+      "refund_001",
+      "returns_001",
+      "refund_003",
+      "returns_004",
+      "refund_010",
+      "refund_002",
+      "invoice_009",
+      "returns_007"
+    ],
+    "reranker_top_ids": [
+      "returns_007",
+      "refund_006",
+      "refund_004",
+      "refund_001",
+      "refund_003",
+      "returns_001",
+      "returns_004",
+      "invoice_009",
+      "refund_002",
+      "refund_010"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0058",
+    "text": "换货后新快递的单号应该在哪个页面找？",
+    "relevant_faq_ids": [
+      "returns_008"
+    ],
+    "encoder_top_ids": [
+      "returns_008",
+      "returns_005",
+      "delivery_002",
+      "returns_002",
+      "delivery_003",
+      "order_008",
+      "order_002",
+      "delivery_009",
+      "warranty_009",
+      "returns_010"
+    ],
+    "reranker_top_ids": [
+      "returns_005",
+      "returns_008",
+      "delivery_002",
+      "warranty_009",
+      "delivery_003",
+      "returns_002",
+      "order_008",
+      "order_002",
+      "delivery_009",
+      "returns_010"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": false
+  },
+  {
+    "query_id": "val_0059",
+    "text": "提交退货以后，回寄的运输费用怎么确定？",
+    "relevant_faq_ids": [
+      "returns_009"
+    ],
+    "encoder_top_ids": [
+      "returns_009",
+      "returns_004",
+      "returns_005",
+      "refund_001",
+      "invoice_009",
+      "returns_010",
+      "delivery_010",
+      "refund_010",
+      "returns_003",
+      "returns_001"
+    ],
+    "reranker_top_ids": [
+      "returns_009",
+      "returns_005",
+      "returns_004",
+      "delivery_010",
+      "returns_010",
+      "refund_001",
+      "invoice_009",
+      "returns_003",
+      "refund_010",
+      "returns_001"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0060",
+    "text": "售后页面的回寄物流编号输入有误，能改吗？",
+    "relevant_faq_ids": [
+      "returns_010"
+    ],
+    "encoder_top_ids": [
+      "returns_010",
+      "order_005",
+      "order_002",
+      "warranty_009",
+      "order_001",
+      "shipping_007",
+      "order_010",
+      "returns_008",
+      "returns_005",
+      "invoice_008"
+    ],
+    "reranker_top_ids": [
+      "returns_010",
+      "order_005",
+      "order_001",
+      "order_010",
+      "order_002",
+      "shipping_007",
+      "warranty_009",
+      "invoice_008",
+      "returns_005",
+      "returns_008"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0061",
+    "text": "想查看各个商品对应退回金额的列表。",
+    "relevant_faq_ids": [
+      "refund_006"
+    ],
+    "encoder_top_ids": [
+      "refund_006",
+      "refund_004",
+      "refund_010",
+      "refund_003",
+      "refund_005",
+      "returns_001",
+      "refund_001",
+      "returns_004",
+      "returns_008",
+      "refund_007"
+    ],
+    "reranker_top_ids": [
+      "refund_006",
+      "refund_004",
+      "refund_005",
+      "refund_003",
+      "refund_010",
+      "returns_008",
+      "returns_001",
+      "refund_001",
+      "returns_004",
+      "refund_007"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0062",
+    "text": "我想提供另一个收款人接收退款，可以吗？",
+    "relevant_faq_ids": [
+      "refund_007"
+    ],
+    "encoder_top_ids": [
+      "refund_007",
+      "refund_003",
+      "refund_006",
+      "refund_010",
+      "refund_001",
+      "refund_008",
+      "payment_009",
+      "refund_002",
+      "refund_004",
+      "refund_005"
+    ],
+    "reranker_top_ids": [
+      "refund_007",
+      "payment_009",
+      "refund_008",
+      "refund_003",
+      "refund_010",
+      "refund_006",
+      "refund_001",
+      "refund_002",
+      "refund_004",
+      "refund_005"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0063",
+    "text": "退钱时发现原账户被冻结，应该找谁确认？",
+    "relevant_faq_ids": [
+      "refund_008"
+    ],
+    "encoder_top_ids": [
+      "refund_003",
+      "refund_006",
+      "refund_008",
+      "refund_004",
+      "refund_007",
+      "refund_002",
+      "refund_001",
+      "refund_005",
+      "refund_009",
+      "delivery_010"
+    ],
+    "reranker_top_ids": [
+      "refund_003",
+      "refund_008",
+      "refund_007",
+      "refund_006",
+      "refund_004",
+      "refund_002",
+      "refund_001",
+      "refund_009",
+      "refund_005",
+      "delivery_010"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": false
+  },
+  {
+    "query_id": "val_0064",
+    "text": "取消并退款后，之前使用的优惠资格是否返还？",
+    "relevant_faq_ids": [
+      "refund_009"
+    ],
+    "encoder_top_ids": [
+      "refund_009",
+      "refund_001",
+      "refund_003",
+      "refund_006",
+      "refund_007",
+      "refund_010",
+      "refund_002",
+      "refund_004",
+      "refund_008",
+      "invoice_006"
+    ],
+    "reranker_top_ids": [
+      "refund_009",
+      "refund_001",
+      "refund_003",
+      "refund_006",
+      "refund_007",
+      "refund_010",
+      "refund_004",
+      "refund_002",
+      "refund_008",
+      "invoice_006"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0065",
+    "text": "同一订单仅取消一个配件，其他商品怎么安排？",
+    "relevant_faq_ids": [
+      "refund_010"
+    ],
+    "encoder_top_ids": [
+      "order_004",
+      "order_003",
+      "delivery_008",
+      "shipping_004",
+      "delivery_009",
+      "order_007",
+      "returns_006",
+      "payment_008",
+      "shipping_010",
+      "order_005"
+    ],
+    "reranker_top_ids": [
+      "delivery_008",
+      "shipping_004",
+      "order_004",
+      "order_003",
+      "shipping_010",
+      "payment_008",
+      "delivery_009",
+      "returns_006",
+      "order_007",
+      "order_005"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": false
+  },
+  {
+    "query_id": "val_0066",
+    "text": "打折购买后能不能开商品标价金额的票？",
+    "relevant_faq_ids": [
+      "invoice_006"
+    ],
+    "encoder_top_ids": [
+      "invoice_006",
+      "invoice_007",
+      "invoice_004",
+      "shipping_008",
+      "invoice_005",
+      "order_005",
+      "invoice_009",
+      "invoice_001",
+      "invoice_003",
+      "payment_004"
+    ],
+    "reranker_top_ids": [
+      "invoice_006",
+      "invoice_007",
+      "invoice_004",
+      "shipping_008",
+      "order_005",
+      "invoice_005",
+      "payment_004",
+      "invoice_009",
+      "invoice_001",
+      "invoice_003"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0067",
+    "text": "同一笔购买再要一份相同的发票，应重新开还是下载？",
+    "relevant_faq_ids": [
+      "invoice_007"
+    ],
+    "encoder_top_ids": [
+      "invoice_007",
+      "invoice_004",
+      "invoice_006",
+      "invoice_009",
+      "invoice_010",
+      "invoice_003",
+      "invoice_001",
+      "shipping_004",
+      "invoice_005",
+      "invoice_002"
+    ],
+    "reranker_top_ids": [
+      "invoice_007",
+      "invoice_004",
+      "invoice_006",
+      "invoice_009",
+      "invoice_003",
+      "invoice_010",
+      "invoice_001",
+      "shipping_004",
+      "invoice_005",
+      "invoice_002"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0068",
+    "text": "接收发票的邮件地址输错了，怎么拿到文件？",
+    "relevant_faq_ids": [
+      "invoice_008"
+    ],
+    "encoder_top_ids": [
+      "invoice_008",
+      "invoice_003",
+      "order_010",
+      "order_009",
+      "invoice_004",
+      "returns_010",
+      "order_002",
+      "order_001",
+      "delivery_005",
+      "invoice_001"
+    ],
+    "reranker_top_ids": [
+      "invoice_008",
+      "invoice_003",
+      "invoice_004",
+      "order_009",
+      "order_010",
+      "order_002",
+      "returns_010",
+      "order_001",
+      "delivery_005",
+      "invoice_001"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0069",
+    "text": "这笔交易退款完成但以前出过发票，需要联系谁？",
+    "relevant_faq_ids": [
+      "invoice_009"
+    ],
+    "encoder_top_ids": [
+      "invoice_009",
+      "refund_003",
+      "refund_001",
+      "refund_002",
+      "refund_007",
+      "refund_010",
+      "refund_006",
+      "invoice_006",
+      "returns_009",
+      "refund_008"
+    ],
+    "reranker_top_ids": [
+      "invoice_009",
+      "refund_003",
+      "refund_008",
+      "refund_002",
+      "refund_007",
+      "refund_001",
+      "refund_006",
+      "refund_010",
+      "invoice_006",
+      "returns_009"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0070",
+    "text": "给个人开票应准备哪些接收及抬头信息？",
+    "relevant_faq_ids": [
+      "invoice_010"
+    ],
+    "encoder_top_ids": [
+      "invoice_002",
+      "invoice_010",
+      "invoice_005",
+      "invoice_001",
+      "invoice_003",
+      "invoice_004",
+      "invoice_006",
+      "returns_003",
+      "invoice_007",
+      "invoice_009"
+    ],
+    "reranker_top_ids": [
+      "invoice_002",
+      "invoice_010",
+      "invoice_001",
+      "invoice_005",
+      "invoice_003",
+      "invoice_004",
+      "invoice_006",
+      "returns_003",
+      "invoice_007",
+      "invoice_009"
+    ],
+    "encoder_correct": false,
+    "reranker_correct": false
+  },
+  {
+    "query_id": "val_0071",
+    "text": "还没进入支付界面就加载失败，应先排查什么？",
+    "relevant_faq_ids": [
+      "payment_006"
+    ],
+    "encoder_top_ids": [
+      "payment_006",
+      "payment_002",
+      "payment_003",
+      "payment_007",
+      "payment_001",
+      "order_006",
+      "order_007",
+      "order_003",
+      "refund_008",
+      "payment_004"
+    ],
+    "reranker_top_ids": [
+      "payment_006",
+      "payment_002",
+      "payment_003",
+      "payment_001",
+      "order_006",
+      "payment_007",
+      "refund_008",
+      "order_007",
+      "order_003",
+      "payment_004"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0072",
+    "text": "支付渠道提示金额超限，该在哪里处理？",
+    "relevant_faq_ids": [
+      "payment_007"
+    ],
+    "encoder_top_ids": [
+      "payment_007",
+      "payment_001",
+      "order_006",
+      "payment_006",
+      "payment_003",
+      "order_007",
+      "payment_002",
+      "payment_010",
+      "refund_005",
+      "order_003"
+    ],
+    "reranker_top_ids": [
+      "payment_007",
+      "order_006",
+      "payment_002",
+      "payment_001",
+      "payment_010",
+      "payment_006",
+      "order_007",
+      "payment_003",
+      "refund_005",
+      "order_003"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0073",
+    "text": "想把一张订单金额拆成两笔支付可不可以？",
+    "relevant_faq_ids": [
+      "payment_008"
+    ],
+    "encoder_top_ids": [
+      "payment_008",
+      "refund_005",
+      "order_003",
+      "payment_001",
+      "payment_005",
+      "payment_007",
+      "payment_006",
+      "payment_009",
+      "payment_010",
+      "invoice_007"
+    ],
+    "reranker_top_ids": [
+      "payment_008",
+      "payment_005",
+      "refund_005",
+      "payment_001",
+      "order_003",
+      "payment_007",
+      "payment_009",
+      "payment_006",
+      "invoice_007",
+      "payment_010"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0074",
+    "text": "结算能否生成专门的代付链接给别人？",
+    "relevant_faq_ids": [
+      "payment_009"
+    ],
+    "encoder_top_ids": [
+      "payment_009",
+      "payment_008",
+      "payment_001",
+      "shipping_004",
+      "shipping_010",
+      "shipping_006",
+      "shipping_005",
+      "shipping_001",
+      "payment_007",
+      "delivery_009"
+    ],
+    "reranker_top_ids": [
+      "payment_009",
+      "payment_008",
+      "payment_001",
+      "shipping_004",
+      "shipping_010",
+      "shipping_006",
+      "shipping_005",
+      "shipping_001",
+      "payment_007",
+      "delivery_009"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0075",
+    "text": "支付记录显示的商户和店铺名称不一样，应核对哪些信息？",
+    "relevant_faq_ids": [
+      "payment_010"
+    ],
+    "encoder_top_ids": [
+      "payment_010",
+      "payment_001",
+      "payment_003",
+      "payment_006",
+      "delivery_009",
+      "payment_007",
+      "order_008",
+      "payment_002",
+      "refund_005",
+      "order_006"
+    ],
+    "reranker_top_ids": [
+      "payment_010",
+      "payment_001",
+      "payment_003",
+      "payment_006",
+      "delivery_009",
+      "payment_007",
+      "refund_005",
+      "order_008",
+      "payment_002",
+      "order_006"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0076",
+    "text": "带存储功能的设备寄修前要如何处理数据？",
+    "relevant_faq_ids": [
+      "warranty_006"
+    ],
+    "encoder_top_ids": [
+      "warranty_006",
+      "warranty_009",
+      "warranty_010",
+      "warranty_003",
+      "warranty_002",
+      "delivery_008",
+      "warranty_001",
+      "returns_003",
+      "warranty_005",
+      "delivery_010"
+    ],
+    "reranker_top_ids": [
+      "warranty_006",
+      "warranty_010",
+      "warranty_009",
+      "warranty_003",
+      "warranty_002",
+      "delivery_008",
+      "warranty_001",
+      "returns_003",
+      "warranty_005",
+      "delivery_010"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0077",
+    "text": "检测出需要付钱维修时，是否先征求我的确认？",
+    "relevant_faq_ids": [
+      "warranty_007"
+    ],
+    "encoder_top_ids": [
+      "warranty_007",
+      "warranty_008",
+      "warranty_005",
+      "warranty_002",
+      "warranty_003",
+      "warranty_010",
+      "warranty_004",
+      "shipping_008",
+      "warranty_006",
+      "warranty_001"
+    ],
+    "reranker_top_ids": [
+      "warranty_007",
+      "warranty_004",
+      "warranty_008",
+      "warranty_005",
+      "warranty_002",
+      "warranty_003",
+      "warranty_010",
+      "shipping_008",
+      "warranty_006",
+      "warranty_001"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0078",
+    "text": "免费保障期限结束以后还有送修渠道吗？",
+    "relevant_faq_ids": [
+      "warranty_008"
+    ],
+    "encoder_top_ids": [
+      "warranty_008",
+      "warranty_004",
+      "warranty_002",
+      "warranty_010",
+      "warranty_001",
+      "warranty_007",
+      "warranty_003",
+      "warranty_005",
+      "warranty_006",
+      "warranty_009"
+    ],
+    "reranker_top_ids": [
+      "warranty_008",
+      "warranty_004",
+      "warranty_010",
+      "warranty_002",
+      "warranty_001",
+      "warranty_007",
+      "warranty_005",
+      "warranty_003",
+      "warranty_006",
+      "warranty_009"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0079",
+    "text": "送修商品修复后寄给我的物流记录从哪里看？",
+    "relevant_faq_ids": [
+      "warranty_009"
+    ],
+    "encoder_top_ids": [
+      "warranty_009",
+      "delivery_002",
+      "warranty_005",
+      "returns_008",
+      "warranty_010",
+      "warranty_001",
+      "delivery_003",
+      "warranty_002",
+      "warranty_006",
+      "order_002"
+    ],
+    "reranker_top_ids": [
+      "warranty_009",
+      "delivery_002",
+      "warranty_005",
+      "returns_008",
+      "warranty_010",
+      "warranty_001",
+      "warranty_006",
+      "delivery_003",
+      "warranty_002",
+      "order_002"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  },
+  {
+    "query_id": "val_0080",
+    "text": "申请维修后需要随主机寄哪些附件？",
+    "relevant_faq_ids": [
+      "warranty_010"
+    ],
+    "encoder_top_ids": [
+      "warranty_010",
+      "warranty_003",
+      "warranty_002",
+      "warranty_006",
+      "warranty_009",
+      "warranty_008",
+      "warranty_005",
+      "warranty_007",
+      "returns_003",
+      "warranty_001"
+    ],
+    "reranker_top_ids": [
+      "warranty_010",
+      "warranty_003",
+      "returns_003",
+      "warranty_002",
+      "warranty_006",
+      "warranty_009",
+      "warranty_008",
+      "warranty_005",
+      "warranty_007",
+      "warranty_001"
+    ],
+    "encoder_correct": true,
+    "reranker_correct": true
+  }
+]

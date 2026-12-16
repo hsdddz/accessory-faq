@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from faq.customer import Customer
 from faq.evaluate import inspect_result, diagnose, summarize_dialogues
-from faq.retrieval import VerifiedRetriever
+from faq.retrieval import VerifiedRetriever, load_protocol
 
 
 def sha(path):
@@ -29,6 +29,9 @@ class CachedBase:
 
     def status(self):
         return self.base.status()
+
+    def rank(self, text):
+        return self.base.rank(text)
 
     def ask(self, text):
         if text not in self.cache:
@@ -52,7 +55,7 @@ def main():
         raise ValueError("Released development data changed")
     # Historical source hashes document provenance; the released samples are
     # complete evaluation inputs, independent of archived review snapshots.
-    binding = json.loads((ROOT / args.retrieval_protocol).read_text())
+    binding = load_protocol(ROOT / args.retrieval_protocol)
     model = ROOT / binding["model_path"]
     out = ROOT / args.output_dir
     if (out / "summary.json").exists():
@@ -62,6 +65,9 @@ def main():
         "purpose": "development diagnosis, not independent test or model selection",
         "retrieval_protocol": args.retrieval_protocol,
         "retrieval_protocol_sha256": sha(ROOT / args.retrieval_protocol),
+        "base_protocol_sha256": (
+            sha(ROOT / binding["base_protocol"]) if "base_protocol" in binding else None
+        ),
         "data_sha256": sha(data),
         "source_sha256": manifest["source_sha256"],
         "model_sha256": sha(model / "model.safetensors"),
@@ -71,6 +77,7 @@ def main():
             sha(ROOT / "faq/multi.py") if (ROOT / "faq/multi.py").exists() else None
         ),
         "retriever_implementation_sha256": sha(ROOT / "faq/retrieval.py"),
+        "neural_implementation_sha256": sha(ROOT / "faq/neural.py"),
         "evaluation_sha256": sha(ROOT / "faq/evaluate.py"),
         "rules_sha256": sha(ROOT / "faq/customer_rules.py"),
         "script_sha256": sha(Path(__file__)),
@@ -105,7 +112,7 @@ def main():
         raw = None
         if not row["input"]["context"] and row["labels"]["action"] == "answer":
             raw = (
-                base.ask(row["input"]["text"])["top_ids"][0]
+                base.rank(row["input"]["text"])["ranked_ids"][0]
                 in row["labels"]["business_targets"]
             )
         results.append(

@@ -9,6 +9,7 @@
 ## 功能与方法
 
 - **语义检索**：对用户问题和标准问题编码，通过相似度检索 FAQ；结合分数阈值与分差决定回答、澄清或拒答。
+- **可选重排序**：使用 BGE 重排序器复核前 10 条候选，默认关闭；保留原方案已直接给出的答案。
 - **条件澄清**：根据现货或预售、付款状态等条件追问，匹配适用的业务规则。
 - **对话管理**：支持多个问题、条件补充与纠正，以及历史选项的重复选择。
 - **网页交互**：支持自由输入、八类业务的问题导引、帮助、礼貌语与投诉回应。
@@ -38,6 +39,19 @@ Linux CPU 环境可在安装依赖前执行：
 python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
 ```
 
+## 可选重排序
+
+默认启动仅使用仓库中的编码器。重排序模型约 1.1 GB，首次使用时单独下载并校验文件指纹，无需 GPU：
+
+```bash
+python -m faq.neural --download-reranker
+python -m faq.customer --rerank --port 8767
+```
+
+上述命令默认从 ModelScope 下载固定版本；可追加 `--source huggingface` 使用官方 Hugging Face 源。下载文件保存在 `models/reranker/`，不纳入 Git。可选网页地址为 <http://127.0.0.1:8767/>，默认方案仍可通过 8766 端口独立运行。
+
+重排序配置位于 `configs/rerank.json`。它提升了开发验证集的排序与答案匹配，但仍有一条已知的操作请求边界问题，详见下方结果及实验说明。
+
 ## 项目结构
 
 ```text
@@ -55,6 +69,7 @@ models/
   base/              原始 BGE 模型
   baseline/          普通负样本 seed42 微调模型
   adapted/           当前客服模型
+  reranker/          可选重排序模型，按需下载，不随 Git 分发
 results/             预测结果、训练日志与评价指标
 docs/                数据、实验与来源说明
 ```
@@ -74,6 +89,15 @@ docs/                数据、实验与来源说明
 
 当前系统在主开发集的单答案目标匹配为 198/205（96.59%），补充集为 23/24（95.83%）。该指标包含业务规则与条件澄清，不等同于模型检索 Top-1；条件识别改进前后的比较见 [实验说明](docs/experiments.md)。
 
+|开发评价指标|默认方案|可选重排序|
+|---|---:|---:|
+|新验证集检索 Top-1|33/35|34/35|
+|旧验证集检索 Top-1|66/80|71/80|
+|主开发集单答案目标匹配|198/205|202/205|
+|补充集单答案目标匹配|23/24|24/24|
+
+可选方案未丢失原本正确的最终目标答案，但对“把我的这笔订单标成加急”给出了政策说明，未明确说明不能执行订单操作。它仍作为可选优化保留，默认方案不变；不能将此方案描述为所有方面均无退步。
+
 数据为 AI 辅助编写、经人工审查确认的合成数据。后续开发集参与系统迭代，其结果用于开发评估；导引点击直接查询知识库，不计入语义检索准确率。
 
 ## 测试与评估
@@ -84,6 +108,10 @@ python -m unittest discover -s tests -q
 # 当前系统开发集评估
 python scripts/evaluate.py --data-dir data/evaluation/main --output-dir runs/evaluation_main
 python scripts/evaluate.py --data-dir data/evaluation/supplement --output-dir runs/evaluation_supplement
+# 可选重排序的检索对照与完整系统评估（需先下载模型）
+python scripts/benchmark.py retrieval --output-dir runs/retrieval_comparison
+python scripts/evaluate.py --retrieval-protocol configs/rerank.json --data-dir data/evaluation/main --output-dir runs/reranked_main
+python scripts/evaluate.py --retrieval-protocol configs/rerank.json --data-dir data/evaluation/supplement --output-dir runs/reranked_supplement
 # HTTP 集成测试（需先启动服务）
 python -m tests.test_http --url http://127.0.0.1:8766
 # 前端脚本测试（Node.js 18+）
