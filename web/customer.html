@@ -26,7 +26,7 @@ function renderGuide(body,groups){
  groups.forEach(group=>{const detail=node('details');const summary=node('summary',group.category+' · '+group.questions.length+' 个问题');detail.append(summary);const list=node('div','','guide-list');const buttons=[];
  group.questions.forEach(q=>{const b=node('button',q.question);b.type='button';b.onclick=()=>send(q.question,null,null,q.faq_id);list.append(b);buttons.push({button:b,text:q.question+' '+q.conditions})});detail.append(list);box.append(detail);entries.push({detail,buttons,category:group.category})});
  const empty=node('p','没有找到匹配的问题，可以直接在下方提问。','guide-empty');empty.hidden=true;box.append(empty);
- search.oninput=()=>{const term=search.value.trim().toLowerCase();let total=0;entries.forEach(entry=>{let count=0;entry.buttons.forEach(item=>{item.button.hidden=!!term&&!(item.text+' '+entry.category).toLowerCase().includes(term);if(!item.button.hidden)count++});entry.detail.hidden=count===0;entry.detail.open=!!term&&count>0;total+=count});empty.hidden=total===0};
+ search.oninput=()=>{const term=search.value.trim().toLowerCase();let total=0;entries.forEach(entry=>{let count=0;entry.buttons.forEach(item=>{item.button.hidden=!!term&&!(item.text+' '+entry.category).toLowerCase().includes(term);if(!item.button.hidden)count++});entry.detail.hidden=count===0;entry.detail.open=!!term&&count>0;total+=count});empty.hidden=total!==0};
  body.append(box);update();
 }
 function welcome(){const m=message('assistant','');welcomeBody=m.body;m.body.append(node('h2','你好，有什么可以帮你？','welcome-title'),node('p','可以直接输入问题，也可以从下方导引选择。随时输入“帮助”或点击“全部问题”，就能再次打开导引。'));if(guideGroups.length)renderGuide(m.body,guideGroups);scrollEnd()}

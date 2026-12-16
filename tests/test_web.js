@@ -97,13 +97,21 @@ test('guide filtering, help and reusable guide/clarification choices', async () 
   assert(buttons.every(button => !button.disabled));
 
   const search = walk(guide).find(node => node.tag === 'input');
+  const empty = walk(guide).find(node => node.className === 'guide-empty');
+  assert.equal(empty.hidden, true);
   search.value = '发票';
   search.oninput();
   assert(buttons.some(button => button.hidden));
   assert(buttons.some(button => !button.hidden));
+  assert.equal(empty.hidden, true);
+  search.value = '没有任何匹配的特殊搜索词';
+  search.oninput();
+  assert(buttons.every(button => button.hidden));
+  assert.equal(empty.hidden, false);
   search.value = '';
   search.oninput();
   assert(buttons.every(button => !button.hidden));
+  assert.equal(empty.hidden, true);
 
   await buttons[0].onclick();
   await buttons[0].onclick();
