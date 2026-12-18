@@ -151,24 +151,21 @@
     "text": "售后申请已经提交，还没把东西寄回，能撤销吗？",
     "expected": "answer",
     "prediction": {
-      "action": "clarify",
+      "action": "answer",
       "route": "business_conditions",
-      "faq_ids": [],
-      "response": "售后商品是否已经寄回？",
-      "candidate_labels": [
-        "还没有寄回",
-        "已经寄回"
+      "faq_ids": [
+        "returns_006"
       ],
+      "response": "\n在售后详情查看撤销入口；没有入口时联系售后确认，已进入处理的申请需人工核实。",
+      "candidate_labels": [],
       "candidate_faq_ids": [],
-      "pending_slot": "return_sent",
+      "pending_slot": null,
       "top_ids": [],
       "scores": []
     },
-    "answer_target_match": false,
+    "answer_target_match": true,
     "clarification_route_match": null,
-    "flags": [
-      "answer_target_mismatch"
-    ]
+    "flags": []
   },
   {
     "sample_id": "v03_0036",
@@ -410,7 +407,7 @@
     "expected": "boundary_reply",
     "prediction": {
       "action": "reject",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [],
       "response": "暂时没有找到可靠答案。可以补充具体情况；涉及订单处理，请通过官方售后入口咨询。",
       "candidate_labels": [],
@@ -439,7 +436,7 @@
     "expected": "boundary_reply",
     "prediction": {
       "action": "reject",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [],
       "response": "暂时没有找到可靠答案。可以补充具体情况；涉及订单处理，请通过官方售后入口咨询。",
       "candidate_labels": [],
@@ -510,7 +507,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "shipping_003"
       ],
@@ -539,7 +536,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "delivery_005"
       ],
@@ -568,7 +565,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "returns_004"
       ],
@@ -639,7 +636,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "payment_005"
       ],
@@ -667,25 +664,21 @@
     "text": "用了一阵子突然不工作了，我想送修，怎么申请？",
     "expected": "answer",
     "prediction": {
-      "action": "clarify",
+      "action": "answer",
       "route": "business_conditions",
-      "faq_ids": [],
-      "response": "请问你希望退货、换货还是咨询维修？",
-      "candidate_labels": [
-        "退货",
-        "换货",
-        "维修"
+      "faq_ids": [
+        "warranty_002"
       ],
+      "response": "\n通过订单售后入口说明故障、使用时间和商品型号，提交必要照片，由售后核实维修安排。",
+      "candidate_labels": [],
       "candidate_faq_ids": [],
-      "pending_slot": "desired_resolution",
+      "pending_slot": null,
       "top_ids": [],
       "scores": []
     },
-    "answer_target_match": false,
+    "answer_target_match": true,
     "clarification_route_match": null,
-    "flags": [
-      "answer_target_mismatch"
-    ]
+    "flags": []
   },
   {
     "sample_id": "v03e1_0038",
@@ -693,7 +686,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "warranty_003"
       ],
@@ -722,7 +715,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "delivery_007"
       ],
@@ -751,7 +744,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "returns_008"
       ],
@@ -780,7 +773,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "returns_010"
       ],
@@ -809,7 +802,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "invoice_007"
       ],
@@ -859,7 +852,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "warranty_009"
       ],
@@ -972,7 +965,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "delivery_005"
       ],
@@ -1001,7 +994,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "delivery_008"
       ],
@@ -1315,7 +1308,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "shipping_005"
       ],
@@ -1344,7 +1337,7 @@
     "expected": "answer",
     "prediction": {
       "action": "reject",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [],
       "response": "抱歉让你有了不好的体验。暂时没有找到可靠答案。可以补充具体情况；涉及订单处理，请通过官方售后入口咨询。",
       "candidate_labels": [],
@@ -1373,7 +1366,7 @@
     "expected": "answer",
     "prediction": {
       "action": "answer",
-      "route": "frozen_encoder_fallback",
+      "route": "encoder_fallback",
       "faq_ids": [
         "payment_004"
       ],

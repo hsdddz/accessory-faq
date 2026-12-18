@@ -29,8 +29,7 @@ class DatasetTests(unittest.TestCase):
         self.assertTrue(all((r["human_reviewed"] is True for r in rows)))
 
     def test_training_variants_align(self):
-        if not (ROOT / "data/baseline/training_manifest.json").exists():
-            self.skipTest("Mining not yet run")
+        self.assertTrue((ROOT / "data/baseline/training_manifest.json").is_file())
         from faq.dataset import read_jsonl
 
         a = read_jsonl(ROOT / "data/baseline/training_random.jsonl")
@@ -96,7 +95,9 @@ class TrainingInputTests(unittest.TestCase):
                 check_disjoint(train, [val])
 
     def test_prepared_inputs_and_false_negative_exclusion(self):
-        cfg = json.loads((ROOT / "configs/adapt_single.json").read_text())
+        cfg = json.loads(
+            (ROOT / "configs/adapt_single.json").read_text(encoding="utf-8")
+        )
         _, kb, pairs, val, retention = load_inputs(
             ROOT / "data/adaptation", ROOT / "models/baseline", cfg
         )
@@ -117,12 +118,14 @@ class TrainingInputTests(unittest.TestCase):
             (model / "model.safetensors").write_bytes(
                 b"weight stub for integrity checks only"
             )
-            cfg = json.loads((ROOT / "configs/adapt_single.json").read_text())
+            cfg = json.loads(
+                (ROOT / "configs/adapt_single.json").read_text(encoding="utf-8")
+            )
             shutil.copytree(ROOT / "data/adaptation", data)
             with self.assertRaisesRegex(ValueError, "Initial weights"):
                 load_inputs(data, model, cfg)
             cfg["expected_initial_weights_sha256"] = sha(model / "model.safetensors")
-            with (data / "pairs.jsonl").open("a") as f:
+            with (data / "pairs.jsonl").open("a", encoding="utf-8") as f:
                 f.write("\n")
             with self.assertRaisesRegex(ValueError, "Prepared data changed"):
                 load_inputs(data, model, cfg)

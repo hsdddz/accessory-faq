@@ -1,2 +1,1 @@
-"""FAQ retrieval experiment foundation; Python standard library only."""
-
+"""FAQ retrieval, conversation management and evaluation."""

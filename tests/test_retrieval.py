@@ -53,7 +53,8 @@ class ModelBindingTests(unittest.TestCase):
                         "knowledge_base": "data/example.json",
                         "sha256": {},
                     }
-                )
+                ),
+                encoding="utf-8",
             )
             with self.assertRaisesRegex(ValueError, "bind all"):
                 VerifiedRetriever(p)
@@ -62,10 +63,12 @@ class ModelBindingTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / "protocol.json"
             protocol = json.loads(
-                (ROOT / "configs/single_adapt_protocol.json").read_text()
+                (ROOT / "configs/single_adapt_protocol.json").read_text(
+                    encoding="utf-8"
+                )
             )
             protocol["sha256"][protocol["model_path"] + "/model.safetensors"] = "0" * 64
-            p.write_text(json.dumps(protocol))
+            p.write_text(json.dumps(protocol), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "fingerprint mismatch"):
                 VerifiedRetriever(p)
 
@@ -125,11 +128,11 @@ class RerankingPolicyTests(unittest.TestCase):
         engine.encoder_rank.assert_not_called()
 
     def test_missing_optional_model_binding_is_rejected(self):
-        cfg = json.loads((ROOT / "configs/rerank.json").read_text())
+        cfg = json.loads((ROOT / "configs/rerank.json").read_text(encoding="utf-8"))
         cfg["sha256"].pop("models/reranker/model.safetensors")
         with tempfile.TemporaryDirectory() as directory:
             p = Path(directory) / "protocol.json"
-            p.write_text(json.dumps(cfg))
+            p.write_text(json.dumps(cfg), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "bind all"):
                 VerifiedRetriever(p)
 
@@ -140,7 +143,7 @@ class OptionalModelDownloadTests(unittest.TestCase):
         (root / "configs").mkdir()
         (root / "models/reranker").mkdir(parents=True)
         (root / "third_party").mkdir()
-        (root / "third_party/BGE_LICENSE").write_text("MIT")
+        (root / "third_party/BGE_LICENSE").write_text("MIT", encoding="utf-8")
         cfg = {
             "model_source": {
                 "repo_id": "BAAI/bge-reranker-base",
@@ -153,7 +156,7 @@ class OptionalModelDownloadTests(unittest.TestCase):
                 ).hexdigest()
             },
         }
-        (root / "configs/rerank.json").write_text(json.dumps(cfg))
+        (root / "configs/rerank.json").write_text(json.dumps(cfg), encoding="utf-8")
         return root, root / "models/reranker/model.safetensors"
 
     def test_resumed_download_must_match_full_checksum(self):
@@ -166,9 +169,11 @@ class OptionalModelDownloadTests(unittest.TestCase):
             response = io.BytesIO(b"def")
             response.status = 206
             response.headers = {"Content-Range": "bytes 3-5/6"}
-            with patch.object(neural, "ROOT", root), patch(
-                "urllib.request.urlopen", return_value=response
-            ) as request, patch("builtins.print"):
+            with (
+                patch.object(neural, "ROOT", root),
+                patch("urllib.request.urlopen", return_value=response) as request,
+                patch("builtins.print"),
+            ):
                 neural.download_reranker()
             self.assertEqual(request.call_args.args[0].get_header("Range"), "bytes=3-")
             self.assertEqual(target.read_bytes(), b"abcdef")
@@ -183,9 +188,11 @@ class OptionalModelDownloadTests(unittest.TestCase):
             response = io.BytesIO(b"corrupt")
             response.status = 200
             response.headers = {}
-            with patch.object(neural, "ROOT", root), patch(
-                "urllib.request.urlopen", return_value=response
-            ), patch("builtins.print"):
+            with (
+                patch.object(neural, "ROOT", root),
+                patch("urllib.request.urlopen", return_value=response),
+                patch("builtins.print"),
+            ):
                 with self.assertRaisesRegex(ValueError, "checksum mismatch"):
                     neural.download_reranker()
             self.assertEqual(target.read_bytes(), b"previous")

@@ -4,8 +4,7 @@ from .core import ROOT
 
 os.environ.setdefault("HF_HOME", str(ROOT / ".cache/huggingface"))
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
-# Text retrieval uses PyTorch only. Avoid importing an unrelated TensorFlow
-# installation from the user's shared Conda environment (it segfaults here).
+# Limit Transformers to the PyTorch backend used for retrieval.
 os.environ["USE_TF"] = "0"
 os.environ["USE_FLAX"] = "0"
 import torch
@@ -111,7 +110,7 @@ def download_reranker(source="modelscope"):
     import urllib.parse
     import urllib.request
 
-    cfg = json.loads((ROOT / "configs/rerank.json").read_text())
+    cfg = json.loads((ROOT / "configs/rerank.json").read_text(encoding="utf-8"))
     origin = cfg["model_source"]
     revision = origin[source + "_revision"]
     for relative, expected in cfg["sha256"].items():

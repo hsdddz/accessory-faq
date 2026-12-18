@@ -7,7 +7,7 @@
 - 模型架构参考：Devlin 等，[BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805)。
 - 主要依赖：PyTorch、Hugging Face Transformers、NumPy、Safetensors；具体版本见 `requirements.txt`。
 
-模型采用 MIT 许可，许可原文保留于各模型目录及 `third_party/BGE_LICENSE`。
+原始编码器配置中的 `_name_or_path` 使用公开模型标识替代上游缓存路径，模型结构和权重不变。模型采用 MIT 许可，许可原文保留于各模型目录及 `third_party/BGE_LICENSE`。
 
 ## 项目实现与 AI 辅助范围
 

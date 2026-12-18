@@ -1,4 +1,4 @@
-"""Local diagnostic only: replay user turns through the unmodified runtime.
+"""Evaluate conversations by replaying user turns through the application.
 Gold assistant turns/slots/FAQ targets never enter the runtime. No parameter tuning.
 """
 
@@ -49,8 +49,8 @@ def main():
     args = parser.parse_args()
     runtime_path = ROOT / "faq/customer.py"
     data = ROOT / args.data_dir / "samples.jsonl"
-    rows = [json.loads(x) for x in data.read_text().splitlines()]
-    manifest = json.loads((data.parent / "manifest.json").read_text())
+    rows = [json.loads(x) for x in data.read_text(encoding="utf-8").splitlines()]
+    manifest = json.loads((data.parent / "manifest.json").read_text(encoding="utf-8"))
     if sha(data) != manifest["derived_sha256"] or len(rows) != manifest["sample_count"]:
         raise ValueError("Released development data changed")
     # Historical source hashes document provenance; the released samples are
@@ -72,7 +72,7 @@ def main():
         "source_sha256": manifest["source_sha256"],
         "model_sha256": sha(model / "model.safetensors"),
         "runtime_sha256": sha(runtime_path),
-        "runtime_path": str(runtime_path),
+        "runtime_path": runtime_path.relative_to(ROOT).as_posix(),
         "multi_sha256": (
             sha(ROOT / "faq/multi.py") if (ROOT / "faq/multi.py").exists() else None
         ),
@@ -88,7 +88,7 @@ def main():
         "training": False,
     }
     (out / "protocol.json").write_text(
-        json.dumps(protocol, ensure_ascii=False, indent=2) + "\n"
+        json.dumps(protocol, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     base = CachedBase(VerifiedRetriever(ROOT / args.retrieval_protocol))
     engine = Customer(base)
@@ -159,10 +159,11 @@ def main():
         },
     }
     (out / "predictions.jsonl").write_text(
-        "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in results)
+        "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in results),
+        encoding="utf-8",
     )
     (out / "summary.json").write_text(
-        json.dumps(summary, ensure_ascii=False, indent=2) + "\n"
+        json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     assert sha(data) == protocol["data_sha256"]
     assert sha(runtime_path) == protocol["runtime_sha256"]

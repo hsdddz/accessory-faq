@@ -15,14 +15,23 @@ def normalize(text):
 
 def tokens(text):
     text = normalize(text)
-    return [text[i:i+n] for n in (2, 3, 4) for i in range(len(text)-n+1)]
+    return [text[i : i + n] for n in (2, 3, 4) for i in range(len(text) - n + 1)]
 
 
 def validate(kb, queries):
     errors = []
     ids, questions = set(), set()
     for row in kb:
-        for field in ("faq_id", "category", "question", "answer", "conditions", "source", "version", "review_status"):
+        for field in (
+            "faq_id",
+            "category",
+            "question",
+            "answer",
+            "conditions",
+            "source",
+            "version",
+            "review_status",
+        ):
             if not isinstance(row.get(field), str) or not row[field].strip():
                 errors.append(f"FAQ {row.get('faq_id')}: invalid {field}")
         fid = row.get("faq_id")
@@ -46,7 +55,11 @@ def validate(kb, queries):
         split = row.get("split")
         if split not in {"draft", "train", "val", "test"}:
             errors.append(f"Query {qid}: invalid split")
-        if split != "draft" and row.get("review_status") not in {"reviewed", "ai_reviewed", "human_reviewed"}:
+        if split != "draft" and row.get("review_status") not in {
+            "reviewed",
+            "ai_reviewed",
+            "human_reviewed",
+        }:
             errors.append(f"Query {qid}: formal split requires review")
         group_splits.setdefault(row.get("source_group"), set()).add(split)
         normalized = normalize(row.get("text", ""))
@@ -70,7 +83,9 @@ def validate(kb, queries):
         if kind == "unanswerable" and (rel or candidates):
             errors.append(f"Query {qid}: unanswerable must have no targets")
         if kind == "ambiguous" and (rel or len(candidates) < 2):
-            errors.append(f"Query {qid}: ambiguous requires >=2 candidates and no unique answer")
+            errors.append(
+                f"Query {qid}: ambiguous requires >=2 candidates and no unique answer"
+            )
     for group, splits in group_splits.items():
         if len(splits - {"draft"}) > 1:
             errors.append(f"Source group crosses formal splits: {group}")
@@ -89,13 +104,17 @@ class TfidfRetriever:
         df = Counter()
         for row in kb:
             df.update(set(tokens(row["question"])))
-        self.idf = {t: math.log((1+len(kb))/(1+d))+1 for t, d in df.items()}
+        self.idf = {t: math.log((1 + len(kb)) / (1 + d)) + 1 for t, d in df.items()}
         self.vectors = [self.encode(row["question"]) for row in kb]
 
     def encode(self, text):
-        weights = {t: (1+math.log(c))*self.idf[t] for t, c in Counter(tokens(text)).items() if t in self.idf}
-        norm = math.sqrt(sum(w*w for w in weights.values()))
-        return {t: w/norm for t, w in weights.items()} if norm else {}
+        weights = {
+            t: (1 + math.log(c)) * self.idf[t]
+            for t, c in Counter(tokens(text)).items()
+            if t in self.idf
+        }
+        norm = math.sqrt(sum(w * w for w in weights.values()))
+        return {t: w / norm for t, w in weights.items()} if norm else {}
 
     def search(self, text, top_k=5):
         if top_k < 1:
@@ -103,9 +122,20 @@ class TfidfRetriever:
         query = self.encode(text)
         if not query:
             return []
-        scores = [(sum(w*doc.get(t, 0) for t, w in query.items()), row) for doc, row in zip(self.vectors, self.kb)]
+        scores = [
+            (sum(w * doc.get(t, 0) for t, w in query.items()), row)
+            for doc, row in zip(self.vectors, self.kb)
+        ]
         scores.sort(key=lambda item: (-item[0], item[1]["faq_id"]))
-        return [{"faq_id": row["faq_id"], "question": row["question"], "answer": row["answer"], "score": score} for score, row in scores[:top_k]]
+        return [
+            {
+                "faq_id": row["faq_id"],
+                "question": row["question"],
+                "answer": row["answer"],
+                "score": score,
+            }
+            for score, row in scores[:top_k]
+        ]
 
 
 def rank_metrics(ranked, relevant):
@@ -113,10 +143,12 @@ def rank_metrics(ranked, relevant):
     if not relevant:
         raise ValueError("Retrieval metrics require at least one relevant FAQ")
     first = next((i for i, fid in enumerate(ranked, 1) if fid in relevant), None)
-    result = {"top1": float(bool(ranked) and ranked[0] in relevant), "mrr": 1/first if first else 0.0}
+    result = {
+        "top1": float(bool(ranked) and ranked[0] in relevant),
+        "mrr": 1 / first if first else 0.0,
+    }
     for k in (3, 5):
         count = len(set(ranked[:k]) & relevant)
         result[f"hit@{k}"] = float(count > 0)
-        result[f"recall@{k}"] = count/len(relevant)
+        result[f"recall@{k}"] = count / len(relevant)
     return result
-

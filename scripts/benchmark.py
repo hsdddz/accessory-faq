@@ -25,20 +25,24 @@ def validation():
         rows = []
         for seed in [42, 43, 44]:
             folder = ROOT / f"runs/{variant}_seed{seed}"
-            config = json.loads((folder / "run_config.json").read_text())
+            config = json.loads(
+                (folder / "run_config.json").read_text(encoding="utf-8")
+            )
             check = {
                 k: config[k] for k in ["config", "data_freeze", "model_provenance"]
             }
             if reference is None:
                 reference = check
             assert check == reference, "Experiment inputs differ"
-            summary = json.loads((folder / "summary.json").read_text())
+            summary = json.loads((folder / "summary.json").read_text(encoding="utf-8"))
             assert (
                 summary["status"] == "complete"
                 and summary["optimizer_steps"] == summary["expected_steps"]
                 and not summary["test_evaluated"]
             )
-            pred = json.loads((folder / "best_val_predictions.json").read_text())
+            pred = json.loads(
+                (folder / "best_val_predictions.json").read_text(encoding="utf-8")
+            )
             rows.append(
                 {
                     "seed": seed,
@@ -63,7 +67,9 @@ def validation():
         result["random"]["mean"]["mrr"] > result["hard"]["mean"]["mrr"]
     ), "Reconsider fixed family choice on validation before freezing"
     predictions = json.loads(
-        (ROOT / "runs/random_seed42/best_val_predictions.json").read_text()
+        (ROOT / "runs/random_seed42/best_val_predictions.json").read_text(
+            encoding="utf-8"
+        )
     )
     policy, grid = calibrate(predictions)
     write(ROOT / "runs/policy_grid_val.json", grid)
@@ -94,7 +100,9 @@ def final_test():
     output = ROOT / "runs/final_test_report.json"
     if output.exists():
         raise ValueError("Test already evaluated; do not overwrite")
-    protocol = json.loads((ROOT / "configs/final_protocol.json").read_text())
+    protocol = json.loads(
+        (ROOT / "configs/final_protocol.json").read_text(encoding="utf-8")
+    )
     assert protocol["data_freeze"] == verify_freeze()
     model = ROOT / protocol["model_path"] / "model.safetensors"
     assert hashlib.sha256(model.read_bytes()).hexdigest() == protocol["model_sha256"]

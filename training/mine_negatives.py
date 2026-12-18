@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from faq.dataset import load_split, read_jsonl, verify_freeze
+from training.data_validation import EXCLUDED_PAIRS
 
 
 def main():
@@ -52,7 +53,7 @@ def main():
     # The general split-shipment answer and the mixed stock/preorder answer can
     # overlap: never use them as mutual negatives. Other same-category entries
     # were written as distinct condition/action intents in the synthetic catalog.
-    overlaps = {frozenset(("shipping_004", "shipping_010"))}
+    overlaps = {frozenset(pair) for pair in EXCLUDED_PAIRS}
     random_rows = []
     hard_rows = []
     for q in train:
@@ -104,9 +105,14 @@ def main():
         (ROOT / f"data/baseline/training_{name}.jsonl").write_text(
             "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows),
             encoding="utf-8",
+            newline="\n",
         )
     names = ["training_random.jsonl", "training_hard.jsonl"]
-    provenance = json.loads((ROOT / "models/base/provenance.json").read_text())
+    provenance = json.loads(
+        (ROOT / "models/base/provenance.json").read_text(encoding="utf-8")
+    )
+    pairs = random_rows + hard_rows
+    reviewed = all(row["human_reviewed"] for row in pairs)
     manifest = {
         "data_freeze": verify_freeze(),
         "mining_model_revision": provenance["revision"],
@@ -115,8 +121,11 @@ def main():
         "unique_train_roots": len({q["source_group"] for q in train}),
         "source": "train only; no val/test mining",
         "hard_strategy": "BGE ranked within same category, explicit potentially overlapping FAQ pair excluded",
-        "review": "Existing human review retained only for identical query and candidate content",
-        "human_reviewed": all(row["human_reviewed"] for row in random_rows + hard_rows),
+        "review": (
+            "Human review completed for published query and candidate pairs"
+            if reviewed
+            else "New or changed pairs require human review"
+        ),
         "sha256": {
             name: hashlib.sha256(
                 (ROOT / "data/baseline" / name).read_bytes()
@@ -124,8 +133,16 @@ def main():
             for name in names
         },
     }
+    manifest["human_reviewed"] = reviewed
+    if reviewed:
+        for key in ("human_reviewer", "review_confirmation_date"):
+            values = {row.get(key) for row in pairs}
+            if len(values) == 1 and None not in values:
+                manifest[key] = values.pop()
     (ROOT / "data/baseline/training_manifest.json").write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+        newline="\n",
     )
     print(
         json.dumps(

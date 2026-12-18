@@ -8,6 +8,7 @@ sys.path.insert(0, str(ROOT))
 from faq.customer import Customer
 from faq.dataset import read_jsonl
 from faq.neural import Encoder
+from faq.retrieval import ENCODER_FILES
 from faq.policy import decide
 from faq.evaluate import inspect_result, diagnose
 import torch
@@ -20,7 +21,9 @@ def sha(p):
 class ScoredBase:
     def __init__(self):
         torch.set_num_threads(4)
-        self.kb = json.loads((ROOT / "data/adaptation/knowledge_base.json").read_text())
+        self.kb = json.loads(
+            (ROOT / "data/adaptation/knowledge_base.json").read_text(encoding="utf-8")
+        )
         self.by_id = {r["faq_id"]: r for r in self.kb}
         self.encoder = Encoder(ROOT / "models/adapted", "cpu")
         self.docs = self.encoder.encode([r["question"] for r in self.kb])
@@ -106,7 +109,7 @@ def main():
     rows = read_jsonl(path)
     assert len(rows) == 69
     plan = {
-        "data": str(path.relative_to(ROOT)),
+        "data": path.relative_to(ROOT).as_posix(),
         "sha256": sha(path),
         "objective": "maximize correct direct answers with zero incorrect or unwarranted direct FAQ answers; ties prefer clarification proxy then closest original thresholds",
         "thresholds": sorted(set([0.53] + [i / 100 for i in range(40, 81, 2)])),
@@ -116,7 +119,7 @@ def main():
         "final_test_used": False,
     }
     (out / "plan.json").write_text(
-        json.dumps(plan, ensure_ascii=False, indent=2) + "\n"
+        json.dumps(plan, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     base = ScoredBase()
     grid = []
@@ -146,20 +149,19 @@ def main():
         )
     model = ROOT / "models/adapted"
     kb = ROOT / "data/adaptation/knowledge_base.json"
+    inputs = [model / name for name in ENCODER_FILES] + [kb]
     protocol = {
         "name": "single_adapt_seed42_epoch2",
-        "model_path": str(model.relative_to(ROOT)),
-        "knowledge_base": str(kb.relative_to(ROOT)),
-        "sha256": {
-            str(p.relative_to(ROOT)): sha(p) for p in list(model.iterdir()) + [kb]
-        },
+        "model_path": model.relative_to(ROOT).as_posix(),
+        "knowledge_base": kb.relative_to(ROOT).as_posix(),
+        "sha256": {p.relative_to(ROOT).as_posix(): sha(p) for p in inputs},
         "policy": {k: selected[1][k] for k in ["threshold", "margin"]},
         "calibration_plan": plan,
         "independent_test": False,
         "status": "candidate_local_validation",
     }
     (out / "protocol.json").write_text(
-        json.dumps(protocol, ensure_ascii=False, indent=2) + "\n"
+        json.dumps(protocol, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     for name, value in [
         ("grid.json", grid),
@@ -174,8 +176,10 @@ def main():
             },
         ),
     ]:
-        (out / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n")
-    print((out / "summary.json").read_text())
+        (out / name).write_text(
+            json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+    print((out / "summary.json").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

@@ -18035,7 +18035,7 @@
   ],
   "torch_version": "2.9.1",
   "transformers_version": "4.57.3",
-  "model_path": "/Users/a.../Documents/ChatGPT/深度学习实践/faq-project/models/bge-small-zh-v1.5",
+  "model_path": "models/base",
   "pooling": "CLS",
   "normalized": true,
   "query_prefix": "",

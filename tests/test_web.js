@@ -6,8 +6,7 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 
 const root = path.resolve(__dirname, '..');
-const source = fs.readFileSync(path.join(root, 'web/customer.html'), 'utf8')
-  .split('<script>')[1].split('</script>')[0];
+const source = fs.readFileSync(path.join(root, 'web/app.js'), 'utf8');
 
 class Element {
   constructor(tag) {

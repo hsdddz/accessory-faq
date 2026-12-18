@@ -18,7 +18,7 @@
 
 ## 快速启动
 
-运行环境为 Python 3.11，支持 CPU 推理。三份模型权重随仓库提供。
+推荐使用 Python 3.11。仓库包含原始、微调和适配三份编码器权重。默认网页在 CPU 上运行，安装依赖后即可启动，无需训练或额外下载模型。
 
 ```bash
 git clone --depth 1 https://github.com/hsdddz/accessory-faq.git
@@ -56,7 +56,7 @@ python -m faq.customer --rerank --port 8767
 
 ```text
 faq/                 检索、业务规则、会话管理、评价指标与 HTTP 服务
-web/                 聊天网页
+web/                 聊天页面、样式与交互脚本
 training/            模型训练、负样本构建与数据划分校验
 scripts/             系统评估、对照实验与阈值校准
 tests/               单元测试、HTTP 集成测试与前端测试
@@ -102,6 +102,8 @@ docs/                数据、实验与来源说明
 
 ## 测试与评估
 
+[原始测试报告](results/baseline/test_report.json)记录四组检索结果。[默认客服](results/evaluation/main/summary.json)与[可选重排序](results/reranking/main/summary.json)分别保留开发集指标及逐条预测。[实验说明](docs/experiments.md#阈值校准与规则版本)列出规则更新前后的校准结果。
+
 ```bash
 # 单元测试
 python -m unittest discover -s tests -q
@@ -118,9 +120,9 @@ python -m tests.test_http --url http://127.0.0.1:8766
 node --test tests/test_web.js
 ```
 
-单元测试覆盖数据、训练、检索、策略、客服规则、对话与计分逻辑；HTTP 测试覆盖导引、多轮交互及连接处理；前端测试在模拟 DOM 中执行实际页面脚本。默认单元测试发现过程跳过 HTTP 测试。
+单元测试覆盖数据、训练、检索、策略、客服规则、对话与计分逻辑；HTTP 测试覆盖页面资源、导引、多轮交互及连接处理；前端测试在模拟 DOM 中执行实际页面脚本。默认单元测试发现过程跳过 HTTP 测试。
 
-评估结果写入 `runs/`，每次评估使用新的输出目录。训练参数、校准流程及模型发布范围见 [实验说明](docs/experiments.md)。
+各次评估写入 `runs/` 下的独立目录，仓库中的 `results/` 保存参考结果。
 
 ## 技术文档
 

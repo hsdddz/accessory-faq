@@ -8,10 +8,20 @@ from .core import ROOT
 from .policy import decide
 
 
+MODEL_FILES = (
+    "model.safetensors",
+    "tokenizer_config.json",
+    "special_tokens_map.json",
+    "config.json",
+    "tokenizer.json",
+)
+ENCODER_FILES = (*MODEL_FILES, "vocab.txt")
+
+
 def load_protocol(path):
-    cfg = json.loads(Path(path).read_text())
+    cfg = json.loads(Path(path).read_text(encoding="utf-8"))
     if "base_protocol" in cfg:
-        base = json.loads((ROOT / cfg["base_protocol"]).read_text())
+        base = json.loads((ROOT / cfg["base_protocol"]).read_text(encoding="utf-8"))
         cfg = {**base, **cfg, "sha256": {**base["sha256"], **cfg["sha256"]}}
     return cfg
 
@@ -20,30 +30,11 @@ class VerifiedRetriever:
     def __init__(self, protocol_path):
         cfg = load_protocol(protocol_path)
         self.protocol = cfg
-        required = [
-            cfg["model_path"] + "/" + name
-            for name in [
-                "model.safetensors",
-                "config.json",
-                "tokenizer.json",
-                "tokenizer_config.json",
-                "special_tokens_map.json",
-                "vocab.txt",
-            ]
-        ]
+        required = [cfg["model_path"] + "/" + name for name in ENCODER_FILES]
         required.append(cfg["knowledge_base"])
         rerank = cfg.get("reranker")
         if rerank:
-            required.extend(
-                rerank["model_path"] + "/" + name
-                for name in [
-                    "model.safetensors",
-                    "config.json",
-                    "tokenizer.json",
-                    "tokenizer_config.json",
-                    "special_tokens_map.json",
-                ]
-            )
+            required.extend(rerank["model_path"] + "/" + name for name in MODEL_FILES)
             if (
                 not 0 < rerank["weight"] <= 1
                 or rerank["top_k"] < 2
@@ -69,7 +60,7 @@ class VerifiedRetriever:
             if actual != digest:
                 raise ValueError("Retriever protocol fingerprint mismatch: " + name)
         self.mode = "live"
-        self.kb = json.loads((ROOT / cfg["knowledge_base"]).read_text())
+        self.kb = json.loads((ROOT / cfg["knowledge_base"]).read_text(encoding="utf-8"))
         self.by_id = {r["faq_id"]: r for r in self.kb}
         from .neural import Encoder, Reranker
         import torch

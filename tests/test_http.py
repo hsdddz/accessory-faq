@@ -64,6 +64,20 @@ class HttpTests(unittest.TestCase):
             content = response.read()
         return content.decode() if raw else json.loads(content)
 
+    def test_page_assets(self):
+        html = self.request("/", raw=True)
+        for path, media_type in (
+            ("/app.js", "text/javascript"),
+            ("/style.css", "text/css"),
+        ):
+            with self.subTest(path=path):
+                self.assertIn(f'"{path}"', html)
+                with self.opener.open(self.url + path, timeout=10) as response:
+                    self.assertEqual(response.headers.get_content_type(), media_type)
+                    self.assertEqual(
+                        response.read(), (ROOT / "web" / path[1:]).read_bytes()
+                    )
+
     def test_guide_selects_all_questions(self):
         status = self.request("/api/status")
         self.assertEqual(status["version"], "v0.4.0")
@@ -105,7 +119,9 @@ class HttpTests(unittest.TestCase):
 
     def test_multiple_question_dialogues(self):
         path = ROOT / "data/evaluation/dialogues/cases.jsonl"
-        rows = [json.loads(line) for line in path.read_text().splitlines()]
+        rows = [
+            json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()
+        ]
         self.assertEqual(len(rows), 30)
         for row in rows:
             with self.subTest(sample_id=row["sample_id"]):
@@ -142,9 +158,10 @@ class HttpTests(unittest.TestCase):
             target.scheme, "http", "The local transport test requires HTTP"
         )
         address = (target.hostname, target.port or 80)
-        with socket.create_connection(
-            address, timeout=5
-        ) as idle, socket.create_connection(address, timeout=5) as partial:
+        with (
+            socket.create_connection(address, timeout=5) as idle,
+            socket.create_connection(address, timeout=5) as partial,
+        ):
             partial.sendall(b"GET / HTTP/1.1\r\nHost: localhost\r\n")
             self.assertIn("配件小站", self.request("/", raw=True, timeout=5))
             self.request("/api/status")
